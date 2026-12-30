@@ -2,16 +2,16 @@
 ## Goal: a deployed, judged-ready product that blocks a wire when a payment contact is new to the closing file, with a reproducible eval and a complete Devpost submission by Jan 3, 11:00 PM IST.
 
 ### Steps
-- [ ] Hour 1: verify `gemini-decision-2` model ID, request shape, free-tier limits; run extraction on 10 mixed emails and PDFs; exact match on every number
-- [ ] Scaffold: backend (uv, FastAPI), CI, Makefile, lint/type/test gates
-- [ ] Core (pure): ingest, header forensics, normalisation, ledger (hash chain), policy
-- [ ] Adapters: Gemini extraction (strict schema, verbatim quote check), Decisions API + fallback, PDF text/scan, store (SQLAlchemy)
-- [ ] Application: pipeline, worker queue + status API, content-hash cache, cost meter
-- [ ] Outputs: verdict JSON, evidence packet PDF, audit export
-- [ ] Eval: seeded corpus generator (>= 60 threads, 8 case types), three readers, Wilson CIs, results.json, MISSES.md, README table render
-- [ ] Frontend: Next.js, six screens, demo mode, a11y
-- [ ] Deploy: Render (API + Postgres), Vercel (web), seed on boot
-- [ ] README judge map, CREDITS.md, screenshots
+- [x] Hour 1: verify `gemini-decision-2` model ID, request shape, free-tier limits; run extraction on 10 mixed emails and PDFs; exact match on every number
+- [x] Scaffold: backend (uv, FastAPI), CI, Makefile, lint/type/test gates
+- [x] Core (pure): ingest, header forensics, normalisation, ledger (hash chain), policy
+- [x] Adapters: Gemini extraction (strict schema, verbatim quote check), Decisions API + fallback, PDF text/scan, store (SQLAlchemy)
+- [x] Application: pipeline, worker queue + status API, content-hash cache, cost meter
+- [x] Outputs: verdict JSON, evidence packet PDF, audit export
+- [ ] Eval (34 of 68 threads recorded; flash-lite free-tier daily cap of 500 reached Dec 30, resume after the 13:30 IST reset Dec 31): seeded corpus generator (>= 60 threads, 8 case types), three readers, Wilson CIs, results.json, MISSES.md, README table render
+- [x] Frontend: Next.js, six screens, demo mode, a11y
+- [ ] Deploy (config ready: render.yaml, backend/Dockerfile verified locally; needs the user's OK to create services): Render (API, SQLite re-seeded on boot: free Postgres expires after 30 days), Vercel (web), keep-warm ping
+- [ ] README judge map, CREDITS.md (done; eval table pending), screenshots
 - [ ] Submission: Devpost page, deck, video, Q&A sheet
 
 ### Risks / open questions
@@ -32,4 +32,6 @@
 - [ ] Round 2 Q&A sheet
 
 ### Review
-(filled after completion)
+- Dec 30: engine, API, web app, Makefile, Docker, README, credits pushed. CI workflow written, committed with the finished eval so main never goes red on a half-recorded cache.
+- Lesson: gemini-3.6-flash free tier is 20 requests per day, flash-lite 500. Budget eval and demo recording against those, and fail fast on a daily quota.
+- Lesson: never key a cache on rendered pixels; pdfium output differs across platforms.
