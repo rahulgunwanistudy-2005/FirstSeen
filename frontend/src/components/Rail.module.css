@@ -1,0 +1,115 @@
+.rail {
+  border-right: 1px solid var(--rule);
+  background: var(--sheet);
+  padding: 1.5rem 1rem;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  overflow-y: auto;
+}
+
+.brand {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+  color: var(--ink);
+  text-decoration: none;
+  padding: 0 0.5rem 1.5rem;
+}
+
+/* The mark: a small ink stamp outline, the product's only ornament outside the hero. */
+.mark {
+  width: 1.9rem;
+  height: 1.9rem;
+  border: 2px solid var(--stamp);
+  outline: 1px solid var(--stamp);
+  outline-offset: 2px;
+  border-radius: 3px;
+  transform: rotate(-6deg);
+  flex: none;
+}
+
+.name {
+  display: block;
+  font-weight: 700;
+  font-size: var(--t-lg);
+  letter-spacing: -0.01em;
+}
+
+.firm {
+  display: block;
+  font-size: var(--t-xs);
+  color: var(--ink-faint);
+}
+
+.primary,
+.files {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.primary {
+  padding-bottom: 1.25rem;
+  margin-bottom: 1.25rem;
+  border-bottom: 1px solid var(--rule-soft);
+}
+
+.heading {
+  font-size: var(--t-sm);
+  color: var(--ink-faint);
+  font-weight: 600;
+  padding: 0 0.5rem 0.5rem;
+}
+
+.link {
+  display: block;
+  padding: 0.55rem 0.5rem;
+  border-radius: var(--radius-control);
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.link:hover {
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.link[aria-current="page"] {
+  background: var(--ledger-tint);
+  box-shadow: inset 3px 0 0 var(--ledger);
+}
+
+.address {
+  display: block;
+  font-weight: 600;
+}
+
+.meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+  font-size: var(--t-xs);
+  color: var(--ink-faint);
+  margin-top: 0.1rem;
+}
+
+.empty {
+  padding: 0 0.5rem;
+  font-size: var(--t-sm);
+  color: var(--ink-faint);
+}
+
+@media (max-width: 900px) {
+  .rail {
+    position: static;
+    height: auto;
+    border-right: 0;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .files {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr));
+  }
+}

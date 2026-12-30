@@ -1,0 +1,170 @@
+.page {
+  display: grid;
+  gap: 1rem;
+}
+
+.intro {
+  display: grid;
+  gap: 0.75rem;
+  color: var(--ink-soft);
+  max-width: 52rem;
+}
+
+.message {
+  background: var(--sheet);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius-sheet);
+  padding: 1.25rem 1.5rem;
+  display: grid;
+  gap: 0.6rem;
+  scroll-margin-top: 1rem;
+}
+
+.message:target {
+  box-shadow: 0 0 0 3px var(--ledger-tint);
+  border-color: var(--ledger);
+}
+
+.messageHeader {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: baseline;
+  flex-wrap: wrap;
+}
+
+.sender {
+  font-weight: 700;
+}
+
+.address {
+  font-weight: 400;
+  color: var(--ink-faint);
+}
+
+.subject {
+  color: var(--ink-soft);
+  font-size: var(--t-sm);
+}
+
+.time {
+  font-size: var(--t-sm);
+  color: var(--ink-faint);
+}
+
+.auth {
+  font-size: var(--t-xs);
+  color: var(--ink-faint);
+}
+
+.signals {
+  margin: 0;
+  padding: 0.5rem 0.8rem 0.5rem 1.8rem;
+  background: var(--stamp-tint);
+  color: var(--ink);
+  font-size: var(--t-sm);
+  border-radius: var(--radius-control);
+}
+
+.body,
+.attachment {
+  display: grid;
+  gap: 0.4rem;
+}
+
+.attachment {
+  border: 1px solid var(--rule-soft);
+  background: var(--paper);
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius-control);
+}
+
+.attachmentLabel {
+  font-size: var(--t-xs);
+  color: var(--ink-soft);
+  font-weight: 600;
+}
+
+.text {
+  font-family: var(--serif);
+  font-size: 1.05rem;
+  line-height: 1.65;
+  white-space: pre-wrap;
+  max-width: 68ch;
+}
+
+.mark {
+  color: var(--ink);
+  text-decoration: none;
+  padding: 0 0.12em;
+  border-radius: 2px;
+  font-family: var(--sans);
+  font-size: 0.95em;
+  font-variant-numeric: tabular-nums;
+}
+
+.markKnown {
+  background: var(--ledger-tint);
+}
+
+.markHold {
+  background: var(--stamp-tint);
+  text-decoration: underline 2px var(--stamp);
+  text-underline-offset: 0.2em;
+  font-weight: 700;
+}
+
+.markReview {
+  background: var(--ochre-tint);
+  text-decoration: underline 2px var(--ochre);
+  text-underline-offset: 0.2em;
+}
+
+.markNote {
+  text-decoration: underline 1.5px dotted var(--ink-faint);
+  text-underline-offset: 0.2em;
+}
+
+.mark:hover {
+  outline: 1px solid var(--ink-soft);
+}
+
+.quoted summary {
+  cursor: pointer;
+  font-size: var(--t-sm);
+  color: var(--ink-faint);
+}
+
+.quoted .text {
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+  border-left: 2px solid var(--rule);
+  padding-left: 0.75rem;
+  margin-top: 0.4rem;
+}
+
+.decisions {
+  margin: 0.2rem 0 0;
+  padding: 0.6rem 0.8rem;
+  border-top: 1px solid var(--rule-soft);
+  font-size: var(--t-sm);
+  display: grid;
+  gap: 0.15rem;
+}
+
+.decisions dt {
+  font-weight: 600;
+  color: var(--ink-soft);
+  margin-bottom: 0.2rem;
+}
+
+.decisions dd {
+  margin: 0;
+  display: flex;
+  justify-content: space-between;
+  max-width: 30rem;
+}
+
+.empty {
+  color: var(--ink-soft);
+}

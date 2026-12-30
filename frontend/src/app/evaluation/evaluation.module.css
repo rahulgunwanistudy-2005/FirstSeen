@@ -1,0 +1,144 @@
+.page {
+  display: grid;
+  gap: 2rem;
+}
+
+.title {
+  font-family: var(--serif);
+  font-size: var(--t-2xl);
+}
+
+.lede {
+  color: var(--ink-soft);
+  max-width: 50rem;
+  margin-top: 0.4rem;
+}
+
+.lede code {
+  font-family: var(--sans);
+  background: var(--sheet);
+  padding: 0 0.25em;
+}
+
+.table,
+.matrix {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--sheet);
+  border: 1px solid var(--rule);
+}
+
+.table th,
+.table td,
+.matrix th,
+.matrix td {
+  text-align: left;
+  vertical-align: top;
+  padding: 0.9rem 1rem;
+  border-bottom: 1px solid var(--rule-soft);
+}
+
+.table thead th,
+.matrix thead th {
+  font-size: var(--t-sm);
+  font-weight: 600;
+  color: var(--ink-faint);
+  background: var(--paper);
+}
+
+.ours th[scope="row"] {
+  box-shadow: inset 4px 0 0 var(--ink);
+}
+
+.reader {
+  display: block;
+  font-weight: 700;
+  font-size: var(--t-lg);
+}
+
+.what {
+  display: block;
+  font-size: var(--t-sm);
+  color: var(--ink-faint);
+  font-weight: 400;
+  max-width: 22rem;
+}
+
+.interval {
+  display: grid;
+  gap: 0.35rem;
+  min-width: 14rem;
+}
+
+.figure {
+  display: flex;
+  gap: 0.6rem;
+  align-items: baseline;
+  font-weight: 700;
+  font-size: var(--t-lg);
+}
+
+.pct {
+  font-size: var(--t-sm);
+  color: var(--ink-faint);
+  font-weight: 600;
+}
+
+.track {
+  position: relative;
+  height: 0.75rem;
+  background: var(--rule-soft);
+  border-radius: 1px;
+}
+
+.band {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  background: var(--rule);
+}
+
+.point {
+  position: absolute;
+  top: -0.2rem;
+  width: 3px;
+  height: 1.15rem;
+  transform: translateX(-1px);
+}
+
+.pointGood {
+  background: var(--ink);
+}
+
+.pointBad {
+  background: var(--stamp);
+}
+
+.ci {
+  font-size: var(--t-xs);
+  color: var(--ink-faint);
+}
+
+.h2 {
+  font-size: var(--t-xl);
+  margin-bottom: 0.3rem;
+}
+
+.note {
+  color: var(--ink-faint);
+  font-size: var(--t-sm);
+  margin-bottom: 0.8rem;
+}
+
+.wrong {
+  color: var(--stamp);
+  font-weight: 700;
+}
+
+.facts ul {
+  margin: 0;
+  padding-left: 1.2rem;
+  display: grid;
+  gap: 0.5rem;
+  max-width: 52rem;
+}

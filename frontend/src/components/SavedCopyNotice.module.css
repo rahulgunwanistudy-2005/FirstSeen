@@ -1,0 +1,8 @@
+.notice {
+  font-size: var(--t-sm);
+  color: var(--ink-soft);
+  background: var(--sheet);
+  border: 1px dashed var(--rule);
+  border-radius: var(--radius-control);
+  padding: 0.6rem 0.85rem;
+}

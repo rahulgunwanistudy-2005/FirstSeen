@@ -1,0 +1,43 @@
+.wrap {
+  display: grid;
+  gap: 0.6rem;
+}
+
+.row {
+  display: flex;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+}
+
+.form {
+  display: grid;
+  gap: 0.6rem;
+  background: var(--sheet);
+  border: 1px solid var(--rule);
+  padding: 0.9rem 1rem;
+  border-radius: var(--radius-sheet);
+  max-width: 44rem;
+}
+
+.form label {
+  display: grid;
+  gap: 0.3rem;
+}
+
+.form button {
+  justify-self: start;
+}
+
+.ok,
+.error {
+  font-size: var(--t-sm);
+  min-height: 1.2em;
+}
+
+.ok {
+  color: var(--verified);
+}
+
+.error {
+  color: var(--stamp);
+}

@@ -1,0 +1,46 @@
+.mark {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-weight: 600;
+  font-size: var(--t-sm);
+  white-space: nowrap;
+}
+
+.compact {
+  font-size: var(--t-xs);
+  font-weight: 600;
+}
+
+.glyph {
+  width: 0.7rem;
+  height: 0.7rem;
+  flex: none;
+}
+
+.hold {
+  color: var(--stamp);
+}
+
+.hold .glyph {
+  background: var(--stamp);
+}
+
+.review {
+  color: var(--ochre);
+}
+
+.review .glyph {
+  border: 2px solid var(--ochre);
+  background: linear-gradient(135deg, var(--ochre) 50%, transparent 50%);
+  transform: rotate(45deg) scale(0.85);
+}
+
+.clear {
+  color: var(--verified);
+}
+
+.clear .glyph {
+  border: 2px solid var(--verified);
+  border-radius: 50%;
+}

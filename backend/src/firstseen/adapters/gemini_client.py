@@ -78,7 +78,13 @@ async def with_retries[T](
             status: int | None = 504
         except Exception as exc:  # the SDK raises several error families; we classify by code
             status = _status(exc)
-            if status not in RETRYABLE_CODES or attempt == attempts - 1:
+            # No status means the request never got an HTTP answer (connection dropped,
+            # DNS, TLS): transient by nature, so it is retried like a 503.
+            # A daily quota will not refill within any backoff we can afford; fail fast so a
+            # fallback model in the chain gets the call instead.
+            daily_quota = status == 429 and "PerDay" in str(exc)
+            retryable = (status is None or status in RETRYABLE_CODES) and not daily_quota
+            if not retryable or attempt == attempts - 1:
                 raise ModelUnavailableError(f"{what}: {type(exc).__name__} {status}") from exc
         pause = backoff_s[attempt] * (1 + random.random() * 0.25)
         log.warning("model call retry", extra={"what": what, "status": status, "pause": pause})

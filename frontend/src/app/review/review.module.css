@@ -1,0 +1,92 @@
+.page {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.title {
+  font-family: var(--serif);
+  font-size: var(--t-2xl);
+}
+
+.lede {
+  color: var(--ink-soft);
+  max-width: 48rem;
+  margin-top: 0.4rem;
+}
+
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 1rem;
+}
+
+.item {
+  background: var(--sheet);
+  border: 1px solid var(--rule);
+  border-left: 4px solid var(--ochre);
+  padding: 1rem 1.25rem;
+  display: grid;
+  gap: 0.55rem;
+}
+
+.head {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  align-items: baseline;
+}
+
+.value {
+  font-size: var(--t-xl);
+  font-weight: 700;
+  display: flex;
+  gap: 0.6rem;
+  align-items: baseline;
+}
+
+.kind {
+  font-size: var(--t-sm);
+  color: var(--ink-faint);
+  font-weight: 500;
+}
+
+.confidence {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 600;
+  color: var(--ochre);
+}
+
+.meter {
+  width: 7rem;
+  height: 0.5rem;
+  background: var(--ochre-tint);
+  border: 1px solid var(--ochre);
+  display: inline-block;
+}
+
+.meter span {
+  display: block;
+  height: 100%;
+  background: var(--ochre);
+}
+
+.quote {
+  margin: 0;
+  font-family: var(--serif);
+  border-left: 2px solid var(--rule);
+  padding-left: 0.8rem;
+}
+
+.why {
+  font-size: var(--t-sm);
+  color: var(--ink-soft);
+}
+
+.empty {
+  color: var(--ink-soft);
+}

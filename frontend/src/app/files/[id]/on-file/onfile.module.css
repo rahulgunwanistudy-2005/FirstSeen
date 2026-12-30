@@ -1,0 +1,75 @@
+.page {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.lead {
+  max-width: 46rem;
+  color: var(--ink-soft);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr));
+  gap: 1rem;
+}
+
+.party {
+  background: var(--sheet);
+  border: 1px solid var(--rule);
+  border-top: 3px solid var(--ledger);
+  padding: 1rem 1.1rem;
+}
+
+.partyName {
+  font-family: var(--serif);
+  font-size: var(--t-lg);
+  margin-bottom: 0.6rem;
+}
+
+.role {
+  display: block;
+  font-family: var(--sans);
+  font-size: var(--t-sm);
+  font-weight: 500;
+  color: var(--ink-faint);
+}
+
+.list {
+  margin: 0;
+  display: grid;
+  gap: 0.35rem;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 6.5rem 1fr;
+}
+
+.row dt {
+  color: var(--ink-faint);
+  font-size: var(--t-sm);
+}
+
+.row dd {
+  margin: 0;
+  font-weight: 600;
+}
+
+.h2 {
+  font-size: var(--t-lg);
+  margin-bottom: 0.5rem;
+}
+
+.muted {
+  color: var(--ink-soft);
+  font-size: var(--t-sm);
+  max-width: 46rem;
+}
+
+.calls {
+  margin: 0;
+  padding-left: 1.2rem;
+  display: grid;
+  gap: 0.4rem;
+}

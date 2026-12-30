@@ -1,0 +1,25 @@
+.quote {
+  margin: 0;
+  padding: 0.75rem 1rem;
+  border-left: 3px solid var(--rule);
+  background: var(--paper);
+  font-family: var(--serif);
+  font-size: var(--t-md);
+  line-height: 1.6;
+  color: var(--ink);
+  white-space: pre-wrap;
+}
+
+.new {
+  background: var(--stamp-tint);
+  color: var(--ink);
+  text-decoration: underline 2px var(--stamp);
+  text-underline-offset: 0.22em;
+  padding: 0 0.1em;
+}
+
+.known {
+  background: var(--ledger-tint);
+  color: var(--ink);
+  padding: 0 0.1em;
+}

@@ -31,3 +31,6 @@ out/
 
 # os
 .DS_Store
+
+# local tooling
+.claude/

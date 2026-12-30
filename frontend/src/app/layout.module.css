@@ -1,0 +1,25 @@
+.shell {
+  display: grid;
+  grid-template-columns: var(--rail) minmax(0, 1fr);
+  min-height: 100vh;
+}
+
+.main {
+  padding: 2rem 2.5rem 4rem;
+  max-width: 78rem;
+  width: 100%;
+}
+
+.main:focus {
+  outline: none;
+}
+
+@media (max-width: 900px) {
+  .shell {
+    grid-template-columns: 1fr;
+  }
+
+  .main {
+    padding: 1.25rem 1rem 3rem;
+  }
+}
