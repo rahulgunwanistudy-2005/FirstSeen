@@ -1,0 +1,11 @@
+.env
+.venv
+var
+.mypy_cache
+.ruff_cache
+.pytest_cache
+.hypothesis
+.import_linter_cache
+tests
+scripts
+**/__pycache__

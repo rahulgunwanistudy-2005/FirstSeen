@@ -211,10 +211,12 @@ async def main(live: bool, only: list[str] | None = None) -> int:
         problems.extend(warnings)
 
     if problems:
+        # A model outage turns a verdict into REVIEW; publishing that would score the outage,
+        # not the method. Answers that did arrive are cached, so a rerun fills only the gaps.
         print("\n".join(problems), file=sys.stderr)
-        if not live:
-            print("replay incomplete: run `make eval-live` with GEMINI_API_KEY", file=sys.stderr)
-            return 1
+        hint = "rerun to fill the gaps" if live else "run `make eval-live` with GEMINI_API_KEY"
+        print(f"incomplete, nothing written: {hint}", file=sys.stderr)
+        return 1
 
     fraud_rows = [r for r in rows if r["expected"] == "hold"]
     review = sum(r["firstseen"]["status"] == "review" for r in rows)

@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import hashlib
 import io
 
 from firstseen.application.ports import PageContent
@@ -26,6 +27,7 @@ def read_pdf(data: bytes) -> list[PageContent]:
     except Exception as exc:  # pdfplumber raises many parser-specific types
         raise PdfError(f"unreadable PDF: {type(exc).__name__}") from exc
 
+    source = hashlib.sha256(data).hexdigest()
     doc = pypdfium2.PdfDocument(data)
     try:
         for index, text in enumerate(texts):
@@ -35,7 +37,14 @@ def read_pdf(data: bytes) -> list[PageContent]:
             bitmap = doc[index].render(scale=RENDER_SCALE).to_pil()
             buffer = io.BytesIO()
             bitmap.save(buffer, format="PNG")
-            pages.append(PageContent(number=index + 1, text="", image_png=buffer.getvalue()))
+            pages.append(
+                PageContent(
+                    number=index + 1,
+                    text="",
+                    image_png=buffer.getvalue(),
+                    source_id=f"{source}-p{index + 1}-x{RENDER_SCALE}",
+                )
+            )
     finally:
         doc.close()
     return pages

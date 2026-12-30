@@ -211,7 +211,7 @@ class GeminiExtractor:
         kept, rejected = split_grounded(items, segment.text)
         return Extraction(items=kept, usage=_usage(model, response), rejected=rejected)
 
-    async def transcribe(self, image_png: bytes) -> Transcription:
+    async def transcribe(self, image_png: bytes, source_id: str = "") -> Transcription:
         from google.genai import types
 
         contents = [types.Part.from_bytes(data=image_png, mime_type="image/png")]

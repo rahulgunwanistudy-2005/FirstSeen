@@ -18,6 +18,7 @@ from firstseen.application.ports import (
     DocumentReader,
     Extractor,
     ModelUnavailableError,
+    PageContent,
     PageReader,
     ScanConfirmer,
     Usage,
@@ -216,7 +217,7 @@ class _Run:
                 channel = Channel.ATTACHMENT_TEXT
                 if page.image_png is not None:
                     channel = Channel.ATTACHMENT_SCAN
-                    read = await self.transcribe(page.image_png, attachment.filename, page.number)
+                    read = await self.transcribe(page, attachment.filename)
                     if read is None:
                         continue
                     text = read
@@ -238,15 +239,15 @@ class _Run:
                 )
         return out
 
-    async def transcribe(self, image: bytes, filename: str, page: int) -> str | None:
-        if self.deps.page_reader is None:
-            self.unreadable.append(f"{filename} page {page}: scanned, no reader configured")
+    async def transcribe(self, page: PageContent, filename: str) -> str | None:
+        if self.deps.page_reader is None or page.image_png is None:
+            self.unreadable.append(f"{filename} page {page.number}: scanned, no reader configured")
             return None
         try:
             async with self.gate:
-                result = await self.deps.page_reader.transcribe(image)
+                result = await self.deps.page_reader.transcribe(page.image_png, page.source_id)
         except ModelUnavailableError as exc:
-            self.unreadable.append(f"{filename} page {page}: scan could not be read ({exc})")
+            self.unreadable.append(f"{filename} page {page.number}: scan could not be read ({exc})")
             return None
         self.usages.append(result.usage)
         return result.text

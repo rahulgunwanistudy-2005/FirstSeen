@@ -1,0 +1,27 @@
+# Render Blueprint for the FirstSeen API. The web app deploys separately on Vercel.
+# The free instance uses SQLite on local disk: the demo files are re-seeded from recorded
+# model answers on every boot, so a restart returns the demo to its starting state.
+# For a durable store, set DATABASE_URL to a Postgres connection string.
+services:
+  - type: web
+    name: firstseen-api
+    runtime: docker
+    rootDir: backend
+    dockerfilePath: ./Dockerfile
+    plan: free
+    region: oregon
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: CORS_ORIGINS
+        sync: false
+      - key: DATABASE_URL
+        value: sqlite:///./var/firstseen.db
+      - key: SEED_DEMO
+        value: "true"
+      - key: WORKER_CONCURRENCY
+        value: "2"
+      - key: LOG_LEVEL
+        value: INFO

@@ -42,6 +42,9 @@ class PageContent:
     number: int
     text: str
     image_png: bytes | None
+    # Identifies the page by its source (PDF bytes, page, render scale), not by rendered pixels,
+    # which differ between platforms' rasterisers. Recorded OCR answers are keyed on it.
+    source_id: str = ""
 
     @property
     def scanned(self) -> bool:
@@ -60,7 +63,7 @@ class Extractor(Protocol):
 
 
 class PageReader(Protocol):
-    async def transcribe(self, image_png: bytes) -> Transcription: ...
+    async def transcribe(self, image_png: bytes, source_id: str) -> Transcription: ...
 
 
 class ScanConfirmer(Protocol):

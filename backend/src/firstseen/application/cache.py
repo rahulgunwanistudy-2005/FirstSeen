@@ -136,8 +136,8 @@ class CachedExtractor:
         )
         return result
 
-    async def transcribe(self, image_png: bytes) -> Transcription:
-        key = self._key("ocr", hashlib.sha256(image_png).hexdigest())
+    async def transcribe(self, image_png: bytes, source_id: str) -> Transcription:
+        key = self._key("ocr", source_id or hashlib.sha256(image_png).hexdigest())
         hit = self._cache.get(key)
         if hit is not None:
             data = json.loads(hit)
@@ -145,7 +145,7 @@ class CachedExtractor:
         transcribe = getattr(self._inner, "transcribe", None)
         if transcribe is None:
             raise CacheMissError("no recorded transcription for page")
-        result: Transcription = await transcribe(image_png)
+        result: Transcription = await transcribe(image_png, source_id)
         self._cache.put(
             key,
             json.dumps({"text": result.text, "usage": _usage_dict(result.usage)}, sort_keys=True),
