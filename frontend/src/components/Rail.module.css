@@ -108,8 +108,27 @@
     border-bottom: 1px solid var(--rule);
   }
 
+  .rail {
+    padding: 1rem 1rem 0.75rem;
+  }
+
+  .brand {
+    padding-bottom: 0.75rem;
+  }
+
+  .primary {
+    display: flex;
+    gap: 0.5rem;
+    padding-bottom: 0.75rem;
+    margin-bottom: 0.75rem;
+  }
+
   .files {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr));
+    grid-auto-flow: column;
+    grid-auto-columns: 11.5rem;
+    overflow-x: auto;
+    gap: 0.25rem;
+    padding-bottom: 0.4rem;
   }
 }

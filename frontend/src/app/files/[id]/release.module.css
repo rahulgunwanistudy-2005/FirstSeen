@@ -50,7 +50,8 @@
 }
 
 .number {
-  font-size: var(--t-3xl);
+  font-size: clamp(1.75rem, 8cqi, var(--t-3xl));
+  white-space: nowrap;
   font-weight: 700;
   letter-spacing: -0.01em;
   line-height: 1.1;
@@ -229,5 +230,21 @@
 
   .headRow {
     grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 700px) {
+  .table {
+    display: block;
+    overflow-x: auto;
+  }
+
+  .side {
+    padding: 1.1rem 1rem 1.25rem;
+  }
+
+  .traceList li {
+    grid-template-columns: 1fr;
+    gap: 0.1rem;
   }
 }

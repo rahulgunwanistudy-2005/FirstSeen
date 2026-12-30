@@ -82,3 +82,10 @@
   font-size: var(--t-xs);
   color: var(--ink-faint);
 }
+
+@media (max-width: 700px) {
+  .table {
+    display: block;
+    overflow-x: auto;
+  }
+}

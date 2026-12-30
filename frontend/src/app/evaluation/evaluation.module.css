@@ -142,3 +142,11 @@
   gap: 0.5rem;
   max-width: 52rem;
 }
+
+@media (max-width: 700px) {
+  .table,
+  .matrix {
+    display: block;
+    overflow-x: auto;
+  }
+}
