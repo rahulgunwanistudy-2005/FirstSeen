@@ -179,6 +179,34 @@
   color: var(--ink);
 }
 
+.cost {
+  font-size: var(--t-sm);
+  color: var(--ink-soft);
+}
+
+.cost summary {
+  cursor: pointer;
+}
+
+.cost p {
+  margin-top: 0.5rem;
+  max-width: 48rem;
+}
+
+.costTable {
+  margin-top: 0.6rem;
+  border-collapse: collapse;
+  background: var(--sheet);
+  border: 1px solid var(--rule);
+}
+
+.costTable th,
+.costTable td {
+  text-align: left;
+  padding: 0.35rem 0.75rem;
+  border-bottom: 1px solid var(--rule-soft);
+}
+
 .warnings {
   font-size: var(--t-sm);
   color: var(--ink-soft);

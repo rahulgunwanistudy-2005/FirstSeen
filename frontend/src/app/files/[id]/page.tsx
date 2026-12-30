@@ -138,6 +138,48 @@ function ClearSummary({ analysis }: { analysis: Analysis }) {
   );
 }
 
+function CostNote({ analysis }: { analysis: Analysis }) {
+  const { cost } = analysis;
+  if (cost.calls === 0) {
+    return null;
+  }
+  return (
+    <details className={styles.cost}>
+      <summary>
+        Reading this file took {cost.calls} model calls and {cost.tokens.toLocaleString("en-US")} tokens:{" "}
+        <span className="num">${cost.usd.toFixed(4)}</span> at Google&apos;s paid list prices
+      </summary>
+      <table className={styles.costTable}>
+        <thead>
+          <tr>
+            <th scope="col">Model</th>
+            <th scope="col">Calls</th>
+            <th scope="col">Tokens in</th>
+            <th scope="col">Tokens out</th>
+            <th scope="col">Cost</th>
+          </tr>
+        </thead>
+        <tbody>
+          {cost.lines.map((l) => (
+            <tr key={l.model} className="num">
+              <th scope="row">{l.model}</th>
+              <td>{l.calls}</td>
+              <td>{l.input_tokens.toLocaleString("en-US")}</td>
+              <td>{l.output_tokens.toLocaleString("en-US")}</td>
+              <td>${l.usd.toFixed(4)}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+      <p>
+        Only messages that introduce a new contact go to gemini-decision-2. Answers are cached by
+        content hash, so re-reading an unchanged thread costs nothing
+        {cost.cached_calls > 0 ? `; ${cost.cached_calls} of these answers came from that cache` : ""}.
+      </p>
+    </details>
+  );
+}
+
 export default async function ReleasePage({ params }: PageProps<"/files/[id]">) {
   const { id } = await params;
   const { data } = await getFile(id);
@@ -170,6 +212,7 @@ export default async function ReleasePage({ params }: PageProps<"/files/[id]">) 
         officer={analysis.file.officer}
       />
       <OtherFindings findings={rest} id={id} />
+      <CostNote analysis={analysis} />
       {analysis.warnings.length > 0 && (
         <section className={styles.warnings} aria-labelledby="warn-title">
           <h2 id="warn-title" className={styles.h2}>
