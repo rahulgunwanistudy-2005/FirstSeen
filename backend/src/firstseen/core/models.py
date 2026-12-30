@@ -57,6 +57,7 @@ class Origin(StrEnum):
 class Channel(StrEnum):
     FILE_OPENING = "file_opening"
     EMAIL_BODY = "email_body"
+    EMAIL_QUOTED = "email_quoted"
     ATTACHMENT_TEXT = "attachment_text"
     ATTACHMENT_SCAN = "attachment_scan"
     OUT_OF_BAND = "out_of_band"

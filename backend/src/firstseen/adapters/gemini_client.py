@@ -6,12 +6,11 @@ import asyncio
 import logging
 import random
 from collections.abc import Awaitable, Callable
-from typing import Any, TypeVar
+from typing import Any
 
 from firstseen.application.ports import ModelUnavailableError
 
 log = logging.getLogger(__name__)
-T = TypeVar("T")
 
 RETRYABLE_CODES = frozenset({429, 500, 502, 503, 504})
 DEFAULT_BACKOFF_S: tuple[float, ...] = (1.0, 3.0, 8.0)
@@ -19,10 +18,14 @@ DEFAULT_BACKOFF_S: tuple[float, ...] = (1.0, 3.0, 8.0)
 
 def make_client(api_key: str, *, api_version: str | None = None, timeout_ms: int = 30_000) -> Any:
     from google import genai
+    from google.genai import types
 
-    options: dict[str, Any] = {"timeout": timeout_ms}
-    if api_version:
-        options["api_version"] = api_version
+    # The SDK's own retry is switched off so `with_retries` is the single retry policy.
+    options = types.HttpOptions(
+        timeout=timeout_ms,
+        retry_options=types.HttpRetryOptions(attempts=1),
+        api_version=api_version,
+    )
     return genai.Client(api_key=api_key, http_options=options)
 
 
@@ -31,7 +34,7 @@ def _status(exc: BaseException) -> int | None:
     return code if isinstance(code, int) else None
 
 
-async def with_retries(
+async def with_retries[T](
     call: Callable[[], Awaitable[T]],
     *,
     what: str,

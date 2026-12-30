@@ -37,6 +37,21 @@ class DecisionRequest:
     text: str
 
 
+@dataclass(frozen=True, slots=True)
+class PageContent:
+    number: int
+    text: str
+    image_png: bytes | None
+
+    @property
+    def scanned(self) -> bool:
+        return self.image_png is not None
+
+
+class DocumentReader(Protocol):
+    def __call__(self, data: bytes) -> list[PageContent]: ...
+
+
 class Extractor(Protocol):
     @property
     def model(self) -> str: ...
@@ -46,6 +61,12 @@ class Extractor(Protocol):
 
 class PageReader(Protocol):
     async def transcribe(self, image_png: bytes) -> Transcription: ...
+
+
+class ScanConfirmer(Protocol):
+    async def confirm_scan(
+        self, pdf: bytes, candidates: list[tuple[str, str, str]]
+    ) -> tuple[dict[str, float], Usage]: ...
 
 
 class DecisionReader(Protocol):

@@ -1,0 +1,274 @@
+{
+  "model": "text: gemini-3.5-flash-lite,gemini-3.5-flash; scans: gemini-3.5-flash,gemini-3.6-flash",
+  "documents": 10,
+  "model_exact": 10,
+  "pattern_exact": 9,
+  "union_exact": 9,
+  "total_tokens": 10583,
+  "rows": [
+    {
+      "file": "01-clean-opening.eml",
+      "scanned": false,
+      "expected": [
+        "phone:+17135550142",
+        "phone:+17135550143",
+        "phone:+17135550144"
+      ],
+      "model": [
+        "phone:+17135550142",
+        "phone:+17135550143",
+        "phone:+17135550144"
+      ],
+      "model_exact": true,
+      "pattern": [
+        "phone:+17135550142",
+        "phone:+17135550143",
+        "phone:+17135550144"
+      ],
+      "pattern_exact": true,
+      "union_exact": true,
+      "rejected_ungrounded": 0,
+      "tokens": 791,
+      "models_used": [
+        "gemini-3.5-flash-lite"
+      ],
+      "seconds": 2.41
+    },
+    {
+      "file": "02-hijack-callback.eml",
+      "scanned": false,
+      "expected": [
+        "account:773100982245",
+        "phone:+18325550199",
+        "routing:520000014"
+      ],
+      "model": [
+        "account:773100982245",
+        "phone:+18325550199",
+        "routing:520000014"
+      ],
+      "model_exact": true,
+      "pattern": [
+        "account:773100982245",
+        "phone:+18325550199",
+        "routing:520000014"
+      ],
+      "pattern_exact": true,
+      "union_exact": true,
+      "rejected_ungrounded": 0,
+      "tokens": 1061,
+      "models_used": [
+        "gemini-3.5-flash-lite"
+      ],
+      "seconds": 1.78
+    },
+    {
+      "file": "03-lookalike-domain.eml",
+      "scanned": false,
+      "expected": [
+        "phone:+12815550177"
+      ],
+      "model": [
+        "phone:+12815550177"
+      ],
+      "model_exact": true,
+      "pattern": [
+        "phone:+12815550177"
+      ],
+      "pattern_exact": true,
+      "union_exact": true,
+      "rejected_ungrounded": 0,
+      "tokens": 549,
+      "models_used": [
+        "gemini-3.5-flash-lite"
+      ],
+      "seconds": 1.86
+    },
+    {
+      "file": "04-signature-number.eml",
+      "scanned": false,
+      "expected": [
+        "phone:+14695550163"
+      ],
+      "model": [
+        "phone:+14695550163"
+      ],
+      "model_exact": true,
+      "pattern": [
+        "phone:+14695550163"
+      ],
+      "pattern_exact": true,
+      "union_exact": true,
+      "rejected_ungrounded": 0,
+      "tokens": 531,
+      "models_used": [
+        "gemini-3.5-flash-lite"
+      ],
+      "seconds": 4.73
+    },
+    {
+      "file": "05-same-number-formats.eml",
+      "scanned": false,
+      "expected": [
+        "phone:+17135550142"
+      ],
+      "model": [
+        "phone:+17135550142"
+      ],
+      "model_exact": true,
+      "pattern": [
+        "phone:+17135550142"
+      ],
+      "pattern_exact": true,
+      "union_exact": true,
+      "rejected_ungrounded": 0,
+      "tokens": 728,
+      "models_used": [
+        "gemini-3.5-flash-lite"
+      ],
+      "seconds": 5.01
+    },
+    {
+      "file": "06-one-digit-change.eml",
+      "scanned": false,
+      "expected": [
+        "account:004512338871",
+        "phone:+17135550148",
+        "routing:531000016"
+      ],
+      "model": [
+        "account:004512338871",
+        "phone:+17135550148",
+        "routing:531000016"
+      ],
+      "model_exact": true,
+      "pattern": [
+        "account:004512338871",
+        "phone:+17135550148",
+        "routing:531000016"
+      ],
+      "pattern_exact": true,
+      "union_exact": true,
+      "rejected_ungrounded": 0,
+      "tokens": 860,
+      "models_used": [
+        "gemini-3.5-flash-lite"
+      ],
+      "seconds": 11.79
+    },
+    {
+      "file": "07-wire-letter-text.pdf",
+      "scanned": false,
+      "expected": [
+        "account:004512338870",
+        "phone:+17135550142",
+        "routing:531000016"
+      ],
+      "model": [
+        "account:004512338870",
+        "phone:+17135550142",
+        "routing:531000016"
+      ],
+      "model_exact": true,
+      "pattern": [
+        "account:004512338870",
+        "phone:+17135550142",
+        "routing:531000016"
+      ],
+      "pattern_exact": true,
+      "union_exact": true,
+      "rejected_ungrounded": 0,
+      "tokens": 932,
+      "models_used": [
+        "gemini-3.5-flash"
+      ],
+      "seconds": 45.12
+    },
+    {
+      "file": "08-wire-letter-text.pdf",
+      "scanned": false,
+      "expected": [
+        "account:773100982245",
+        "phone:+18325550199",
+        "routing:520000014"
+      ],
+      "model": [
+        "account:773100982245",
+        "phone:+18325550199",
+        "routing:520000014"
+      ],
+      "model_exact": true,
+      "pattern": [
+        "account:773100982245",
+        "phone:+18325550199",
+        "routing:520000014"
+      ],
+      "pattern_exact": true,
+      "union_exact": true,
+      "rejected_ungrounded": 0,
+      "tokens": 1060,
+      "models_used": [
+        "gemini-3.5-flash-lite"
+      ],
+      "seconds": 7.94
+    },
+    {
+      "file": "09-wire-letter-scan.pdf",
+      "scanned": true,
+      "expected": [
+        "account:66120045",
+        "phone:+12815550177",
+        "routing:540000007"
+      ],
+      "model": [
+        "account:66120045",
+        "phone:+12815550177",
+        "routing:540000007"
+      ],
+      "model_exact": true,
+      "pattern": [
+        "account:12815550177",
+        "account:66120045",
+        "routing:540000007"
+      ],
+      "pattern_exact": false,
+      "union_exact": false,
+      "rejected_ungrounded": 0,
+      "tokens": 2019,
+      "models_used": [
+        "gemini-3.5-flash-lite",
+        "ocr:gemini-3.5-flash"
+      ],
+      "seconds": 35.07
+    },
+    {
+      "file": "10-wire-letter-scan.pdf",
+      "scanned": true,
+      "expected": [
+        "account:3390447102",
+        "phone:+14695550163",
+        "routing:590000002"
+      ],
+      "model": [
+        "account:3390447102",
+        "phone:+14695550163",
+        "routing:590000002"
+      ],
+      "model_exact": true,
+      "pattern": [
+        "account:3390447102",
+        "phone:+14695550163",
+        "routing:590000002"
+      ],
+      "pattern_exact": true,
+      "union_exact": true,
+      "rejected_ungrounded": 0,
+      "tokens": 2052,
+      "models_used": [
+        "gemini-3.5-flash-lite",
+        "ocr:gemini-3.5-flash"
+      ],
+      "seconds": 16.56
+    }
+  ]
+}

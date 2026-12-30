@@ -29,9 +29,53 @@ build-backend = "uv_build"
 dev = [
     "httpx>=0.27",
     "hypothesis>=6.112",
+    "import-linter>=2.18",
     "mypy>=1.13",
     "pytest>=8.3",
     "pytest-asyncio>=0.24",
     "reportlab>=4.2",
     "ruff>=0.7",
 ]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "N", "UP", "B", "SIM", "RUF"]
+ignore = ["RUF001", "RUF002", "RUF003"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["firstseen"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+warn_unreachable = true
+plugins = ["pydantic.mypy"]
+files = ["src/firstseen"]
+
+[[tool.mypy.overrides]]
+module = ["pdfplumber.*", "pypdfium2.*", "phonenumbers.*", "fpdf.*", "reportlab.*"]
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+
+[tool.importlinter]
+root_package = "firstseen"
+include_external_packages = true
+
+[[tool.importlinter.contracts]]
+name = "Layers: api -> application -> core"
+type = "layers"
+layers = ["firstseen.api", "firstseen.adapters", "firstseen.application", "firstseen.core"]
+
+[[tool.importlinter.contracts]]
+name = "Core has no I/O or framework dependencies"
+type = "forbidden"
+source_modules = ["firstseen.core"]
+forbidden_modules = ["fastapi", "sqlalchemy", "google", "httpx", "pdfplumber", "pypdfium2", "socket", "os", "pathlib"]

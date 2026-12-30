@@ -52,8 +52,11 @@ def segments_for(path: Path, extractor: GeminiExtractor) -> list[tuple[Segment, 
 
 
 async def main() -> None:
-    model = os.environ.get("GEMINI_EXTRACT_MODEL", "gemini-3.8-flash")
-    extractor = GeminiExtractor(os.environ["GEMINI_API_KEY"], model)
+    models = tuple(os.environ.get("GEMINI_EXTRACT_MODELS", "gemini-3.5-flash-lite,gemini-3.5-flash").split(","))
+    model = ",".join(models)
+    ocr = tuple(os.environ.get("GEMINI_OCR_MODELS", "gemini-3.5-flash,gemini-3.6-flash").split(","))
+    model = f"text: {model}; scans: {','.join(ocr)}"
+    extractor = GeminiExtractor(os.environ["GEMINI_API_KEY"], models, ocr)
     truth: dict[str, list[str]] = json.loads((FIXTURES / "truth.json").read_text())
     rows = []
     for name, expected in truth.items():
@@ -63,14 +66,17 @@ async def main() -> None:
         pattern_keys: set[str] = set()
         rejected = 0
         tokens = 0
+        used: set[str] = set()
         scanned = False
         for seg, image in segments_for(path, extractor):
             if image is not None:
                 scanned = True
                 transcription = await extractor.transcribe(image)
+                used.add(f"ocr:{transcription.usage.model}")
                 tokens += transcription.usage.input_tokens + transcription.usage.output_tokens
                 seg = seg.model_copy(update={"text": transcription.text})
             result = await extractor.extract(seg)
+            used.add(result.usage.model)
             tokens += result.usage.input_tokens + result.usage.output_tokens
             rejected += len(result.rejected)
             for item in result.items:
@@ -94,6 +100,7 @@ async def main() -> None:
                 "union_exact": (model_keys | pattern_keys) == want,
                 "rejected_ungrounded": rejected,
                 "tokens": tokens,
+                "models_used": sorted(used),
                 "seconds": round(time.perf_counter() - started, 2),
             }
         )

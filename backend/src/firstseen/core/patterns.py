@@ -11,14 +11,14 @@ import re
 import phonenumbers
 
 from firstseen.core.models import ContactKind, ExtractedItem, Origin, Purpose
-from firstseen.core.normalize import DEFAULT_REGION, aba_checksum_ok, digits
+from firstseen.core.normalize import DEFAULT_REGION, digits
 
 _NUMBER_RUN = re.compile(r"(?<![\w-])(\d[\d\- ]{2,22}\d)(?![\w-])")
 _ROUTING_CUE = re.compile(r"\b(routing|aba|rtn|transit)\b", re.IGNORECASE)
 _ACCOUNT_CUE = re.compile(r"\b(account|acct|a/c|acc)\b\.?\s*(no\.?|number|#)?", re.IGNORECASE)
 _CALLBACK_CUE = re.compile(r"\b(call|confirm|verify|verification|reach)\b", re.IGNORECASE)
 _SENTENCE_END = re.compile(r"(?<=[.!?])\s+|\n")
-_CUE_WINDOW = 40
+_CUE_WINDOW = 32
 
 
 def _sentence_around(text: str, start: int, end: int) -> str:
@@ -55,9 +55,10 @@ def find_bank_numbers(text: str) -> list[ExtractedItem]:
     for match in _NUMBER_RUN.finditer(text):
         raw = match.group(1).strip()
         d = digits(raw)
-        window = text[max(0, match.start() - _CUE_WINDOW) : match.start()]
+        line_start = text.rfind("\n", 0, match.start()) + 1
+        window = text[max(line_start, match.start() - _CUE_WINDOW) : match.start()]
         quote = _sentence_around(text, match.start(), match.end())
-        if len(d) == 9 and aba_checksum_ok(d) and _ROUTING_CUE.search(window):
+        if 7 <= len(d) <= 11 and _ROUTING_CUE.search(window):
             kind = ContactKind.ROUTING
         elif 6 <= len(d) <= 17 and _ACCOUNT_CUE.search(window):
             kind = ContactKind.ACCOUNT

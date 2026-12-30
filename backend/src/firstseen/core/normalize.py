@@ -13,6 +13,7 @@ import phonenumbers
 from firstseen.core.models import ContactKind
 
 DEFAULT_REGION = "US"
+INVALID_ROUTING_PREFIX = "routing-invalid:"
 _ABA_WEIGHTS = (3, 7, 1, 3, 7, 1, 3, 7, 1)
 _NAME_NOISE = re.compile(
     r"\b(llc|inc|incorporated|ltd|co|corp|corporation|company|na|n\.a\.|the|trust|bank)\b"
@@ -53,7 +54,7 @@ def normalize_name(name: str) -> str:
     text = unicodedata.normalize("NFKC", name).casefold()
     text = _NAME_NOISE.sub(" ", text)
     text = re.sub(r"[^\w\s]", " ", text)
-    return " ".join(text.split())
+    return " ".join(token for token in text.split() if len(token) > 1)
 
 
 def mask_account(account_digits: str) -> str:
@@ -73,7 +74,10 @@ def identity(kind: ContactKind, raw: str) -> tuple[str, str] | None:
             return (f"phone:{key}", phone_display(key)) if key else None
         case ContactKind.ROUTING:
             d = digits(raw)
-            return (f"routing:{d}", d) if aba_checksum_ok(d) else None
+            if aba_checksum_ok(d):
+                return (f"routing:{d}", d)
+            # Kept, not dropped: a misread or altered routing number must stop the wire.
+            return (f"{INVALID_ROUTING_PREFIX}{d}", f"{d} (fails ABA check)") if d else None
         case ContactKind.ACCOUNT:
             d = digits(raw)
             return (f"account:{d}", mask_account(d)) if 4 <= len(d) <= 17 else None

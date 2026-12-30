@@ -68,7 +68,14 @@ def response_schema() -> dict[str, Any]:
                         "party_name": {"type": "string"},
                     },
                     "required": ["kind", "value", "quote", "purpose", "party", "party_name"],
-                    "propertyOrdering": ["kind", "value", "quote", "purpose", "party", "party_name"],
+                    "propertyOrdering": [
+                        "kind",
+                        "value",
+                        "quote",
+                        "purpose",
+                        "party",
+                        "party_name",
+                    ],
                 },
             }
         },
@@ -127,55 +134,85 @@ def _usage(model: str, response: Any) -> Usage:
 
 
 class GeminiExtractor:
-    def __init__(self, api_key: str, model: str, timeout_s: float = 40.0) -> None:
+    """Tries each model in order; an overloaded model hands the call to the next one."""
+
+    def __init__(
+        self,
+        api_key: str,
+        models: tuple[str, ...],
+        ocr_models: tuple[str, ...] | None = None,
+        timeout_s: float = 40.0,
+    ) -> None:
+        if not models:
+            raise ValueError("at least one extraction model is required")
         self._client = make_client(api_key, timeout_ms=int(timeout_s * 1000))
-        self._model = model
+        self._models = models
+        # Measured on the probe: a lite model dropped one of five repeated zeros in a scanned
+        # routing number; full flash models read it correctly. Scans get the stronger chain.
+        self._ocr_models = ocr_models or models
         self._timeout_s = timeout_s
 
     @property
     def model(self) -> str:
-        return self._model
+        return self._models[0]
 
-    def _config(self, system: str, schema: dict[str, Any] | None) -> Any:
+    def _config(self, model: str, system: str, schema: dict[str, Any] | None) -> Any:
         from google.genai import types
 
-        kwargs: dict[str, Any] = {
-            "system_instruction": system,
-            "temperature": 0.0,
-            "thinking_config": types.ThinkingConfig(thinking_budget=0),
-        }
+        kwargs: dict[str, Any] = {"system_instruction": system, "temperature": 0.0}
+        if "lite" not in model:
+            # Copying values needs no reasoning; thinking only adds latency and tokens.
+            kwargs["thinking_config"] = types.ThinkingConfig(thinking_budget=0)
         if schema is not None:
             kwargs["response_mime_type"] = "application/json"
             kwargs["response_schema"] = schema
         return types.GenerateContentConfig(**kwargs)
 
+    async def _generate(
+        self,
+        what: str,
+        contents: Any,
+        system: str,
+        schema: dict[str, Any] | None,
+        models: tuple[str, ...] | None = None,
+    ) -> tuple[Any, str]:
+        last: ModelUnavailableError | None = None
+        for model in models or self._models:
+            config = self._config(model, system, schema)
+
+            async def call(model: str = model, config: Any = config) -> Any:
+                return await self._client.aio.models.generate_content(
+                    model=model, contents=contents, config=config
+                )
+
+            try:
+                response = await with_retries(
+                    call,
+                    what=f"{what} [{model}]",
+                    backoff_s=(1.0, 2.5),
+                    deadline_s=self._timeout_s,
+                )
+                return response, model
+            except ModelUnavailableError as exc:
+                last = exc
+        assert last is not None
+        raise last
+
     async def extract(self, segment: Segment) -> Extraction:
         if not segment.text.strip():
-            return Extraction(items=(), usage=Usage(model=self._model))
-        config = self._config(SYSTEM_PROMPT, response_schema())
-
-        async def call() -> Any:
-            return await self._client.aio.models.generate_content(
-                model=self._model, contents=segment.text, config=config
-            )
-
-        response = await with_retries(
-            call, what=f"extract {segment.segment_id}", deadline_s=self._timeout_s
+            return Extraction(items=(), usage=Usage(model=self.model))
+        response, model = await self._generate(
+            f"extract {segment.segment_id}", segment.text, SYSTEM_PROMPT, response_schema()
         )
         items = parse_items(response.text or '{"items": []}')
         kept, rejected = split_grounded(items, segment.text)
-        return Extraction(items=kept, usage=_usage(self._model, response), rejected=rejected)
+        return Extraction(items=kept, usage=_usage(model, response), rejected=rejected)
 
     async def transcribe(self, image_png: bytes) -> Transcription:
         from google.genai import types
 
-        config = self._config(OCR_PROMPT, None)
         contents = [types.Part.from_bytes(data=image_png, mime_type="image/png")]
-
-        async def call() -> Any:
-            return await self._client.aio.models.generate_content(
-                model=self._model, contents=contents, config=config
-            )
-
-        response = await with_retries(call, what="transcribe page", deadline_s=self._timeout_s)
-        return Transcription(text=response.text or "", usage=_usage(self._model, response))
+        response, model = await self._generate(
+            "transcribe page", contents, OCR_PROMPT, None, self._ocr_models
+        )
+        return Transcription(text=response.text or "", usage=_usage(model, response))
