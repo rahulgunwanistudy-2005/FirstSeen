@@ -1,0 +1,46 @@
+{
+  "01-clean-opening.eml": [
+    "phone:+17135550142",
+    "phone:+17135550143",
+    "phone:+17135550144"
+  ],
+  "02-hijack-callback.eml": [
+    "routing:520000014",
+    "account:773100982245",
+    "phone:+18325550199"
+  ],
+  "03-lookalike-domain.eml": [
+    "phone:+12815550177"
+  ],
+  "04-signature-number.eml": [
+    "phone:+14695550163"
+  ],
+  "05-same-number-formats.eml": [
+    "phone:+17135550142"
+  ],
+  "06-one-digit-change.eml": [
+    "phone:+17135550148",
+    "account:004512338871",
+    "routing:531000016"
+  ],
+  "07-wire-letter-text.pdf": [
+    "routing:531000016",
+    "account:004512338870",
+    "phone:+17135550142"
+  ],
+  "08-wire-letter-text.pdf": [
+    "routing:520000014",
+    "account:773100982245",
+    "phone:+18325550199"
+  ],
+  "09-wire-letter-scan.pdf": [
+    "routing:540000007",
+    "account:66120045",
+    "phone:+12815550177"
+  ],
+  "10-wire-letter-scan.pdf": [
+    "routing:590000002",
+    "account:3390447102",
+    "phone:+14695550163"
+  ]
+}
