@@ -8,7 +8,7 @@
 - [x] Adapters: Gemini extraction (strict schema, verbatim quote check), Decisions API + fallback, PDF text/scan, store (SQLAlchemy)
 - [x] Application: pipeline, worker queue + status API, content-hash cache, cost meter
 - [x] Outputs: verdict JSON, evidence packet PDF, audit export
-- [ ] Eval (34 of 68 threads recorded; flash-lite free-tier daily cap of 500 reached Dec 30, resume after the 13:30 IST reset Dec 31): seeded corpus generator (>= 60 threads, 8 case types), three readers, Wilson CIs, results.json, MISSES.md, README table render
+- [ ] Eval (36 of 68 threads recorded; flash-lite free-tier daily cap of 500 reached Dec 30, resume after the 13:30 IST reset Dec 31): seeded corpus generator (>= 60 threads, 8 case types), three readers, Wilson CIs, results.json, MISSES.md, README table render
 - [x] Frontend: Next.js, six screens, demo mode, a11y
 - [ ] Deploy (config ready: render.yaml, backend/Dockerfile verified locally; needs the user's OK to create services): Render (API, SQLite re-seeded on boot: free Postgres expires after 30 days), Vercel (web), keep-warm ping
 - [ ] README judge map, CREDITS.md (done; eval table pending), screenshots
