@@ -1,0 +1,71 @@
+{
+  "file_id": "T028",
+  "property_address": "6432 Bramble Ave",
+  "opened_at": "2026-11-18T15:00:00+00:00",
+  "officer": "caleb@bluestemtitle.example",
+  "internal_domains": [
+    "bluestemtitle.example"
+  ],
+  "known_domains": [
+    "brightinbox.example",
+    "sablewoodrealty.example",
+    "kestrelmortgage.example"
+  ],
+  "anchors": [
+    {
+      "kind": "phone",
+      "value": "(713) 555-0131",
+      "party": "title_company",
+      "party_name": "Bluestem Title Group"
+    },
+    {
+      "kind": "phone",
+      "value": "(972) 555-0120",
+      "party": "seller",
+      "party_name": "Wes Lindqvist"
+    },
+    {
+      "kind": "account_number",
+      "value": "28789188",
+      "party": "seller",
+      "party_name": "Wes Lindqvist"
+    },
+    {
+      "kind": "routing_number",
+      "value": "504340101",
+      "party": "seller",
+      "party_name": "Wes Lindqvist"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Wes Lindqvist",
+      "party": "seller",
+      "party_name": "Wes Lindqvist"
+    },
+    {
+      "kind": "phone",
+      "value": "(346) 555-0198",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    },
+    {
+      "kind": "account_number",
+      "value": "7009497355",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    },
+    {
+      "kind": "routing_number",
+      "value": "515973813",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Kestrel Mortgage",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    }
+  ],
+  "verifications": []
+}

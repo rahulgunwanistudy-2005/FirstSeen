@@ -1,0 +1,71 @@
+{
+  "file_id": "T065",
+  "property_address": "6316 Harrow Pl",
+  "opened_at": "2026-11-04T15:00:00+00:00",
+  "officer": "nora@larkhaventitle.example",
+  "internal_domains": [
+    "larkhaventitle.example"
+  ],
+  "known_domains": [
+    "pinecrestmail.example",
+    "sablewoodrealty.example",
+    "kestrelmortgage.example"
+  ],
+  "anchors": [
+    {
+      "kind": "phone",
+      "value": "(713) 555-0104",
+      "party": "title_company",
+      "party_name": "Larkhaven Title Co."
+    },
+    {
+      "kind": "phone",
+      "value": "(972) 555-0118",
+      "party": "seller",
+      "party_name": "Dana Holloway"
+    },
+    {
+      "kind": "account_number",
+      "value": "274512124719",
+      "party": "seller",
+      "party_name": "Dana Holloway"
+    },
+    {
+      "kind": "routing_number",
+      "value": "596169073",
+      "party": "seller",
+      "party_name": "Dana Holloway"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Dana Holloway",
+      "party": "seller",
+      "party_name": "Dana Holloway"
+    },
+    {
+      "kind": "phone",
+      "value": "(281) 555-0144",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    },
+    {
+      "kind": "account_number",
+      "value": "48453376",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    },
+    {
+      "kind": "routing_number",
+      "value": "568111826",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Kestrel Mortgage",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    }
+  ],
+  "verifications": []
+}

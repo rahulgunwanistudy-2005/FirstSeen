@@ -12,7 +12,7 @@ import json
 from collections.abc import Mapping
 from typing import Any
 
-from firstseen.adapters.gemini_client import make_client, with_retries
+from firstseen.adapters.gemini_client import RateLimiter, make_client, with_retries
 from firstseen.application.ports import DecisionRequest, ModelUnavailableError, Usage
 from firstseen.core.models import DecisionAnswer, MessageDecisions
 
@@ -108,9 +108,10 @@ def scan_questions(candidates: list[tuple[str, str, str]]) -> dict[str, dict[str
 
 
 class GeminiDecisions:
-    def __init__(self, api_key: str, timeout_s: float = 15.0) -> None:
+    def __init__(self, api_key: str, timeout_s: float = 15.0, rpm: int | None = 150) -> None:
         self._client = make_client(api_key, api_version="v1beta", timeout_ms=int(timeout_s * 1000))
         self._timeout_s = timeout_s
+        self._limiter = RateLimiter(rpm)
 
     @property
     def source(self) -> str:
@@ -123,7 +124,10 @@ class GeminiDecisions:
             )
 
         result = await with_retries(
-            call, what=f"decide {request.message_id}", deadline_s=self._timeout_s
+            call,
+            what=f"decide {request.message_id}",
+            deadline_s=self._timeout_s,
+            limiter=self._limiter,
         )
         if result.answers is None:
             raise ModelUnavailableError("Decisions API returned no answers")
@@ -147,7 +151,9 @@ class GeminiDecisions:
                 model=MODEL_NAME, input=[document], questions=scan_questions(candidates)
             )
 
-        result = await with_retries(call, what="confirm scan", deadline_s=self._timeout_s * 2)
+        result = await with_retries(
+            call, what="confirm scan", deadline_s=self._timeout_s * 2, limiter=self._limiter
+        )
         answers = result.answers or {}
         probabilities: dict[str, float] = {}
         for qid, _, _ in candidates:

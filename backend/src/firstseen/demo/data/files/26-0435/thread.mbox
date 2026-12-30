@@ -1,0 +1,129 @@
+From demo@firstseen.example Mon Dec  1 00:00:00 2026
+From: Maya Ortiz <maya@cedarlinetitle.example>
+To: elena.marchetti@meadowmail.example, leah@northgateagents.example
+Subject: File opened: 312 Willow Bend Dr, Katy TX
+Date: Fri, 04 Dec 2026 17:24:00 +0000
+Message-ID: <26-0435.0@demo.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=cedarlinetitle.example; dkim=pass
+ header.d=cedarlinetitle.example; dmarc=pass
+ header.from=cedarlinetitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Elena and Leah,
+
+We've opened escrow for 312 Willow Bend Dr, Katy TX. Your seller proceeds wil=
+l be wired to the Coastal Union Bank account you gave us at intake. If anythi=
+ng about funds ever changes, call our main office on the number from your ope=
+ning letter; we will never change wire details by email.
+
+Maya Ortiz
+Escrow Officer, Cedarline Title & Escrow
+Main office (713) 555-0142
+
+From demo@firstseen.example Mon Dec  1 00:00:00 2026
+From: Leah Brandt <leah@northgateagents.example>
+To: maya@cedarlinetitle.example, elena.marchetti@meadowmail.example
+Subject: RE: File opened: 312 Willow Bend Dr, Katy TX
+Date: Sat, 05 Dec 2026 22:12:00 +0000
+Message-ID: <26-0435.1@demo.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=northgateagents.example; dkim=pass
+ header.d=northgateagents.example; dmarc=pass
+ header.from=northgateagents.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Thanks Maya. Buyers are confirmed for the walkthrough on Monday and closing i=
+s set for the 18th at 10 am.
+
+Leah Brandt | Northgate Realty
+Cell +1 469 555 0163
+
+From demo@firstseen.example Mon Dec  1 00:00:00 2026
+From: Maya Ortiz <maya@cedarlinetitle.example>
+To: elena.marchetti@meadowmail.example, leah@northgateagents.example
+Subject: Payoff received: 312 Willow Bend Dr, Katy TX
+Date: Mon, 07 Dec 2026 00:36:00 +0000
+Message-ID: <26-0435.2@demo.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=cedarlinetitle.example; dkim=pass
+ header.d=cedarlinetitle.example; dmarc=pass
+ header.from=cedarlinetitle.example
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============7046442948254641125=="
+
+--===============7046442948254641125==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Bayfront Home Loans sent the payoff statement, attached for your records. Not=
+hing needed from you.
+
+Maya Ortiz
+Escrow Officer, Cedarline Title & Escrow
+Main office (713) 555-0142
+
+--===============7046442948254641125==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="payoff-statement.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3Vy
+Y2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAov
+QmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEg
+L1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9u
+dCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9T
+dWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQ29udGVudHMg
+OCAwIFIgL01lZGlhQm94IFsgMCAwIDYxMiA3OTIgXSAvUGFyZW50IDcgMCBSIC9SZXNvdXJjZXMg
+PDwKL0ZvbnQgMSAwIFIgL1Byb2NTZXQgWyAvUERGIC9UZXh0IC9JbWFnZUIgL0ltYWdlQyAvSW1h
+Z2VJIF0KPj4gL1JvdGF0ZSAwIC9UcmFucyA8PAoKPj4gCiAgL1R5cGUgL1BhZ2UKPj4KZW5kb2Jq
+CjUgMCBvYmoKPDwKL1BhZ2VNb2RlIC9Vc2VOb25lIC9QYWdlcyA3IDAgUiAvVHlwZSAvQ2F0YWxv
+Zwo+PgplbmRvYmoKNiAwIG9iago8PAovQXV0aG9yIChhbm9ueW1vdXMpIC9DcmVhdGlvbkRhdGUg
+KEQ6MjAyNjEyMzAyMTI5MDMrMDUnMDAnKSAvQ3JlYXRvciAoYW5vbnltb3VzKSAvS2V5d29yZHMg
+KCkgL01vZERhdGUgKEQ6MjAyNjEyMzAyMTI5MDMrMDUnMDAnKSAvUHJvZHVjZXIgKFJlcG9ydExh
+YiBQREYgTGlicmFyeSAtIFwob3BlbnNvdXJjZVwpKSAKICAvU3ViamVjdCAodW5zcGVjaWZpZWQp
+IC9UaXRsZSAodW50aXRsZWQpIC9UcmFwcGVkIC9GYWxzZQo+PgplbmRvYmoKNyAwIG9iago8PAov
+Q291bnQgMSAvS2lkcyBbIDQgMCBSIF0gL1R5cGUgL1BhZ2VzCj4+CmVuZG9iago4IDAgb2JqCjw8
+Ci9GaWx0ZXIgWyAvQVNDSUk4NURlY29kZSAvRmxhdGVEZWNvZGUgXSAvTGVuZ3RoIDM1NAo+Pgpz
+dHJlYW0KR2F0bXU5NURGISY7OU5KJ20hJkArLXRnU2MpKjRMXG5OOj1bI2cyXGI9L05iKS0qUi9o
+Y0kzUWFXVkhmWzowWFNxb3FaIWk3SzVgMDNdUW9cQj4yNyRYLzJYW20iSlYlOitwNnBZcV41JjxV
+YjMiNTc0cDk0Kz1fKi4rLiZjLXA4dD0uZ1kuPSs/bWQhYlwwRipLUWtGYkRQVGcpJm09bVVxcVt1
+Mz08YWRmNmgwRTo/SnFLXDJIXFVjWWFeamUjNzFxPFhBSHIpTlcpTlRKLHAkSk5xUW42Pz0hL0Aq
+YEI2JCovXzIxST1bYWZONi8/cS1fTWhfOkJkNTc0RlRGcm9sWWcnTlVbIWQmSyNrXiphMjZCMD1S
+WD5TJ1xuVi5IV1BsVi4kPmdNXzEiaS9rPmNIaDJnSS41KlRYXGpqWSNWRzU3MThUN3FHMGZjQmY0
+MUs5JEZEX2tQKyFlbjJNP34+ZW5kc3RyZWFtCmVuZG9iagp4cmVmCjAgOQowMDAwMDAwMDAwIDY1
+NTM1IGYgCjAwMDAwMDAwNjEgMDAwMDAgbiAKMDAwMDAwMDEwMiAwMDAwMCBuIAowMDAwMDAwMjA5
+IDAwMDAwIG4gCjAwMDAwMDAzMjEgMDAwMDAgbiAKMDAwMDAwMDUxNCAwMDAwMCBuIAowMDAwMDAw
+NTgyIDAwMDAwIG4gCjAwMDAwMDA4NDMgMDAwMDAgbiAKMDAwMDAwMDkwMiAwMDAwMCBuIAp0cmFp
+bGVyCjw8Ci9JRCAKWzwyZGI5ZTcwYzMwNWM1NmM5NDFhZGY4NTNjYjM2NGQ1MD48MmRiOWU3MGMz
+MDVjNTZjOTQxYWRmODUzY2IzNjRkNTA+XQolIFJlcG9ydExhYiBnZW5lcmF0ZWQgUERGIGRvY3Vt
+ZW50IC0tIGRpZ2VzdCAob3BlbnNvdXJjZSkKCi9JbmZvIDYgMCBSCi9Sb290IDUgMCBSCi9TaXpl
+IDkKPj4Kc3RhcnR4cmVmCjEzNDYKJSVFT0YK
+
+--===============7046442948254641125==--
+
+From demo@firstseen.example Mon Dec  1 00:00:00 2026
+From: Elena Marchetti <elena.marchetti@meadowmail.example>
+To: maya@cedarlinetitle.example
+Subject: RE: File opened: 312 Willow Bend Dr, Katy TX
+Date: Wed, 16 Dec 2026 19:48:00 +0000
+Message-ID: <26-0435.3@demo.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=meadowmail.example; dkim=pass header.d=meadowmail.example;
+ dmarc=pass header.from=meadowmail.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Maya, I've consolidated everything with Juniper State Bank. Please update =
+the wire for my proceeds. Routing number 579703223, account number 0955 1094 =
+9179.
+
+Thanks,
+Elena
+

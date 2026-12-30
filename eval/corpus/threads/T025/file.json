@@ -1,0 +1,71 @@
+{
+  "file_id": "T025",
+  "property_address": "5644 Juniper Way",
+  "opened_at": "2026-11-07T15:00:00+00:00",
+  "officer": "grant@larkhaventitle.example",
+  "internal_domains": [
+    "larkhaventitle.example"
+  ],
+  "known_domains": [
+    "brightinbox.example",
+    "northgateagents.example",
+    "granitearch.example"
+  ],
+  "anchors": [
+    {
+      "kind": "phone",
+      "value": "(713) 555-0100",
+      "party": "title_company",
+      "party_name": "Larkhaven Title Co."
+    },
+    {
+      "kind": "phone",
+      "value": "(832) 555-0193",
+      "party": "seller",
+      "party_name": "Rafael Holloway"
+    },
+    {
+      "kind": "account_number",
+      "value": "585262492937",
+      "party": "seller",
+      "party_name": "Rafael Holloway"
+    },
+    {
+      "kind": "routing_number",
+      "value": "510477479",
+      "party": "seller",
+      "party_name": "Rafael Holloway"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Rafael Holloway",
+      "party": "seller",
+      "party_name": "Rafael Holloway"
+    },
+    {
+      "kind": "phone",
+      "value": "(281) 555-0140",
+      "party": "lender",
+      "party_name": "Granite Arch Lending"
+    },
+    {
+      "kind": "account_number",
+      "value": "99201649",
+      "party": "lender",
+      "party_name": "Granite Arch Lending"
+    },
+    {
+      "kind": "routing_number",
+      "value": "526585698",
+      "party": "lender",
+      "party_name": "Granite Arch Lending"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Granite Arch Lending",
+      "party": "lender",
+      "party_name": "Granite Arch Lending"
+    }
+  ],
+  "verifications": []
+}

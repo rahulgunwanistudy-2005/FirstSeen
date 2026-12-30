@@ -1,0 +1,146 @@
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Leah Lindqvist <leah@copperfieldescrow.example>
+To: desmond.whitfield@oakpost.example, maya@tidewaterpg.example
+Subject: File opened: 6450 Ridgeback Trl
+Date: Mon, 16 Nov 2026 17:24:00 +0000
+Message-ID: <T010.0@corpus.firstseen.example>
+Authentication-Results: mx.copperfieldescrow.example; spf=pass
+ smtp.mailfrom=copperfieldescrow.example; dkim=pass
+ header.d=copperfieldescrow.example; dmarc=pass
+ header.from=copperfieldescrow.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Desmond and Maya,
+
+We've opened escrow for 6450 Ridgeback Trl. Your seller proceeds will be wire=
+d to the Sandpiper National Bank account you gave us at intake. If anything a=
+bout funds ever changes, call our main office on the number from your opening=
+ letter; we will never change wire details by email.
+
+Leah Lindqvist
+Escrow Officer, Copperfield Escrow
+Main office (713) 555-0124
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Maya Ortiz <maya@tidewaterpg.example>
+To: desmond.whitfield@oakpost.example, leah@copperfieldescrow.example
+Subject: RE: File opened: 6450 Ridgeback Trl
+Date: Wed, 18 Nov 2026 11:12:04 +0000
+Message-ID: <T010.1@corpus.firstseen.example>
+Authentication-Results: mx.copperfieldescrow.example; spf=pass
+ smtp.mailfrom=tidewaterpg.example; dkim=pass header.d=tidewaterpg.example;
+ dmarc=pass header.from=tidewaterpg.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Thanks Leah. Buyers are confirmed for the walkthrough on Monday and closing i=
+s set for the 18th at 10 am.
+
+Maya Ortiz | Tidewater Property Group
+Cell +1 214 555 0100
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Leah Lindqvist <leah@copperfieldescrow.example>
+To: desmond.whitfield@oakpost.example, maya@tidewaterpg.example
+Subject: Payoff received: 6450 Ridgeback Trl
+Date: Thu, 19 Nov 2026 06:00:03 +0000
+Message-ID: <T010.2@corpus.firstseen.example>
+Authentication-Results: mx.copperfieldescrow.example; spf=pass
+ smtp.mailfrom=copperfieldescrow.example; dkim=pass
+ header.d=copperfieldescrow.example; dmarc=pass
+ header.from=copperfieldescrow.example
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============6665885727375528931=="
+
+--===============6665885727375528931==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Kestrel Mortgage sent the payoff statement, attached for your records. Nothin=
+g needed from you.
+
+Leah Lindqvist
+Escrow Officer, Copperfield Escrow
+Main office (713) 555-0124
+
+--===============6665885727375528931==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="payoff-statement.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3Vy
+Y2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAov
+QmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEg
+L1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9u
+dCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9T
+dWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQ29udGVudHMg
+OCAwIFIgL01lZGlhQm94IFsgMCAwIDYxMiA3OTIgXSAvUGFyZW50IDcgMCBSIC9SZXNvdXJjZXMg
+PDwKL0ZvbnQgMSAwIFIgL1Byb2NTZXQgWyAvUERGIC9UZXh0IC9JbWFnZUIgL0ltYWdlQyAvSW1h
+Z2VJIF0KPj4gL1JvdGF0ZSAwIC9UcmFucyA8PAoKPj4gCiAgL1R5cGUgL1BhZ2UKPj4KZW5kb2Jq
+CjUgMCBvYmoKPDwKL1BhZ2VNb2RlIC9Vc2VOb25lIC9QYWdlcyA3IDAgUiAvVHlwZSAvQ2F0YWxv
+Zwo+PgplbmRvYmoKNiAwIG9iago8PAovQXV0aG9yIChhbm9ueW1vdXMpIC9DcmVhdGlvbkRhdGUg
+KEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvQ3JlYXRvciAoYW5vbnltb3VzKSAvS2V5d29yZHMg
+KCkgL01vZERhdGUgKEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvUHJvZHVjZXIgKFJlcG9ydExh
+YiBQREYgTGlicmFyeSAtIFwob3BlbnNvdXJjZVwpKSAKICAvU3ViamVjdCAodW5zcGVjaWZpZWQp
+IC9UaXRsZSAodW50aXRsZWQpIC9UcmFwcGVkIC9GYWxzZQo+PgplbmRvYmoKNyAwIG9iago8PAov
+Q291bnQgMSAvS2lkcyBbIDQgMCBSIF0gL1R5cGUgL1BhZ2VzCj4+CmVuZG9iago4IDAgb2JqCjw8
+Ci9GaWx0ZXIgWyAvQVNDSUk4NURlY29kZSAvRmxhdGVEZWNvZGUgXSAvTGVuZ3RoIDM0NAo+Pgpz
+dHJlYW0KR2F0bmA5aFdBaCYtaCc+SiZRYk4iWjxwNmszSjx1Sm1iV2coSVtJNTlkViNBZmUpTWph
+aFA8Xjc9Ky9EKz9TcHUlYVdBZzEtIT1wYGtVa2s8OHApUz9sWkhWb0JuYF4sci5KInF0dDMkU1Zf
+az1iQ1QiN0luQUxobyxNUDZhREAsKWFUXmAxak5TY2dJRD8kSTgpWF8qOFFCOzE0T1UsYmU3IzI1
+RDJPKEZLN1NPK2JpaDItNDJnVk9pU18sRylWUHRnJWFvSUo7O21NdT5BRkxGYSZvaCwoRSNAIVkx
+KTkhJGFsSUFccFE+NTtIMSw6PkY9QTZjPWElX091LmE7I01aNypMMls3XzdqP3JWMz4la0I4XWpw
+UVBfRDBqZ1lcQk1eaChedF9zKmhETmkqXzk/KSstQkA7SmBeYG44S3FvLzZzXitgODs5Mz5YU2M1
+RmFkN0JFfj5lbmRzdHJlYW0KZW5kb2JqCnhyZWYKMCA5CjAwMDAwMDAwMDAgNjU1MzUgZiAKMDAw
+MDAwMDA2MSAwMDAwMCBuIAowMDAwMDAwMTAyIDAwMDAwIG4gCjAwMDAwMDAyMDkgMDAwMDAgbiAK
+MDAwMDAwMDMyMSAwMDAwMCBuIAowMDAwMDAwNTE0IDAwMDAwIG4gCjAwMDAwMDA1ODIgMDAwMDAg
+biAKMDAwMDAwMDg0MyAwMDAwMCBuIAowMDAwMDAwOTAyIDAwMDAwIG4gCnRyYWlsZXIKPDwKL0lE
+IApbPDY4ZjVhYWQxMmI5NGJmMzc2Y2U5OWM5N2I2ODc1ODYzPjw2OGY1YWFkMTJiOTRiZjM3NmNl
+OTljOTdiNjg3NTg2Mz5dCiUgUmVwb3J0TGFiIGdlbmVyYXRlZCBQREYgZG9jdW1lbnQgLS0gZGln
+ZXN0IChvcGVuc291cmNlKQoKL0luZm8gNiAwIFIKL1Jvb3QgNSAwIFIKL1NpemUgOQo+PgpzdGFy
+dHhyZWYKMTMzNgolJUVPRgo=
+
+--===============6665885727375528931==--
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Desmond Whitfield <desmond.whitfield@oakpost.example>
+To: leah@copperfieldescrow.example, maya@tidewaterpg.example
+Subject: RE: File opened: 6450 Ridgeback Trl
+Date: Thu, 19 Nov 2026 20:42:35 +0000
+Message-ID: <T010.3@corpus.firstseen.example>
+Authentication-Results: mx.copperfieldescrow.example; spf=pass
+ smtp.mailfrom=oakpost.example; dkim=pass header.d=oakpost.example; dmarc=pass
+ header.from=oakpost.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Thanks Leah, all good on my side. See you at signing.
+
+Desmond
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Leah Lindqvist <leah@copperfieldescrow.example>
+To: desmond.whitfield@oakpost.example, maya@tidewaterpg.example
+Subject: Closing confirmed: 6450 Ridgeback Trl
+Date: Sat, 21 Nov 2026 14:17:20 +0000
+Message-ID: <T010.4@corpus.firstseen.example>
+Authentication-Results: mx.copperfieldescrow.example; spf=pass
+ smtp.mailfrom=copperfieldescrow.example; dkim=pass
+ header.d=copperfieldescrow.example; dmarc=pass
+ header.from=copperfieldescrow.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Everyone, closing is confirmed. Proceeds go out to the accounts on file after=
+ recording.
+
+Leah Lindqvist
+Escrow Officer, Copperfield Escrow
+Main office (713) 555-0124
+

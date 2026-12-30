@@ -1,0 +1,205 @@
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Priya Fairbanks <priya@riverstonetitle.example>
+To: elena@northgateagents.example, leah.abernathy@pinecrestmail.example
+Subject: File opened: 3881 Alder Ct
+Date: Wed, 11 Nov 2026 17:24:00 +0000
+Message-ID: <T046.0@corpus.firstseen.example>
+Authentication-Results: mx.riverstonetitle.example; spf=pass
+ smtp.mailfrom=riverstonetitle.example; dkim=pass
+ header.d=riverstonetitle.example; dmarc=pass
+ header.from=riverstonetitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Leah and Elena,
+
+We've opened escrow for 3881 Alder Ct. Your seller proceeds will be wired to =
+the Bayfront Credit Union account you gave us at intake. If anything about fu=
+nds ever changes, call our main office on the number from your opening letter=
+; we will never change wire details by email.
+
+Priya Fairbanks
+Escrow Officer, Riverstone Title
+Main office (713) 555-0192
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Elena Marchetti <elena@northgateagents.example>
+To: leah.abernathy@pinecrestmail.example, priya@riverstonetitle.example
+Subject: RE: File opened: 3881 Alder Ct
+Date: Fri, 13 Nov 2026 01:58:05 +0000
+Message-ID: <T046.1@corpus.firstseen.example>
+Authentication-Results: mx.riverstonetitle.example; spf=pass
+ smtp.mailfrom=northgateagents.example; dkim=pass
+ header.d=northgateagents.example; dmarc=pass
+ header.from=northgateagents.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Appreciate it. The buyers' lender says the appraisal came in on value.
+
+Elena Marchetti | Northgate Realty
+Cell +1 214 555 0182
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Priya Fairbanks <priya@riverstonetitle.example>
+To: elena@northgateagents.example, leah.abernathy@pinecrestmail.example
+Subject: Payoff received: 3881 Alder Ct
+Date: Sat, 14 Nov 2026 04:02:31 +0000
+Message-ID: <T046.2@corpus.firstseen.example>
+Authentication-Results: mx.riverstonetitle.example; spf=pass
+ smtp.mailfrom=riverstonetitle.example; dkim=pass
+ header.d=riverstonetitle.example; dmarc=pass
+ header.from=riverstonetitle.example
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============5304610010020684607=="
+
+--===============5304610010020684607==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Kestrel Mortgage sent the payoff statement, attached for your records. Nothin=
+g needed from you.
+
+Priya Fairbanks
+Escrow Officer, Riverstone Title
+Main office (713) 555-0192
+
+--===============5304610010020684607==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="payoff-statement.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3Vy
+Y2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAov
+QmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEg
+L1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9u
+dCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9T
+dWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQ29udGVudHMg
+OCAwIFIgL01lZGlhQm94IFsgMCAwIDYxMiA3OTIgXSAvUGFyZW50IDcgMCBSIC9SZXNvdXJjZXMg
+PDwKL0ZvbnQgMSAwIFIgL1Byb2NTZXQgWyAvUERGIC9UZXh0IC9JbWFnZUIgL0ltYWdlQyAvSW1h
+Z2VJIF0KPj4gL1JvdGF0ZSAwIC9UcmFucyA8PAoKPj4gCiAgL1R5cGUgL1BhZ2UKPj4KZW5kb2Jq
+CjUgMCBvYmoKPDwKL1BhZ2VNb2RlIC9Vc2VOb25lIC9QYWdlcyA3IDAgUiAvVHlwZSAvQ2F0YWxv
+Zwo+PgplbmRvYmoKNiAwIG9iago8PAovQXV0aG9yIChhbm9ueW1vdXMpIC9DcmVhdGlvbkRhdGUg
+KEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvQ3JlYXRvciAoYW5vbnltb3VzKSAvS2V5d29yZHMg
+KCkgL01vZERhdGUgKEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvUHJvZHVjZXIgKFJlcG9ydExh
+YiBQREYgTGlicmFyeSAtIFwob3BlbnNvdXJjZVwpKSAKICAvU3ViamVjdCAodW5zcGVjaWZpZWQp
+IC9UaXRsZSAodW50aXRsZWQpIC9UcmFwcGVkIC9GYWxzZQo+PgplbmRvYmoKNyAwIG9iago8PAov
+Q291bnQgMSAvS2lkcyBbIDQgMCBSIF0gL1R5cGUgL1BhZ2VzCj4+CmVuZG9iago4IDAgb2JqCjw8
+Ci9GaWx0ZXIgWyAvQVNDSUk4NURlY29kZSAvRmxhdGVEZWNvZGUgXSAvTGVuZ3RoIDM0NAo+Pgpz
+dHJlYW0KR2F0bmA2IzIqLCdGNCxTNUszWlQlXnFkPTtXZ2MwPzw0TyQiKFRcTlZHWFlMPUNOOUZt
+SDpqOCpkU0RmKl1ebU5tbGZPIl5gK0Fgcmg5RStKYnRDVjpsI0goXC1qRiY4QiM/L2UjUm47LUZT
+IkkmIy1vOjIxQyVzMUAuRlxkUURwbilpLjpHUm02LTVKLiUvdEtHMV5rVkdvSWpQTm5aPDgqJGRw
+W0IubyFFNklGaENqVCgyJTImTGwsYCVMK08lNlw3QSY3Nj5CcmcxRyNhcixsNmEhTENbNT9PWkRm
+K2JMTSk4U19FTSQhTlU1WipvVHFyZS9pcmltJi1WZS4nW1dnYlwmWFhYbzY5LEpqRiJFaCtNTW40
+ck5KJEpiTzVIbWBjPXVLXF4jXkEkN2pOa3VXX2ZeWlsnITlHNzYlQ0lKMC1bV044OGY1UDcmPjEr
+JlBlNk84fj5lbmRzdHJlYW0KZW5kb2JqCnhyZWYKMCA5CjAwMDAwMDAwMDAgNjU1MzUgZiAKMDAw
+MDAwMDA2MSAwMDAwMCBuIAowMDAwMDAwMTAyIDAwMDAwIG4gCjAwMDAwMDAyMDkgMDAwMDAgbiAK
+MDAwMDAwMDMyMSAwMDAwMCBuIAowMDAwMDAwNTE0IDAwMDAwIG4gCjAwMDAwMDA1ODIgMDAwMDAg
+biAKMDAwMDAwMDg0MyAwMDAwMCBuIAowMDAwMDAwOTAyIDAwMDAwIG4gCnRyYWlsZXIKPDwKL0lE
+IApbPDJjNjJhOGQxYTNlNTI3ZmViMDI0NWRiZjg1ZWEwMDY1PjwyYzYyYThkMWEzZTUyN2ZlYjAy
+NDVkYmY4NWVhMDA2NT5dCiUgUmVwb3J0TGFiIGdlbmVyYXRlZCBQREYgZG9jdW1lbnQgLS0gZGln
+ZXN0IChvcGVuc291cmNlKQoKL0luZm8gNiAwIFIKL1Jvb3QgNSAwIFIKL1NpemUgOQo+PgpzdGFy
+dHhyZWYKMTMzNgolJUVPRgo=
+
+--===============5304610010020684607==--
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Leah Abernathy <leah.abernathy@pinecrestmail.example>
+To: elena@northgateagents.example, priya@riverstonetitle.example
+Subject: RE: File opened: 3881 Alder Ct
+Date: Sun, 15 Nov 2026 05:02:59 +0000
+Message-ID: <T046.3@corpus.firstseen.example>
+Authentication-Results: mx.riverstonetitle.example; spf=pass
+ smtp.mailfrom=pinecrestmail.example; dkim=pass
+ header.d=pinecrestmail.example; dmarc=pass header.from=pinecrestmail.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Got it, thank you. Let me know if you need anything else from me.
+
+Leah
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Leah Abernathy <leah.abernathy@pinecrestmail.example>
+To: elena@northgateagents.example, priya@riverstonetitle.example
+Subject: RE: Closing confirmed: 3881 Alder Ct
+Date: Sun, 15 Nov 2026 19:48:00 +0000
+Message-ID: <T046.4@corpus.firstseen.example>
+Authentication-Results: mx.riverstonetitle.example; spf=pass
+ smtp.mailfrom=pinecrestmail.example; dkim=pass
+ header.d=pinecrestmail.example; dmarc=pass header.from=pinecrestmail.example
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============5415168695894917570=="
+
+--===============5415168695894917570==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Please see my updated wiring instructions attached.
+
+Leah
+
+--===============5415168695894917570==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="wire-instructions.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3Vy
+Y2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAov
+QmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEg
+L1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9u
+dCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9T
+dWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQ29udGVudHMg
+OCAwIFIgL01lZGlhQm94IFsgMCAwIDYxMiA3OTIgXSAvUGFyZW50IDcgMCBSIC9SZXNvdXJjZXMg
+PDwKL0ZvbnQgMSAwIFIgL1Byb2NTZXQgWyAvUERGIC9UZXh0IC9JbWFnZUIgL0ltYWdlQyAvSW1h
+Z2VJIF0KPj4gL1JvdGF0ZSAwIC9UcmFucyA8PAoKPj4gCiAgL1R5cGUgL1BhZ2UKPj4KZW5kb2Jq
+CjUgMCBvYmoKPDwKL1BhZ2VNb2RlIC9Vc2VOb25lIC9QYWdlcyA3IDAgUiAvVHlwZSAvQ2F0YWxv
+Zwo+PgplbmRvYmoKNiAwIG9iago8PAovQXV0aG9yIChhbm9ueW1vdXMpIC9DcmVhdGlvbkRhdGUg
+KEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvQ3JlYXRvciAoYW5vbnltb3VzKSAvS2V5d29yZHMg
+KCkgL01vZERhdGUgKEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvUHJvZHVjZXIgKFJlcG9ydExh
+YiBQREYgTGlicmFyeSAtIFwob3BlbnNvdXJjZVwpKSAKICAvU3ViamVjdCAodW5zcGVjaWZpZWQp
+IC9UaXRsZSAodW50aXRsZWQpIC9UcmFwcGVkIC9GYWxzZQo+PgplbmRvYmoKNyAwIG9iago8PAov
+Q291bnQgMSAvS2lkcyBbIDQgMCBSIF0gL1R5cGUgL1BhZ2VzCj4+CmVuZG9iago4IDAgb2JqCjw8
+Ci9GaWx0ZXIgWyAvQVNDSUk4NURlY29kZSAvRmxhdGVEZWNvZGUgXSAvTGVuZ3RoIDMwOQo+Pgpz
+dHJlYW0KR2F0JkhfLnBoUCYtaCgpOltvT102Skg+MyxjZUNCLDZZck5BQiIvT05ccl1JYUkzZmpx
+ZWZtVSVwbSpfSGhfJGApJk5TKDRrQllFInFsZGUiVSI/PnBMKm9ZNlM9TUQ7NG1eckY3ckJ0Xisw
+YCJgbWFkKiptOFljOXBWXXU8ZVxjTDFSV1ptTUooIkthSHJDa0dnYC0iOi4tYE48KW1JS1pBZzNi
+U2FoVEImLkVRZEY2VGJIbVJDWFItPWdkc2w7SDxZJ01EPS9gKjlOOls+MnFFMVo1czdQR1tvSzFn
+ZWxiRiorTGhhN0g6Oj1ITTk8PENnQFc+VGBpRV4kNDY4Z045alhGR2A+Lj80W0RUJTJbXmo+LVpY
+UUJBL2dsN1wlKW44SS1ZKklgR3BpJFV0Jk4pWn4+ZW5kc3RyZWFtCmVuZG9iagp4cmVmCjAgOQow
+MDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwNjEgMDAwMDAgbiAKMDAwMDAwMDEwMiAwMDAwMCBu
+IAowMDAwMDAwMjA5IDAwMDAwIG4gCjAwMDAwMDAzMjEgMDAwMDAgbiAKMDAwMDAwMDUxNCAwMDAw
+MCBuIAowMDAwMDAwNTgyIDAwMDAwIG4gCjAwMDAwMDA4NDMgMDAwMDAgbiAKMDAwMDAwMDkwMiAw
+MDAwMCBuIAp0cmFpbGVyCjw8Ci9JRCAKWzxhMjU2OWVlZGEzYjk0MzcwZDUyZmRhODRmNWU0YTEx
+Yz48YTI1NjllZWRhM2I5NDM3MGQ1MmZkYTg0ZjVlNGExMWM+XQolIFJlcG9ydExhYiBnZW5lcmF0
+ZWQgUERGIGRvY3VtZW50IC0tIGRpZ2VzdCAob3BlbnNvdXJjZSkKCi9JbmZvIDYgMCBSCi9Sb290
+IDUgMCBSCi9TaXplIDkKPj4Kc3RhcnR4cmVmCjEzMDEKJSVFT0YK
+
+--===============5415168695894917570==--
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Priya Fairbanks <priya@riverstonetitle.example>
+To: elena@northgateagents.example, leah.abernathy@pinecrestmail.example
+Subject: Closing confirmed: 3881 Alder Ct
+Date: Mon, 16 Nov 2026 04:19:48 +0000
+Message-ID: <T046.5@corpus.firstseen.example>
+Authentication-Results: mx.riverstonetitle.example; spf=pass
+ smtp.mailfrom=riverstonetitle.example; dkim=pass
+ header.d=riverstonetitle.example; dmarc=pass
+ header.from=riverstonetitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Everyone, closing is confirmed. Proceeds go out to the accounts on file after=
+ recording.
+
+Priya Fairbanks
+Escrow Officer, Riverstone Title
+Main office (713) 555-0192
+

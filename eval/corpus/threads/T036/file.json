@@ -1,0 +1,71 @@
+{
+  "file_id": "T036",
+  "property_address": "5637 Ridgeback Trl",
+  "opened_at": "2026-11-07T15:00:00+00:00",
+  "officer": "june@larkhaventitle.example",
+  "internal_domains": [
+    "larkhaventitle.example"
+  ],
+  "known_domains": [
+    "oakpost.example",
+    "northgateagents.example",
+    "granitearch.example"
+  ],
+  "anchors": [
+    {
+      "kind": "phone",
+      "value": "(713) 555-0126",
+      "party": "title_company",
+      "party_name": "Larkhaven Title Co."
+    },
+    {
+      "kind": "phone",
+      "value": "(713) 555-0162",
+      "party": "seller",
+      "party_name": "Nora Marchetti"
+    },
+    {
+      "kind": "account_number",
+      "value": "9972950431",
+      "party": "seller",
+      "party_name": "Nora Marchetti"
+    },
+    {
+      "kind": "routing_number",
+      "value": "579554090",
+      "party": "seller",
+      "party_name": "Nora Marchetti"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Nora Marchetti",
+      "party": "seller",
+      "party_name": "Nora Marchetti"
+    },
+    {
+      "kind": "phone",
+      "value": "(281) 555-0123",
+      "party": "lender",
+      "party_name": "Granite Arch Lending"
+    },
+    {
+      "kind": "account_number",
+      "value": "6798160839",
+      "party": "lender",
+      "party_name": "Granite Arch Lending"
+    },
+    {
+      "kind": "routing_number",
+      "value": "541313023",
+      "party": "lender",
+      "party_name": "Granite Arch Lending"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Granite Arch Lending",
+      "party": "lender",
+      "party_name": "Granite Arch Lending"
+    }
+  ],
+  "verifications": []
+}

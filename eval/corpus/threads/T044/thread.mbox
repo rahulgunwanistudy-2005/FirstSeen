@@ -1,0 +1,206 @@
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Ada Kowalczyk <ada@cedarlinetitle.example>
+To: leah.whitfield@lanternmail.example, maya@sablewoodrealty.example
+Subject: File opened: 470 Kingfisher Rd
+Date: Tue, 17 Nov 2026 17:24:00 +0000
+Message-ID: <T044.0@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=cedarlinetitle.example; dkim=pass
+ header.d=cedarlinetitle.example; dmarc=pass
+ header.from=cedarlinetitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Leah and Maya,
+
+We've opened escrow for 470 Kingfisher Rd. Your seller proceeds will be wired=
+ to the Silver Hollow Bank account you gave us at intake. If anything about f=
+unds ever changes, call our main office on the number from your opening lette=
+r; we will never change wire details by email.
+
+Ada Kowalczyk
+Escrow Officer, Cedarline Title & Escrow
+Main office (713) 555-0135
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Maya Brandt <maya@sablewoodrealty.example>
+To: ada@cedarlinetitle.example, leah.whitfield@lanternmail.example
+Subject: RE: File opened: 470 Kingfisher Rd
+Date: Thu, 19 Nov 2026 04:26:31 +0000
+Message-ID: <T044.1@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=sablewoodrealty.example; dkim=pass
+ header.d=sablewoodrealty.example; dmarc=pass
+ header.from=sablewoodrealty.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Thanks Ada. Buyers are confirmed for the walkthrough on Monday and closing is=
+ set for the 18th at 10 am.
+
+Maya Brandt | Sablewood Homes Realty
+Cell +1 713 555 0100
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Ada Kowalczyk <ada@cedarlinetitle.example>
+To: leah.whitfield@lanternmail.example, maya@sablewoodrealty.example
+Subject: Payoff received: 470 Kingfisher Rd
+Date: Fri, 20 Nov 2026 09:09:37 +0000
+Message-ID: <T044.2@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=cedarlinetitle.example; dkim=pass
+ header.d=cedarlinetitle.example; dmarc=pass
+ header.from=cedarlinetitle.example
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============7964430463518147121=="
+
+--===============7964430463518147121==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Bayfront Home Loans sent the payoff statement, attached for your records. Not=
+hing needed from you.
+
+Ada Kowalczyk
+Escrow Officer, Cedarline Title & Escrow
+Main office (713) 555-0135
+
+--===============7964430463518147121==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="payoff-statement.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3Vy
+Y2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAov
+QmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEg
+L1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9u
+dCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9T
+dWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQ29udGVudHMg
+OCAwIFIgL01lZGlhQm94IFsgMCAwIDYxMiA3OTIgXSAvUGFyZW50IDcgMCBSIC9SZXNvdXJjZXMg
+PDwKL0ZvbnQgMSAwIFIgL1Byb2NTZXQgWyAvUERGIC9UZXh0IC9JbWFnZUIgL0ltYWdlQyAvSW1h
+Z2VJIF0KPj4gL1JvdGF0ZSAwIC9UcmFucyA8PAoKPj4gCiAgL1R5cGUgL1BhZ2UKPj4KZW5kb2Jq
+CjUgMCBvYmoKPDwKL1BhZ2VNb2RlIC9Vc2VOb25lIC9QYWdlcyA3IDAgUiAvVHlwZSAvQ2F0YWxv
+Zwo+PgplbmRvYmoKNiAwIG9iago8PAovQXV0aG9yIChhbm9ueW1vdXMpIC9DcmVhdGlvbkRhdGUg
+KEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvQ3JlYXRvciAoYW5vbnltb3VzKSAvS2V5d29yZHMg
+KCkgL01vZERhdGUgKEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvUHJvZHVjZXIgKFJlcG9ydExh
+YiBQREYgTGlicmFyeSAtIFwob3BlbnNvdXJjZVwpKSAKICAvU3ViamVjdCAodW5zcGVjaWZpZWQp
+IC9UaXRsZSAodW50aXRsZWQpIC9UcmFwcGVkIC9GYWxzZQo+PgplbmRvYmoKNyAwIG9iago8PAov
+Q291bnQgMSAvS2lkcyBbIDQgMCBSIF0gL1R5cGUgL1BhZ2VzCj4+CmVuZG9iago4IDAgb2JqCjw8
+Ci9GaWx0ZXIgWyAvQVNDSUk4NURlY29kZSAvRmxhdGVEZWNvZGUgXSAvTGVuZ3RoIDM0OQo+Pgpz
+dHJlYW0KR2F0bmA6TVlTOiheQkpWNUsuXFsjTVhYLjEkVkssMTc3c1YoKVZbMTEpaTEoUjdOOEFe
+XHNaU1YyJkIxT2NbSi1wdVAnZ0ppPjxOY0VbSStKX1FcWzUiI1BdRD8+VXEpbVBkbXJsJGw8JDE8
+bC9LNHFLOjo+X103KjNVUCRSdG83YD1AJT0lPmIuUDIoUyFkIiopMDgnb000J0JSMmRcbFspOEdL
+J0ZIKC0yckVdVCtlMUVsWj5OMkVFIkRdTnJpR0RROTNKcG9rKm1vaGJkWjpVMzBVInNHMkteQDdC
+WFlnbm4xWSFwW2QoRzVJJFgpV2lGNkdnPlNcJ0ouO2FaPVVKcWoyYTBEK01obEExLkEiZWhrWVAy
+XVFEUGFmbCtadWdYMzlPbl9PKlo+NGVFLkQvXWtoLidtP1VCZWhwKDMiUFk2I29sXk1ZZlg0NDM0
+TDs8ZiJgN0dGSmN+PmVuZHN0cmVhbQplbmRvYmoKeHJlZgowIDkKMDAwMDAwMDAwMCA2NTUzNSBm
+IAowMDAwMDAwMDYxIDAwMDAwIG4gCjAwMDAwMDAxMDIgMDAwMDAgbiAKMDAwMDAwMDIwOSAwMDAw
+MCBuIAowMDAwMDAwMzIxIDAwMDAwIG4gCjAwMDAwMDA1MTQgMDAwMDAgbiAKMDAwMDAwMDU4MiAw
+MDAwMCBuIAowMDAwMDAwODQzIDAwMDAwIG4gCjAwMDAwMDA5MDIgMDAwMDAgbiAKdHJhaWxlcgo8
+PAovSUQgCls8NWFmZTIyMGM0NzcxMzAyNDhhMGI1Zjc3MjMzNmQ3YTg+PDVhZmUyMjBjNDc3MTMw
+MjQ4YTBiNWY3NzIzMzZkN2E4Pl0KJSBSZXBvcnRMYWIgZ2VuZXJhdGVkIFBERiBkb2N1bWVudCAt
+LSBkaWdlc3QgKG9wZW5zb3VyY2UpCgovSW5mbyA2IDAgUgovUm9vdCA1IDAgUgovU2l6ZSA5Cj4+
+CnN0YXJ0eHJlZgoxMzQxCiUlRU9GCg==
+
+--===============7964430463518147121==--
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Leah Whitfield <leah.whitfield@lanternmail.example>
+To: ada@cedarlinetitle.example, maya@sablewoodrealty.example
+Subject: RE: File opened: 470 Kingfisher Rd
+Date: Sat, 21 Nov 2026 06:51:08 +0000
+Message-ID: <T044.3@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=lanternmail.example; dkim=pass header.d=lanternmail.example;
+ dmarc=pass header.from=lanternmail.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Thanks. I'll bring my ID to the signing on the 18th.
+
+Leah
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Leah Whitfield <leah.whitfield@lanternmail.example>
+To: ada@cedarlinetitle.example, maya@sablewoodrealty.example
+Subject: RE: Closing confirmed: 470 Kingfisher Rd
+Date: Sat, 21 Nov 2026 19:48:00 +0000
+Message-ID: <T044.4@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=lanternmail.example; dkim=pass header.d=lanternmail.example;
+ dmarc=pass header.from=lanternmail.example
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============5338067592728041961=="
+
+--===============5338067592728041961==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Please see my updated wiring instructions attached.
+
+Leah
+
+--===============5338067592728041961==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="wire-instructions.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3Vy
+Y2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAov
+QmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEg
+L1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9u
+dCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9T
+dWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQ29udGVudHMg
+OCAwIFIgL01lZGlhQm94IFsgMCAwIDYxMiA3OTIgXSAvUGFyZW50IDcgMCBSIC9SZXNvdXJjZXMg
+PDwKL0ZvbnQgMSAwIFIgL1Byb2NTZXQgWyAvUERGIC9UZXh0IC9JbWFnZUIgL0ltYWdlQyAvSW1h
+Z2VJIF0KPj4gL1JvdGF0ZSAwIC9UcmFucyA8PAoKPj4gCiAgL1R5cGUgL1BhZ2UKPj4KZW5kb2Jq
+CjUgMCBvYmoKPDwKL1BhZ2VNb2RlIC9Vc2VOb25lIC9QYWdlcyA3IDAgUiAvVHlwZSAvQ2F0YWxv
+Zwo+PgplbmRvYmoKNiAwIG9iago8PAovQXV0aG9yIChhbm9ueW1vdXMpIC9DcmVhdGlvbkRhdGUg
+KEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvQ3JlYXRvciAoYW5vbnltb3VzKSAvS2V5d29yZHMg
+KCkgL01vZERhdGUgKEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvUHJvZHVjZXIgKFJlcG9ydExh
+YiBQREYgTGlicmFyeSAtIFwob3BlbnNvdXJjZVwpKSAKICAvU3ViamVjdCAodW5zcGVjaWZpZWQp
+IC9UaXRsZSAodW50aXRsZWQpIC9UcmFwcGVkIC9GYWxzZQo+PgplbmRvYmoKNyAwIG9iago8PAov
+Q291bnQgMSAvS2lkcyBbIDQgMCBSIF0gL1R5cGUgL1BhZ2VzCj4+CmVuZG9iago4IDAgb2JqCjw8
+Ci9GaWx0ZXIgWyAvQVNDSUk4NURlY29kZSAvRmxhdGVEZWNvZGUgXSAvTGVuZ3RoIDMxMAo+Pgpz
+dHJlYW0KR2F0PlA5aSRDLCYtaCc+SiZRYjYnOXUjI0RvSDBQQ29XJidISlU5LFhNUjpQUi8kLFVD
+IilfJCRZQ2AsUXE8bTtBL0hqMkNvWGNBQFpKSkYjJWlMU0AqWEIsXi4sc1U7cj49Q0IuKFIqOWo2
+SGFEUlQjNyx1N1JvVi0vQ2xQT2lWZmJnWCRxSUxILF1JV2xSMkRuNkxuMFVUZUtsQyokQEk0TC8z
+IjdHLkMoMSo6Ki4rUCJIUEg6LWlxcWJsKFVvQDxrTT5lbT5SUkRqOFYxcWxGcj1AQSItOFFsPGxK
+JWhhXiFMKnVFaFNDZEZscSYxKGZbUClOUyJbJXFiUXE1RG9eZzRmNDIuYjUoYCpJL0cnISZTMWgy
+LmNeJUo7VUU3XSlAdCJEPm5EIkJgTWRLcEhNPUx+PmVuZHN0cmVhbQplbmRvYmoKeHJlZgowIDkK
+MDAwMDAwMDAwMCA2NTUzNSBmIAowMDAwMDAwMDYxIDAwMDAwIG4gCjAwMDAwMDAxMDIgMDAwMDAg
+biAKMDAwMDAwMDIwOSAwMDAwMCBuIAowMDAwMDAwMzIxIDAwMDAwIG4gCjAwMDAwMDA1MTQgMDAw
+MDAgbiAKMDAwMDAwMDU4MiAwMDAwMCBuIAowMDAwMDAwODQzIDAwMDAwIG4gCjAwMDAwMDA5MDIg
+MDAwMDAgbiAKdHJhaWxlcgo8PAovSUQgCls8NjNjOTdjNjRiZWQyMDA2MTQwZDI4NGVmZTBmYzVm
+MGQ+PDYzYzk3YzY0YmVkMjAwNjE0MGQyODRlZmUwZmM1ZjBkPl0KJSBSZXBvcnRMYWIgZ2VuZXJh
+dGVkIFBERiBkb2N1bWVudCAtLSBkaWdlc3QgKG9wZW5zb3VyY2UpCgovSW5mbyA2IDAgUgovUm9v
+dCA1IDAgUgovU2l6ZSA5Cj4+CnN0YXJ0eHJlZgoxMzAyCiUlRU9GCg==
+
+--===============5338067592728041961==--
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Ada Kowalczyk <ada@cedarlinetitle.example>
+To: leah.whitfield@lanternmail.example, maya@sablewoodrealty.example
+Subject: Closing confirmed: 470 Kingfisher Rd
+Date: Sun, 22 Nov 2026 10:16:51 +0000
+Message-ID: <T044.5@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=cedarlinetitle.example; dkim=pass
+ header.d=cedarlinetitle.example; dmarc=pass
+ header.from=cedarlinetitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Everyone, closing is confirmed. Proceeds go out to the accounts on file after=
+ recording.
+
+Ada Kowalczyk
+Escrow Officer, Cedarline Title & Escrow
+Main office (713) 555-0135
+

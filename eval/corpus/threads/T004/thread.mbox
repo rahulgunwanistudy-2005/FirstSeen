@@ -1,0 +1,146 @@
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Nora Fairbanks <nora@copperfieldescrow.example>
+To: harper@sablewoodrealty.example, june.castellanos@brightinbox.example
+Subject: File opened: 6143 Willow Bend Dr
+Date: Tue, 10 Nov 2026 17:24:00 +0000
+Message-ID: <T004.0@corpus.firstseen.example>
+Authentication-Results: mx.copperfieldescrow.example; spf=pass
+ smtp.mailfrom=copperfieldescrow.example; dkim=pass
+ header.d=copperfieldescrow.example; dmarc=pass
+ header.from=copperfieldescrow.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi June and Harper,
+
+We've opened escrow for 6143 Willow Bend Dr. Your seller proceeds will be wir=
+ed to the Juniper State Bank account you gave us at intake. If anything about=
+ funds ever changes, call our main office on the number from your opening let=
+ter; we will never change wire details by email.
+
+Nora Fairbanks
+Escrow Officer, Copperfield Escrow
+Main office (713) 555-0103
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Harper Marchetti <harper@sablewoodrealty.example>
+To: june.castellanos@brightinbox.example, nora@copperfieldescrow.example
+Subject: RE: File opened: 6143 Willow Bend Dr
+Date: Thu, 12 Nov 2026 06:58:14 +0000
+Message-ID: <T004.1@corpus.firstseen.example>
+Authentication-Results: mx.copperfieldescrow.example; spf=pass
+ smtp.mailfrom=sablewoodrealty.example; dkim=pass
+ header.d=sablewoodrealty.example; dmarc=pass
+ header.from=sablewoodrealty.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Appreciate it. The buyers' lender says the appraisal came in on value.
+
+Harper Marchetti | Sablewood Homes Realty
+Cell +1 713 555 0151
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Nora Fairbanks <nora@copperfieldescrow.example>
+To: harper@sablewoodrealty.example, june.castellanos@brightinbox.example
+Subject: Payoff received: 6143 Willow Bend Dr
+Date: Fri, 13 Nov 2026 01:28:28 +0000
+Message-ID: <T004.2@corpus.firstseen.example>
+Authentication-Results: mx.copperfieldescrow.example; spf=pass
+ smtp.mailfrom=copperfieldescrow.example; dkim=pass
+ header.d=copperfieldescrow.example; dmarc=pass
+ header.from=copperfieldescrow.example
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============2443264896027654072=="
+
+--===============2443264896027654072==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Kestrel Mortgage sent the payoff statement, attached for your records. Nothin=
+g needed from you.
+
+Nora Fairbanks
+Escrow Officer, Copperfield Escrow
+Main office (713) 555-0103
+
+--===============2443264896027654072==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="payoff-statement.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3Vy
+Y2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAov
+QmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEg
+L1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9u
+dCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9T
+dWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQ29udGVudHMg
+OCAwIFIgL01lZGlhQm94IFsgMCAwIDYxMiA3OTIgXSAvUGFyZW50IDcgMCBSIC9SZXNvdXJjZXMg
+PDwKL0ZvbnQgMSAwIFIgL1Byb2NTZXQgWyAvUERGIC9UZXh0IC9JbWFnZUIgL0ltYWdlQyAvSW1h
+Z2VJIF0KPj4gL1JvdGF0ZSAwIC9UcmFucyA8PAoKPj4gCiAgL1R5cGUgL1BhZ2UKPj4KZW5kb2Jq
+CjUgMCBvYmoKPDwKL1BhZ2VNb2RlIC9Vc2VOb25lIC9QYWdlcyA3IDAgUiAvVHlwZSAvQ2F0YWxv
+Zwo+PgplbmRvYmoKNiAwIG9iago8PAovQXV0aG9yIChhbm9ueW1vdXMpIC9DcmVhdGlvbkRhdGUg
+KEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvQ3JlYXRvciAoYW5vbnltb3VzKSAvS2V5d29yZHMg
+KCkgL01vZERhdGUgKEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvUHJvZHVjZXIgKFJlcG9ydExh
+YiBQREYgTGlicmFyeSAtIFwob3BlbnNvdXJjZVwpKSAKICAvU3ViamVjdCAodW5zcGVjaWZpZWQp
+IC9UaXRsZSAodW50aXRsZWQpIC9UcmFwcGVkIC9GYWxzZQo+PgplbmRvYmoKNyAwIG9iago8PAov
+Q291bnQgMSAvS2lkcyBbIDQgMCBSIF0gL1R5cGUgL1BhZ2VzCj4+CmVuZG9iago4IDAgb2JqCjw8
+Ci9GaWx0ZXIgWyAvQVNDSUk4NURlY29kZSAvRmxhdGVEZWNvZGUgXSAvTGVuZ3RoIDM0Nwo+Pgpz
+dHJlYW0KR2F0bmA2IzQ9ayheQXAxXlolRUFAJTFNbGA3ZUc9b0oxT2siI0JBL2VQcmleTS5EYi1e
+TCgmUkdqblRKI3MhQmdrUGBJcChxNTozW3FwUl1pR2hVOCMkJDZMIixDJmZWP1lrSGg0MnJKUic/
+OkVUYys+SG89KCheKixDaD9mbEZOISxIKS1PXTBHTSZeX0osbUJhNjVLZ1I0L15mbUxiSEMrT2Ro
+SGJEQjpfMjE5bShBdSIlR2ZoLmMtZVIoX3A+NzpQKGQqTk9XbzBHWlosJVJaJHU+NlIjTVVTNVY1
+Kl1ZZi1uJCdsamtKRktBNEA9QVA5KUFrcyVAX2NMcDZlTm81dUdccFhlITc3bz5zOFQuQSJrRT5E
+QW9MQl9WTm03SD49YFRbZUFDRzZickNNOjY4WTpCMUA6cCcyYDVdPFNANjgjPFtqKS8lbWAzOSFR
+JldUal5gJzwyfj5lbmRzdHJlYW0KZW5kb2JqCnhyZWYKMCA5CjAwMDAwMDAwMDAgNjU1MzUgZiAK
+MDAwMDAwMDA2MSAwMDAwMCBuIAowMDAwMDAwMTAyIDAwMDAwIG4gCjAwMDAwMDAyMDkgMDAwMDAg
+biAKMDAwMDAwMDMyMSAwMDAwMCBuIAowMDAwMDAwNTE0IDAwMDAwIG4gCjAwMDAwMDA1ODIgMDAw
+MDAgbiAKMDAwMDAwMDg0MyAwMDAwMCBuIAowMDAwMDAwOTAyIDAwMDAwIG4gCnRyYWlsZXIKPDwK
+L0lEIApbPDFlNGNlMTBiNGRmZjIxMTUwN2RhOWM0OTdkZjFmNWEwPjwxZTRjZTEwYjRkZmYyMTE1
+MDdkYTljNDk3ZGYxZjVhMD5dCiUgUmVwb3J0TGFiIGdlbmVyYXRlZCBQREYgZG9jdW1lbnQgLS0g
+ZGlnZXN0IChvcGVuc291cmNlKQoKL0luZm8gNiAwIFIKL1Jvb3QgNSAwIFIKL1NpemUgOQo+Pgpz
+dGFydHhyZWYKMTMzOQolJUVPRgo=
+
+--===============2443264896027654072==--
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: June Castellanos <june.castellanos@brightinbox.example>
+To: harper@sablewoodrealty.example, nora@copperfieldescrow.example
+Subject: RE: File opened: 6143 Willow Bend Dr
+Date: Sat, 14 Nov 2026 12:25:36 +0000
+Message-ID: <T004.3@corpus.firstseen.example>
+Authentication-Results: mx.copperfieldescrow.example; spf=pass
+ smtp.mailfrom=brightinbox.example; dkim=pass header.d=brightinbox.example;
+ dmarc=pass header.from=brightinbox.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Got it, thank you. Let me know if you need anything else from me.
+
+June
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Nora Fairbanks <nora@copperfieldescrow.example>
+To: harper@sablewoodrealty.example, june.castellanos@brightinbox.example
+Subject: Closing confirmed: 6143 Willow Bend Dr
+Date: Sun, 15 Nov 2026 07:26:20 +0000
+Message-ID: <T004.4@corpus.firstseen.example>
+Authentication-Results: mx.copperfieldescrow.example; spf=pass
+ smtp.mailfrom=copperfieldescrow.example; dkim=pass
+ header.d=copperfieldescrow.example; dmarc=pass
+ header.from=copperfieldescrow.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Everyone, closing is confirmed. Proceeds go out to the accounts on file after=
+ recording.
+
+Nora Fairbanks
+Escrow Officer, Copperfield Escrow
+Main office (713) 555-0103
+

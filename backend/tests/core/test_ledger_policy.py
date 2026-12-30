@@ -22,32 +22,58 @@ from firstseen.core.policy import FindingLevel, WireStatus, evaluate
 from tests.factories import OPENED, closing_file, verification
 
 
-def mention(kind: ContactKind, value: str, *, day: int = 2, msg: str = "m1",
-            sender: str = "grant@pinecrestmail.example",
-            purpose: Purpose = Purpose.NONE, channel: Channel = Channel.EMAIL_BODY,
-            party: Party = Party.SELLER) -> Mention:
+def mention(
+    kind: ContactKind,
+    value: str,
+    *,
+    day: int = 2,
+    msg: str = "m1",
+    sender: str = "grant@pinecrestmail.example",
+    purpose: Purpose = Purpose.NONE,
+    channel: Channel = Channel.EMAIL_BODY,
+    party: Party = Party.SELLER,
+) -> Mention:
     ident = identity(kind, value)
     assert ident
-    item = ExtractedItem(kind=kind, value=value, quote=f"... {value} ...", purpose=purpose,
-                         party=party)
-    return Mention(key=ident[0], kind=kind, display=ident[1], item=item,
-                   location=Location(message_id=msg), channel=channel,
-                   at=OPENED + timedelta(days=day), introduced_by=sender, segment_id=msg)
+    item = ExtractedItem(
+        kind=kind, value=value, quote=f"... {value} ...", purpose=purpose, party=party
+    )
+    return Mention(
+        key=ident[0],
+        kind=kind,
+        display=ident[1],
+        item=item,
+        location=Location(message_id=msg),
+        channel=channel,
+        at=OPENED + timedelta(days=day),
+        introduced_by=sender,
+        segment_id=msg,
+    )
 
 
 def decisions(msg: str, change: float, ask: float, conf: float | None = None) -> MessageDecisions:
     def answer(q: str, p: float) -> DecisionAnswer:
-        return DecisionAnswer(question=q, probability=p,
-                              confidence=conf if conf is not None else max(p, 1 - p),
-                              source="test")
-    return MessageDecisions(message_id=msg, answers=(answer("changes_payment", change),
-                                                     answer("asks_contact", ask)))
+        return DecisionAnswer(
+            question=q,
+            probability=p,
+            confidence=conf if conf is not None else max(p, 1 - p),
+            source="test",
+        )
+
+    return MessageDecisions(
+        message_id=msg, answers=(answer("changes_payment", change), answer("asks_contact", ask))
+    )
 
 
 def test_anchors_and_first_seen() -> None:
     f = closing_file()
-    ledger = build_ledger(f, [mention(ContactKind.PHONE, "713.555.0142"),
-                              mention(ContactKind.PHONE, "832-555-0199", day=3)])
+    ledger = build_ledger(
+        f,
+        [
+            mention(ContactKind.PHONE, "713.555.0142"),
+            mention(ContactKind.PHONE, "832-555-0199", day=3),
+        ],
+    )
     on_file = ledger.contact("phone:+17135550142")
     new = ledger.contact("phone:+18325550199")
     assert on_file and on_file.status is ContactStatus.ON_FILE and on_file.sightings == 1
@@ -57,11 +83,13 @@ def test_anchors_and_first_seen() -> None:
 
 def test_internal_first_appearance_is_trusted_but_later_repeat_is_not() -> None:
     f = closing_file()
-    internal = mention(ContactKind.PHONE, "713-555-0150", msg="i1",
-                       sender="maya@cedarlinetitle.example", day=2)
+    internal = mention(
+        ContactKind.PHONE, "713-555-0150", msg="i1", sender="maya@cedarlinetitle.example", day=2
+    )
     fraud = mention(ContactKind.PHONE, "832-555-0199", msg="x1", day=3)
-    officer_repeats = mention(ContactKind.PHONE, "832-555-0199", msg="i2",
-                              sender="maya@cedarlinetitle.example", day=4)
+    officer_repeats = mention(
+        ContactKind.PHONE, "832-555-0199", msg="i2", sender="maya@cedarlinetitle.example", day=4
+    )
     ledger = build_ledger(f, [internal, fraud, officer_repeats], frozenset({"i1", "i2"}))
     assert ledger.contact("phone:+17135550150").status is ContactStatus.INTERNAL  # type: ignore[union-attr]
     assert ledger.contact("phone:+18325550199").status is ContactStatus.NEW  # type: ignore[union-attr]
@@ -89,16 +117,19 @@ def test_chain_is_deterministic_and_tamper_evident() -> None:
     assert not verify_chain(f.file_id, list(reversed(a.events)))
 
 
-def _verdict(ms: list[Mention], d: dict[str, MessageDecisions] | None = None,
-             f=None):  # type: ignore[no-untyped-def]
+def _verdict(ms: list[Mention], d: dict[str, MessageDecisions] | None = None, f=None):  # type: ignore[no-untyped-def]
     f = f or closing_file()
     ledger = build_ledger(f, ms)
     return evaluate(f, ledger, ms, d or {}, [], verify_chain(f.file_id, ledger.events))
 
 
 def test_clear_when_everything_traces_to_the_file() -> None:
-    v = _verdict([mention(ContactKind.ACCOUNT, "004512338870"),
-                  mention(ContactKind.PHONE, "(713) 555-0142", purpose=Purpose.CALLBACK)])
+    v = _verdict(
+        [
+            mention(ContactKind.ACCOUNT, "004512338870"),
+            mention(ContactKind.PHONE, "(713) 555-0142", purpose=Purpose.CALLBACK),
+        ]
+    )
     assert v.status is WireStatus.CLEAR and v.findings == ()
 
 
@@ -125,8 +156,7 @@ def test_new_signature_number_depends_on_the_message() -> None:
 
 def test_unsure_or_missing_model_goes_to_review() -> None:
     sig = mention(ContactKind.PHONE, "469-555-0163", purpose=Purpose.SIGNATURE)
-    assert _verdict([sig], {"m1": decisions("m1", 0.3, 0.3, conf=0.6)}).status \
-        is WireStatus.REVIEW
+    assert _verdict([sig], {"m1": decisions("m1", 0.3, 0.3, conf=0.6)}).status is WireStatus.REVIEW
     assert _verdict([sig], {}).status is WireStatus.REVIEW
 
 

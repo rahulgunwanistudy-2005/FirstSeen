@@ -13,8 +13,14 @@ from firstseen.core.normalize import (
 
 
 @pytest.mark.parametrize(
-    "raw", ["(713) 555-0142", "713.555.0142", "+1 713 555 0142", "713-555-0142 ext. 4",
-            "１(713)５５５-0142"]
+    "raw",
+    [
+        "(713) 555-0142",
+        "713.555.0142",
+        "+1 713 555 0142",
+        "713-555-0142 ext. 4",
+        "１(713)５５５-0142",
+    ],
 )
 def test_phone_formats_share_one_key(raw: str) -> None:
     assert identity(ContactKind.PHONE, raw) == ("phone:+17135550142", "(713) 555-0142")

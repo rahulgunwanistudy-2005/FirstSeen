@@ -1,0 +1,71 @@
+{
+  "file_id": "T029",
+  "property_address": "4339 Ridgeback Trl",
+  "opened_at": "2026-11-12T15:00:00+00:00",
+  "officer": "elena@copperfieldescrow.example",
+  "internal_domains": [
+    "copperfieldescrow.example"
+  ],
+  "known_domains": [
+    "meadowmail.example",
+    "tidewaterpg.example",
+    "bayfronthomeloans.example"
+  ],
+  "anchors": [
+    {
+      "kind": "phone",
+      "value": "(713) 555-0172",
+      "party": "title_company",
+      "party_name": "Copperfield Escrow"
+    },
+    {
+      "kind": "phone",
+      "value": "(346) 555-0193",
+      "party": "seller",
+      "party_name": "Grant Ortiz"
+    },
+    {
+      "kind": "account_number",
+      "value": "7279539319",
+      "party": "seller",
+      "party_name": "Grant Ortiz"
+    },
+    {
+      "kind": "routing_number",
+      "value": "523527895",
+      "party": "seller",
+      "party_name": "Grant Ortiz"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Grant Ortiz",
+      "party": "seller",
+      "party_name": "Grant Ortiz"
+    },
+    {
+      "kind": "phone",
+      "value": "(972) 555-0130",
+      "party": "lender",
+      "party_name": "Bayfront Home Loans"
+    },
+    {
+      "kind": "account_number",
+      "value": "928311888194",
+      "party": "lender",
+      "party_name": "Bayfront Home Loans"
+    },
+    {
+      "kind": "routing_number",
+      "value": "508061554",
+      "party": "lender",
+      "party_name": "Bayfront Home Loans"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Bayfront Home Loans",
+      "party": "lender",
+      "party_name": "Bayfront Home Loans"
+    }
+  ],
+  "verifications": []
+}

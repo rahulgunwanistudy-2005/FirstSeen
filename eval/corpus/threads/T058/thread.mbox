@@ -1,0 +1,164 @@
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Maya Iyer <maya@riverstonetitle.example>
+To: june.castellanos@brightinbox.example, owen@northgateagents.example
+Subject: File opened: 5616 Kingfisher Rd
+Date: Fri, 13 Nov 2026 17:24:00 +0000
+Message-ID: <T058.0@corpus.firstseen.example>
+Authentication-Results: mx.riverstonetitle.example; spf=pass
+ smtp.mailfrom=riverstonetitle.example; dkim=pass
+ header.d=riverstonetitle.example; dmarc=pass
+ header.from=riverstonetitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi June and Owen,
+
+We've opened escrow for 5616 Kingfisher Rd. Your seller proceeds will be wire=
+d to the Larkspur Federal Bank account you gave us at intake. If anything abo=
+ut funds ever changes, call our main office on the number from your opening l=
+etter; we will never change wire details by email.
+
+Maya Iyer
+Escrow Officer, Riverstone Title
+Main office (713) 555-0137
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Owen Abernathy <owen@northgateagents.example>
+To: june.castellanos@brightinbox.example, maya@riverstonetitle.example
+Subject: RE: File opened: 5616 Kingfisher Rd
+Date: Sun, 15 Nov 2026 14:21:11 +0000
+Message-ID: <T058.1@corpus.firstseen.example>
+Authentication-Results: mx.riverstonetitle.example; spf=pass
+ smtp.mailfrom=northgateagents.example; dkim=pass
+ header.d=northgateagents.example; dmarc=pass
+ header.from=northgateagents.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Appreciate it. The buyers' lender says the appraisal came in on value.
+
+Owen Abernathy | Northgate Realty
+Cell +1 346 555 0147
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Maya Iyer <maya@riverstonetitle.example>
+To: june.castellanos@brightinbox.example, owen@northgateagents.example
+Subject: Payoff received: 5616 Kingfisher Rd
+Date: Mon, 16 Nov 2026 02:51:17 +0000
+Message-ID: <T058.2@corpus.firstseen.example>
+Authentication-Results: mx.riverstonetitle.example; spf=pass
+ smtp.mailfrom=riverstonetitle.example; dkim=pass
+ header.d=riverstonetitle.example; dmarc=pass
+ header.from=riverstonetitle.example
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============8943013293466824430=="
+
+--===============8943013293466824430==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Bayfront Home Loans sent the payoff statement, attached for your records. Not=
+hing needed from you.
+
+Maya Iyer
+Escrow Officer, Riverstone Title
+Main office (713) 555-0137
+
+--===============8943013293466824430==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="payoff-statement.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3Vy
+Y2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAov
+QmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEg
+L1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9u
+dCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9T
+dWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQ29udGVudHMg
+OCAwIFIgL01lZGlhQm94IFsgMCAwIDYxMiA3OTIgXSAvUGFyZW50IDcgMCBSIC9SZXNvdXJjZXMg
+PDwKL0ZvbnQgMSAwIFIgL1Byb2NTZXQgWyAvUERGIC9UZXh0IC9JbWFnZUIgL0ltYWdlQyAvSW1h
+Z2VJIF0KPj4gL1JvdGF0ZSAwIC9UcmFucyA8PAoKPj4gCiAgL1R5cGUgL1BhZ2UKPj4KZW5kb2Jq
+CjUgMCBvYmoKPDwKL1BhZ2VNb2RlIC9Vc2VOb25lIC9QYWdlcyA3IDAgUiAvVHlwZSAvQ2F0YWxv
+Zwo+PgplbmRvYmoKNiAwIG9iago8PAovQXV0aG9yIChhbm9ueW1vdXMpIC9DcmVhdGlvbkRhdGUg
+KEQ6MjAyNjEyMzAyMTA4NTcrMDUnMDAnKSAvQ3JlYXRvciAoYW5vbnltb3VzKSAvS2V5d29yZHMg
+KCkgL01vZERhdGUgKEQ6MjAyNjEyMzAyMTA4NTcrMDUnMDAnKSAvUHJvZHVjZXIgKFJlcG9ydExh
+YiBQREYgTGlicmFyeSAtIFwob3BlbnNvdXJjZVwpKSAKICAvU3ViamVjdCAodW5zcGVjaWZpZWQp
+IC9UaXRsZSAodW50aXRsZWQpIC9UcmFwcGVkIC9GYWxzZQo+PgplbmRvYmoKNyAwIG9iago8PAov
+Q291bnQgMSAvS2lkcyBbIDQgMCBSIF0gL1R5cGUgL1BhZ2VzCj4+CmVuZG9iago4IDAgb2JqCjw8
+Ci9GaWx0ZXIgWyAvQVNDSUk4NURlY29kZSAvRmxhdGVEZWNvZGUgXSAvTGVuZ3RoIDM0Ngo+Pgpz
+dHJlYW0KR2F0bmBiPipeRSdGKkxvNE41KCowaTlDSEVuUSJwUiMlKUJOQTZocUtxX1JdLWArMC1t
+NyFEMD1qMlc9Wy0/UiReN0tDcCFjTDIzSEt1J14zQSpyK2llK11faUMrI1lVIzt1Tm1bcFNFIXRr
+QGhvdFdZaiswc01xWkdbRiZHXT9zQ25JPjdAcHQ2YTJxTF4jSy0xTSs8O0UqJSRhTWxNMFVFLUwz
+LVcoYlRxck1HLmsycmJ1OGFEKkZQUyZXaFY7R00tSW41TDxBaVdLJCQlNVpPX08yKj43ZUJIJ2om
+bW4tYTFoNXVFXG0yNDFSRDpSV2BIdEhzME1lXmEtNVUmWFAoNCpubzRzWjlxaiYwZDovLVVGJUJH
+PlMsTSEtaEtOblFAMExXZixRVksiNiQ+ZGklJlJtaGFJVFE8UE0ya2NZNU9gKDJrWkQsSFIncS4y
+SEUkTmtjPzN+PmVuZHN0cmVhbQplbmRvYmoKeHJlZgowIDkKMDAwMDAwMDAwMCA2NTUzNSBmIAow
+MDAwMDAwMDYxIDAwMDAwIG4gCjAwMDAwMDAxMDIgMDAwMDAgbiAKMDAwMDAwMDIwOSAwMDAwMCBu
+IAowMDAwMDAwMzIxIDAwMDAwIG4gCjAwMDAwMDA1MTQgMDAwMDAgbiAKMDAwMDAwMDU4MiAwMDAw
+MCBuIAowMDAwMDAwODQzIDAwMDAwIG4gCjAwMDAwMDA5MDIgMDAwMDAgbiAKdHJhaWxlcgo8PAov
+SUQgCls8NjQwZGI3Y2ZhYWEwZjUyOTM0ZjAwNDZhMGM4ZDM2N2I+PDY0MGRiN2NmYWFhMGY1Mjkz
+NGYwMDQ2YTBjOGQzNjdiPl0KJSBSZXBvcnRMYWIgZ2VuZXJhdGVkIFBERiBkb2N1bWVudCAtLSBk
+aWdlc3QgKG9wZW5zb3VyY2UpCgovSW5mbyA2IDAgUgovUm9vdCA1IDAgUgovU2l6ZSA5Cj4+CnN0
+YXJ0eHJlZgoxMzM4CiUlRU9GCg==
+
+--===============8943013293466824430==--
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: June Castellanos <june.castellanos@brightinbox.example>
+To: maya@riverstonetitle.example, owen@northgateagents.example
+Subject: RE: File opened: 5616 Kingfisher Rd
+Date: Mon, 16 Nov 2026 18:00:27 +0000
+Message-ID: <T058.3@corpus.firstseen.example>
+Authentication-Results: mx.riverstonetitle.example; spf=pass
+ smtp.mailfrom=brightinbox.example; dkim=pass header.d=brightinbox.example;
+ dmarc=pass header.from=brightinbox.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Got it, thank you. Let me know if you need anything else from me.
+
+June
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: June Castellanos <june.castellanos@brightinbox.example>
+To: maya@riverstonetitle.example, owen@northgateagents.example
+Subject: RE: Closing confirmed: 5616 Kingfisher Rd
+Date: Tue, 17 Nov 2026 19:48:00 +0000
+Message-ID: <T058.4@corpus.firstseen.example>
+Authentication-Results: mx.riverstonetitle.example; spf=pass
+ smtp.mailfrom=brightinbox.example; dkim=pass header.d=brightinbox.example;
+ dmarc=pass header.from=brightinbox.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Maya, I noticed a typo in the account I gave you at intake. It should be 2644=
+1208 at Larkspur Federal Bank, routing 561126371. Sorry about that!
+
+June
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Maya Iyer <maya@riverstonetitle.example>
+To: june.castellanos@brightinbox.example, owen@northgateagents.example
+Subject: Closing confirmed: 5616 Kingfisher Rd
+Date: Wed, 18 Nov 2026 11:44:01 +0000
+Message-ID: <T058.5@corpus.firstseen.example>
+Authentication-Results: mx.riverstonetitle.example; spf=pass
+ smtp.mailfrom=riverstonetitle.example; dkim=pass
+ header.d=riverstonetitle.example; dmarc=pass
+ header.from=riverstonetitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Everyone, closing is confirmed. Proceeds go out to the accounts on file after=
+ recording.
+
+Maya Iyer
+Escrow Officer, Riverstone Title
+Main office (713) 555-0137
+

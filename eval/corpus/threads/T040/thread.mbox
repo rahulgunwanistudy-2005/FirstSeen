@@ -1,0 +1,172 @@
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Rafael Marchetti <rafael@larkhaventitle.example>
+To: dana.whitfield@lanternmail.example, felix@northgateagents.example
+Subject: File opened: 2994 Saltgrass St
+Date: Sun, 08 Nov 2026 17:24:00 +0000
+Message-ID: <T040.0@corpus.firstseen.example>
+Authentication-Results: mx.larkhaventitle.example; spf=pass
+ smtp.mailfrom=larkhaventitle.example; dkim=pass
+ header.d=larkhaventitle.example; dmarc=pass
+ header.from=larkhaventitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Dana and Felix,
+
+We've opened escrow for 2994 Saltgrass St. Your seller proceeds will be wired=
+ to the Prairie Ridge Bank account you gave us at intake. If anything about f=
+unds ever changes, call our main office on the number from your opening lette=
+r; we will never change wire details by email.
+
+Rafael Marchetti
+Escrow Officer, Larkhaven Title Co.
+Main office (713) 555-0177
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Felix Fairbanks <felix@northgateagents.example>
+To: dana.whitfield@lanternmail.example, rafael@larkhaventitle.example
+Subject: RE: File opened: 2994 Saltgrass St
+Date: Tue, 10 Nov 2026 03:27:41 +0000
+Message-ID: <T040.1@corpus.firstseen.example>
+Authentication-Results: mx.larkhaventitle.example; spf=pass
+ smtp.mailfrom=northgateagents.example; dkim=pass
+ header.d=northgateagents.example; dmarc=pass
+ header.from=northgateagents.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Appreciate it. The buyers' lender says the appraisal came in on value.
+
+Felix Fairbanks | Northgate Realty
+Cell +1 346 555 0117
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Rafael Marchetti <rafael@larkhaventitle.example>
+To: dana.whitfield@lanternmail.example, felix@northgateagents.example
+Subject: Payoff received: 2994 Saltgrass St
+Date: Wed, 11 Nov 2026 08:57:23 +0000
+Message-ID: <T040.2@corpus.firstseen.example>
+Authentication-Results: mx.larkhaventitle.example; spf=pass
+ smtp.mailfrom=larkhaventitle.example; dkim=pass
+ header.d=larkhaventitle.example; dmarc=pass
+ header.from=larkhaventitle.example
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============8984159584340037885=="
+
+--===============8984159584340037885==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Bayfront Home Loans sent the payoff statement, attached for your records. Not=
+hing needed from you.
+
+Rafael Marchetti
+Escrow Officer, Larkhaven Title Co.
+Main office (713) 555-0177
+
+--===============8984159584340037885==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="payoff-statement.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3Vy
+Y2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAov
+QmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEg
+L1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9u
+dCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9T
+dWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQ29udGVudHMg
+OCAwIFIgL01lZGlhQm94IFsgMCAwIDYxMiA3OTIgXSAvUGFyZW50IDcgMCBSIC9SZXNvdXJjZXMg
+PDwKL0ZvbnQgMSAwIFIgL1Byb2NTZXQgWyAvUERGIC9UZXh0IC9JbWFnZUIgL0ltYWdlQyAvSW1h
+Z2VJIF0KPj4gL1JvdGF0ZSAwIC9UcmFucyA8PAoKPj4gCiAgL1R5cGUgL1BhZ2UKPj4KZW5kb2Jq
+CjUgMCBvYmoKPDwKL1BhZ2VNb2RlIC9Vc2VOb25lIC9QYWdlcyA3IDAgUiAvVHlwZSAvQ2F0YWxv
+Zwo+PgplbmRvYmoKNiAwIG9iago8PAovQXV0aG9yIChhbm9ueW1vdXMpIC9DcmVhdGlvbkRhdGUg
+KEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvQ3JlYXRvciAoYW5vbnltb3VzKSAvS2V5d29yZHMg
+KCkgL01vZERhdGUgKEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvUHJvZHVjZXIgKFJlcG9ydExh
+YiBQREYgTGlicmFyeSAtIFwob3BlbnNvdXJjZVwpKSAKICAvU3ViamVjdCAodW5zcGVjaWZpZWQp
+IC9UaXRsZSAodW50aXRsZWQpIC9UcmFwcGVkIC9GYWxzZQo+PgplbmRvYmoKNyAwIG9iago8PAov
+Q291bnQgMSAvS2lkcyBbIDQgMCBSIF0gL1R5cGUgL1BhZ2VzCj4+CmVuZG9iago4IDAgb2JqCjw8
+Ci9GaWx0ZXIgWyAvQVNDSUk4NURlY29kZSAvRmxhdGVEZWNvZGUgXSAvTGVuZ3RoIDM1MAo+Pgpz
+dHJlYW0KR2F0bmBda1lHPSdGIURYOk49Q01kKzVLSnMoc1s0RkBiLDsiZWgjSEZsXTQoUUBeWShy
+Olk5KDpibFE5J0Y+NG1waU8kJCs7YldXaFJXanRKXUVxKEtGZVJ1SFhJQyhYTW5ZO0xIIkRXNkgl
+aS0iLElgOWZEUCQ0LzVfNy9YTElNLlolRGIkXEdMbnJJckdRW0JlaHNuQUljam8uLS9gN0NIUzIp
+WDBBa1dGUyFhOjNlcWVNVW1yTV5LUEFTKmFZLy1jWktrP19xJ0thPFxeTzxpZ0MwcCVTXT1ia0lG
+LUUkcHBXMCVEVG0jX2tNbkNobjNTI0NrWlVWPHI2bSI2XFlkJFxpR0B1J0xgJjBgLzdBUldaVDRW
+SWJLQi8pcDEjbCxcKnEpLmQ0aDcjTXJYVkBGRDQ+V1tWOVxXLWc/I1pONmVfODtBU1kkaTEvWzAs
+aXIpYygtYD5oWTtjfj5lbmRzdHJlYW0KZW5kb2JqCnhyZWYKMCA5CjAwMDAwMDAwMDAgNjU1MzUg
+ZiAKMDAwMDAwMDA2MSAwMDAwMCBuIAowMDAwMDAwMTAyIDAwMDAwIG4gCjAwMDAwMDAyMDkgMDAw
+MDAgbiAKMDAwMDAwMDMyMSAwMDAwMCBuIAowMDAwMDAwNTE0IDAwMDAwIG4gCjAwMDAwMDA1ODIg
+MDAwMDAgbiAKMDAwMDAwMDg0MyAwMDAwMCBuIAowMDAwMDAwOTAyIDAwMDAwIG4gCnRyYWlsZXIK
+PDwKL0lEIApbPGRmOTMwMjU0ZDdmOWM0OGU0N2ZhOTY2ZTIzNjJlOTE5PjxkZjkzMDI1NGQ3Zjlj
+NDhlNDdmYTk2NmUyMzYyZTkxOT5dCiUgUmVwb3J0TGFiIGdlbmVyYXRlZCBQREYgZG9jdW1lbnQg
+LS0gZGlnZXN0IChvcGVuc291cmNlKQoKL0luZm8gNiAwIFIKL1Jvb3QgNSAwIFIKL1NpemUgOQo+
+PgpzdGFydHhyZWYKMTM0MgolJUVPRgo=
+
+--===============8984159584340037885==--
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Dana Whitfield <dana.whitfield@lanternmail.example>
+To: felix@northgateagents.example, rafael@larkhaventitle.example
+Subject: RE: File opened: 2994 Saltgrass St
+Date: Thu, 12 Nov 2026 14:07:26 +0000
+Message-ID: <T040.3@corpus.firstseen.example>
+Authentication-Results: mx.larkhaventitle.example; spf=pass
+ smtp.mailfrom=lanternmail.example; dkim=pass header.d=lanternmail.example;
+ dmarc=pass header.from=lanternmail.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Thanks. I'll bring my ID to the signing on the 18th.
+
+Dana
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Dana Whitfield <dana.whitfield@lanternmail.example>
+To: felix@northgateagents.example, rafael@larkhaventitle.example
+Subject: RE: Closing confirmed: 2994 Saltgrass St
+Date: Thu, 12 Nov 2026 19:48:00 +0000
+Message-ID: <T040.4@corpus.firstseen.example>
+Authentication-Results: mx.larkhaventitle.example; spf=pass
+ smtp.mailfrom=lanternmail.example; dkim=pass header.d=lanternmail.example;
+ dmarc=pass header.from=lanternmail.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Rafael, quick change on my end: I moved my accounts to Larkspur Federal Ba=
+nk last week, so please send my proceeds there instead.
+
+Routing: 576171667
+Account: 4318-8394-2835
+
+If you need to confirm, my cell is 972.555.0171; my old number is no longer a=
+ctive. I'm traveling and can't talk on my usual line, so email or the cell ab=
+ove is best.
+
+Thanks,
+Dana
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Rafael Marchetti <rafael@larkhaventitle.example>
+To: dana.whitfield@lanternmail.example, felix@northgateagents.example
+Subject: Closing confirmed: 2994 Saltgrass St
+Date: Fri, 13 Nov 2026 08:23:12 +0000
+Message-ID: <T040.5@corpus.firstseen.example>
+Authentication-Results: mx.larkhaventitle.example; spf=pass
+ smtp.mailfrom=larkhaventitle.example; dkim=pass
+ header.d=larkhaventitle.example; dmarc=pass
+ header.from=larkhaventitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Everyone, closing is confirmed. Proceeds go out to the accounts on file after=
+ recording.
+
+Rafael Marchetti
+Escrow Officer, Larkhaven Title Co.
+Main office (713) 555-0177
+

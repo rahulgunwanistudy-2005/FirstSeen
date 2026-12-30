@@ -1,0 +1,88 @@
+{
+  "file_id": "T014",
+  "property_address": "2349 Kingfisher Rd",
+  "opened_at": "2026-11-14T15:00:00+00:00",
+  "officer": "marcus@bluestemtitle.example",
+  "internal_domains": [
+    "bluestemtitle.example"
+  ],
+  "known_domains": [
+    "oakpost.example",
+    "northgateagents.example",
+    "granitearch.example"
+  ],
+  "anchors": [
+    {
+      "kind": "phone",
+      "value": "(713) 555-0149",
+      "party": "title_company",
+      "party_name": "Bluestem Title Group"
+    },
+    {
+      "kind": "phone",
+      "value": "(281) 555-0171",
+      "party": "seller",
+      "party_name": "Ada Sato"
+    },
+    {
+      "kind": "account_number",
+      "value": "676774816617",
+      "party": "seller",
+      "party_name": "Ada Sato"
+    },
+    {
+      "kind": "routing_number",
+      "value": "533436235",
+      "party": "seller",
+      "party_name": "Ada Sato"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Ada Sato",
+      "party": "seller",
+      "party_name": "Ada Sato"
+    },
+    {
+      "kind": "phone",
+      "value": "(832) 555-0136",
+      "party": "lender",
+      "party_name": "Granite Arch Lending"
+    },
+    {
+      "kind": "account_number",
+      "value": "10080527",
+      "party": "lender",
+      "party_name": "Granite Arch Lending"
+    },
+    {
+      "kind": "routing_number",
+      "value": "581675705",
+      "party": "lender",
+      "party_name": "Granite Arch Lending"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Granite Arch Lending",
+      "party": "lender",
+      "party_name": "Granite Arch Lending"
+    }
+  ],
+  "verifications": [
+    {
+      "kind": "account_number",
+      "value": "1581344294",
+      "verified_via": "(281) 555-0171",
+      "method": "Called seller at the number on file",
+      "by": "marcus@bluestemtitle.example",
+      "at": "2026-11-19T00:36:00+00:00"
+    },
+    {
+      "kind": "routing_number",
+      "value": "503122692",
+      "verified_via": "(281) 555-0171",
+      "method": "Called seller at the number on file",
+      "by": "marcus@bluestemtitle.example",
+      "at": "2026-11-19T00:36:00+00:00"
+    }
+  ]
+}

@@ -94,7 +94,9 @@ def _criticality(
     if mention.kind in _ALWAYS_CRITICAL or mention.key.startswith(INVALID_ROUTING_PREFIX):
         return True, None, False
     if mention.kind is ContactKind.BENEFICIARY:
-        return mention.item.purpose is Purpose.WIRE, None, False
+        # Names are fuzzy (initials, suffixes, trust wording); numbers are exact. A changed
+        # payee always arrives with a changed account, and the account is what holds.
+        return False, None, False
     if mention.kind is not ContactKind.PHONE:
         return False, None, False
     if mention.item.purpose is Purpose.CALLBACK:
@@ -172,6 +174,7 @@ def evaluate(
     thresholds: Thresholds = DEFAULT_THRESHOLDS,
 ) -> Verdict:
     findings: dict[str, Finding] = {}
+    resolutions = {r.key: r for r in file.review_resolutions}
     for mention in mentions:
         record = ledger.contact(mention.key)
         if record is None or record.status in TRUSTED_STATUSES:
@@ -180,8 +183,12 @@ def evaluate(
             mention, decisions.get(mention.location.message_id), thresholds
         )
         invalid = mention.key.startswith(INVALID_ROUTING_PREFIX)
+        resolution = resolutions.get(mention.key)
         if critical:
             level = FindingLevel.HOLD
+        elif resolution is not None:
+            # A person answered the review question; their answer replaces the model's doubt.
+            level = FindingLevel.HOLD if resolution.payment_contact else FindingLevel.NOTE
         elif uncertain or mention.key in unconfirmed_scan_keys:
             level = FindingLevel.REVIEW
         else:
@@ -216,7 +223,11 @@ def evaluate(
             confidence=confidence,
         )
 
-    ordered = sorted(findings.values(), key=lambda f: (-_rank(f.level), f.first_seen_at))
+    kind_order = {ContactKind.PHONE: 0, ContactKind.ACCOUNT: 1, ContactKind.ROUTING: 2}
+    ordered = sorted(
+        findings.values(),
+        key=lambda f: (-_rank(f.level), f.first_seen_at, kind_order.get(f.kind, 3)),
+    )
     if not chain_ok or any(f.level is FindingLevel.HOLD for f in ordered):
         status = WireStatus.HOLD
     elif any(f.level is FindingLevel.REVIEW for f in ordered) or unreadable:
@@ -245,10 +256,15 @@ def _headline(
         return "Hold: the provenance record failed its integrity check."
     holds = [f for f in findings if f.level is FindingLevel.HOLD]
     if status is WireStatus.HOLD:
-        first = holds[0]
-        more = f" and {len(holds) - 1} more" if len(holds) > 1 else ""
-        advice = "Do not call it." if first.kind is ContactKind.PHONE else "Do not send to it."
-        return f"Hold: {first.display} first appeared in this thread{more}. {advice}"
+        phones = [f for f in holds if f.kind is ContactKind.PHONE]
+        lead = phones[0] if phones else holds[0]
+        others = len(holds) - 1
+        more = (
+            f" {others} more payment detail{'s' if others > 1 else ''} also new." if others else ""
+        )
+        if lead.kind is ContactKind.PHONE:
+            return f"Hold: {lead.display} first appeared in this thread. Do not call it.{more}"
+        return f"Hold: {lead.display} first appeared in this thread. Do not send to it.{more}"
     if status is WireStatus.REVIEW and unreadable and not findings:
         return f"Review: {len(unreadable)} attachment(s) could not be read; check them by hand."
     if status is WireStatus.REVIEW:

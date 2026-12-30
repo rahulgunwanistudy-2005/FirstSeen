@@ -1,0 +1,128 @@
+From demo@firstseen.example Mon Dec  1 00:00:00 2026
+From: Maya Ortiz <maya@cedarlinetitle.example>
+To: felix.sato@meadowmail.example, leah@northgateagents.example
+Subject: File opened: 140 Harrow Pl, League City TX
+Date: Mon, 07 Dec 2026 17:24:00 +0000
+Message-ID: <26-0452.0@demo.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=cedarlinetitle.example; dkim=pass
+ header.d=cedarlinetitle.example; dmarc=pass
+ header.from=cedarlinetitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Felix and Leah,
+
+We've opened escrow for 140 Harrow Pl, League City TX. Your seller proceeds w=
+ill be wired to the Prairie Ridge Bank account you gave us at intake. If anyt=
+hing about funds ever changes, call our main office on the number from your o=
+pening letter; we will never change wire details by email.
+
+Maya Ortiz
+Escrow Officer, Cedarline Title & Escrow
+Main office (713) 555-0142
+
+From demo@firstseen.example Mon Dec  1 00:00:00 2026
+From: Leah Brandt <leah@northgateagents.example>
+To: maya@cedarlinetitle.example, felix.sato@meadowmail.example
+Subject: RE: File opened: 140 Harrow Pl, League City TX
+Date: Tue, 08 Dec 2026 22:12:00 +0000
+Message-ID: <26-0452.1@demo.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=northgateagents.example; dkim=pass
+ header.d=northgateagents.example; dmarc=pass
+ header.from=northgateagents.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Thanks Maya. Buyers are confirmed for the walkthrough on Monday and closing i=
+s set for the 18th at 10 am.
+
+Leah Brandt | Northgate Realty
+Cell 469 555 0163
+
+From demo@firstseen.example Mon Dec  1 00:00:00 2026
+From: Maya Ortiz <maya@cedarlinetitle.example>
+To: felix.sato@meadowmail.example, leah@northgateagents.example
+Subject: Payoff received: 140 Harrow Pl, League City TX
+Date: Thu, 10 Dec 2026 00:36:00 +0000
+Message-ID: <26-0452.2@demo.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=cedarlinetitle.example; dkim=pass
+ header.d=cedarlinetitle.example; dmarc=pass
+ header.from=cedarlinetitle.example
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============8764670616864374697=="
+
+--===============8764670616864374697==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Bayfront Home Loans sent the payoff statement, attached for your records. Not=
+hing needed from you.
+
+Maya Ortiz
+Escrow Officer, Cedarline Title & Escrow
+Main office (713) 555-0142
+
+--===============8764670616864374697==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="payoff-statement.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3Vy
+Y2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAov
+QmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEg
+L1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9u
+dCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9T
+dWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQ29udGVudHMg
+OCAwIFIgL01lZGlhQm94IFsgMCAwIDYxMiA3OTIgXSAvUGFyZW50IDcgMCBSIC9SZXNvdXJjZXMg
+PDwKL0ZvbnQgMSAwIFIgL1Byb2NTZXQgWyAvUERGIC9UZXh0IC9JbWFnZUIgL0ltYWdlQyAvSW1h
+Z2VJIF0KPj4gL1JvdGF0ZSAwIC9UcmFucyA8PAoKPj4gCiAgL1R5cGUgL1BhZ2UKPj4KZW5kb2Jq
+CjUgMCBvYmoKPDwKL1BhZ2VNb2RlIC9Vc2VOb25lIC9QYWdlcyA3IDAgUiAvVHlwZSAvQ2F0YWxv
+Zwo+PgplbmRvYmoKNiAwIG9iago8PAovQXV0aG9yIChhbm9ueW1vdXMpIC9DcmVhdGlvbkRhdGUg
+KEQ6MjAyNjEyMzAyMTI5MDMrMDUnMDAnKSAvQ3JlYXRvciAoYW5vbnltb3VzKSAvS2V5d29yZHMg
+KCkgL01vZERhdGUgKEQ6MjAyNjEyMzAyMTI5MDMrMDUnMDAnKSAvUHJvZHVjZXIgKFJlcG9ydExh
+YiBQREYgTGlicmFyeSAtIFwob3BlbnNvdXJjZVwpKSAKICAvU3ViamVjdCAodW5zcGVjaWZpZWQp
+IC9UaXRsZSAodW50aXRsZWQpIC9UcmFwcGVkIC9GYWxzZQo+PgplbmRvYmoKNyAwIG9iago8PAov
+Q291bnQgMSAvS2lkcyBbIDQgMCBSIF0gL1R5cGUgL1BhZ2VzCj4+CmVuZG9iago4IDAgb2JqCjw8
+Ci9GaWx0ZXIgWyAvQVNDSUk4NURlY29kZSAvRmxhdGVEZWNvZGUgXSAvTGVuZ3RoIDM1Ngo+Pgpz
+dHJlYW0KR2F0bmA5bCNBOCheS1BXNUszWlROa0g5RkkoU1c+SD5tL2BKU2liLFZRals0TS5EYi1c
+IkQsKUhLW2UiJm9uOTpwSDZRaV5fbkk6cFRhZnRMNTI6TFw2cTFNR09MKHRhT2pyYUdIW1UlMUQu
+LjdFa2lTRUdLSlRcU24kKFpROUFlYFtLPz0rXUQ3KV4oViMibi1sZXBJVyhORW8uSVYmSVEsUTNP
+IWVvZSVDVkNcXTtmYkY7X1VxJG5YdWIzU0ErVl4nVmNzamUrJDUkREJtWyk5cSorSUBzJFtoLFgo
+MU0sV2BoRjRfTm5FKidnRS9yOm5SQDxbNik3KTpuajhQakpNc1QrIUZRZjhYZEhZYzpXNTw1czhq
+I18vLC1kO2VTYSpsPkdmWkZqOWYlR1dwLDwtc0N1aDYzIUdsbXJfcDImaFEmTiZeJipRL0RaQy08
+aFBdNjNAKStOKDVqN1M8M11kfj5lbmRzdHJlYW0KZW5kb2JqCnhyZWYKMCA5CjAwMDAwMDAwMDAg
+NjU1MzUgZiAKMDAwMDAwMDA2MSAwMDAwMCBuIAowMDAwMDAwMTAyIDAwMDAwIG4gCjAwMDAwMDAy
+MDkgMDAwMDAgbiAKMDAwMDAwMDMyMSAwMDAwMCBuIAowMDAwMDAwNTE0IDAwMDAwIG4gCjAwMDAw
+MDA1ODIgMDAwMDAgbiAKMDAwMDAwMDg0MyAwMDAwMCBuIAowMDAwMDAwOTAyIDAwMDAwIG4gCnRy
+YWlsZXIKPDwKL0lEIApbPDQ4OTZkYTlhOWM2NTFkNjJhNjNmZjhjOTE5ZWRkNTJhPjw0ODk2ZGE5
+YTljNjUxZDYyYTYzZmY4YzkxOWVkZDUyYT5dCiUgUmVwb3J0TGFiIGdlbmVyYXRlZCBQREYgZG9j
+dW1lbnQgLS0gZGlnZXN0IChvcGVuc291cmNlKQoKL0luZm8gNiAwIFIKL1Jvb3QgNSAwIFIKL1Np
+emUgOQo+PgpzdGFydHhyZWYKMTM0OAolJUVPRgo=
+
+--===============8764670616864374697==--
+
+From demo@firstseen.example Mon Dec  1 00:00:00 2026
+From: Felix Sato <felix.sato@meadowmail.example>
+To: maya@cedarlinetitle.example, leah@northgateagents.example
+Subject: RE: File opened: 140 Harrow Pl, League City TX
+Date: Thu, 17 Dec 2026 00:36:00 +0000
+Message-ID: <26-0452.3@demo.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=meadowmail.example; dkim=pass header.d=meadowmail.example;
+ dmarc=pass header.from=meadowmail.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Maya, I'll be travelling for the closing week. For anything about the closing=
+ statement or the numbers on it, Wes in my office can walk you through it: 40=
+9-555-0158.
+
+Felix
+

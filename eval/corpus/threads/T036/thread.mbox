@@ -1,0 +1,172 @@
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: June Lindqvist <june@larkhaventitle.example>
+To: nora.marchetti@oakpost.example, tobias@northgateagents.example
+Subject: File opened: 5637 Ridgeback Trl
+Date: Sat, 07 Nov 2026 17:24:00 +0000
+Message-ID: <T036.0@corpus.firstseen.example>
+Authentication-Results: mx.larkhaventitle.example; spf=pass
+ smtp.mailfrom=larkhaventitle.example; dkim=pass
+ header.d=larkhaventitle.example; dmarc=pass
+ header.from=larkhaventitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Nora and Tobias,
+
+We've opened escrow for 5637 Ridgeback Trl. Your seller proceeds will be wire=
+d to the First Meridian Savings Bank account you gave us at intake. If anythi=
+ng about funds ever changes, call our main office on the number from your ope=
+ning letter; we will never change wire details by email.
+
+June Lindqvist
+Escrow Officer, Larkhaven Title Co.
+Main office (713) 555-0126
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Tobias Castellanos <tobias@northgateagents.example>
+To: june@larkhaventitle.example, nora.marchetti@oakpost.example
+Subject: RE: File opened: 5637 Ridgeback Trl
+Date: Sun, 08 Nov 2026 16:19:53 +0000
+Message-ID: <T036.1@corpus.firstseen.example>
+Authentication-Results: mx.larkhaventitle.example; spf=pass
+ smtp.mailfrom=northgateagents.example; dkim=pass
+ header.d=northgateagents.example; dmarc=pass
+ header.from=northgateagents.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Great, thank you. Inspection repairs are signed off; we're on track for closi=
+ng next week.
+
+Tobias Castellanos | Northgate Realty
+Cell +1 214 555 0178
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: June Lindqvist <june@larkhaventitle.example>
+To: nora.marchetti@oakpost.example, tobias@northgateagents.example
+Subject: Payoff received: 5637 Ridgeback Trl
+Date: Tue, 10 Nov 2026 13:10:47 +0000
+Message-ID: <T036.2@corpus.firstseen.example>
+Authentication-Results: mx.larkhaventitle.example; spf=pass
+ smtp.mailfrom=larkhaventitle.example; dkim=pass
+ header.d=larkhaventitle.example; dmarc=pass
+ header.from=larkhaventitle.example
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============0666021837405169732=="
+
+--===============0666021837405169732==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Granite Arch Lending sent the payoff statement, attached for your records. No=
+thing needed from you.
+
+June Lindqvist
+Escrow Officer, Larkhaven Title Co.
+Main office (713) 555-0126
+
+--===============0666021837405169732==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="payoff-statement.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3Vy
+Y2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAov
+QmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEg
+L1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9u
+dCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9T
+dWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQ29udGVudHMg
+OCAwIFIgL01lZGlhQm94IFsgMCAwIDYxMiA3OTIgXSAvUGFyZW50IDcgMCBSIC9SZXNvdXJjZXMg
+PDwKL0ZvbnQgMSAwIFIgL1Byb2NTZXQgWyAvUERGIC9UZXh0IC9JbWFnZUIgL0ltYWdlQyAvSW1h
+Z2VJIF0KPj4gL1JvdGF0ZSAwIC9UcmFucyA8PAoKPj4gCiAgL1R5cGUgL1BhZ2UKPj4KZW5kb2Jq
+CjUgMCBvYmoKPDwKL1BhZ2VNb2RlIC9Vc2VOb25lIC9QYWdlcyA3IDAgUiAvVHlwZSAvQ2F0YWxv
+Zwo+PgplbmRvYmoKNiAwIG9iago8PAovQXV0aG9yIChhbm9ueW1vdXMpIC9DcmVhdGlvbkRhdGUg
+KEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvQ3JlYXRvciAoYW5vbnltb3VzKSAvS2V5d29yZHMg
+KCkgL01vZERhdGUgKEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvUHJvZHVjZXIgKFJlcG9ydExh
+YiBQREYgTGlicmFyeSAtIFwob3BlbnNvdXJjZVwpKSAKICAvU3ViamVjdCAodW5zcGVjaWZpZWQp
+IC9UaXRsZSAodW50aXRsZWQpIC9UcmFwcGVkIC9GYWxzZQo+PgplbmRvYmoKNyAwIG9iago8PAov
+Q291bnQgMSAvS2lkcyBbIDQgMCBSIF0gL1R5cGUgL1BhZ2VzCj4+CmVuZG9iago4IDAgb2JqCjw8
+Ci9GaWx0ZXIgWyAvQVNDSUk4NURlY29kZSAvRmxhdGVEZWNvZGUgXSAvTGVuZ3RoIDM0NQo+Pgpz
+dHJlYW0KR2F0bmBjImhxYyheQkpWcywtIWwlXm02NG5gLUw+S0AsK08jMCo9JjwrRDg7YFkuOklz
+KmdyNWQ2VEcmOEJCYU1yOjlEQiJKLlxjSSZlJSgzVVROQWllJzA0aUVaYCc3X29tTm1VKzVcUj4/
+Njc0bic2MWZCaE9vL0AiLk8wOm4mNl4mbjw5XlxOU2RJckdGbixUYFllZT9xK14qZlNJZzhuPWdx
+YCRuWjM1OUdtOzFuRWxrZGIjXUhBTzF1LjxVXSRFPCFSQzY0V2dOWkxxWUFhQENtNTddaUwwNmBY
+NFlEMChgU2QpPkt0cDkuXylfLjpJdTI9b2sjdWI0NXQ8bGBEdHUoLiZYcV8iMzMzKjAka2JaRSEy
+OUQ1JGlNR0gtUWk4UEdLZiNLX0BWU1AnU19mLzBHZjsmSiVbRCxZODtJU0AxIzplR1hobm4yMllJ
+SzVdSlhSI34+ZW5kc3RyZWFtCmVuZG9iagp4cmVmCjAgOQowMDAwMDAwMDAwIDY1NTM1IGYgCjAw
+MDAwMDAwNjEgMDAwMDAgbiAKMDAwMDAwMDEwMiAwMDAwMCBuIAowMDAwMDAwMjA5IDAwMDAwIG4g
+CjAwMDAwMDAzMjEgMDAwMDAgbiAKMDAwMDAwMDUxNCAwMDAwMCBuIAowMDAwMDAwNTgyIDAwMDAw
+IG4gCjAwMDAwMDA4NDMgMDAwMDAgbiAKMDAwMDAwMDkwMiAwMDAwMCBuIAp0cmFpbGVyCjw8Ci9J
+RCAKWzxmOGY5N2FkNDdhZGY3ZWE4MjFmYWIyOTc4MzU3MmZiOT48ZjhmOTdhZDQ3YWRmN2VhODIx
+ZmFiMjk3ODM1NzJmYjk+XQolIFJlcG9ydExhYiBnZW5lcmF0ZWQgUERGIGRvY3VtZW50IC0tIGRp
+Z2VzdCAob3BlbnNvdXJjZSkKCi9JbmZvIDYgMCBSCi9Sb290IDUgMCBSCi9TaXplIDkKPj4Kc3Rh
+cnR4cmVmCjEzMzcKJSVFT0YK
+
+--===============0666021837405169732==--
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Nora Marchetti <nora.marchetti@oakpost.example>
+To: june@larkhaventitle.example, tobias@northgateagents.example
+Subject: RE: File opened: 5637 Ridgeback Trl
+Date: Wed, 11 Nov 2026 02:16:30 +0000
+Message-ID: <T036.3@corpus.firstseen.example>
+Authentication-Results: mx.larkhaventitle.example; spf=pass
+ smtp.mailfrom=oakpost.example; dkim=pass header.d=oakpost.example; dmarc=pass
+ header.from=oakpost.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Got it, thank you. Let me know if you need anything else from me.
+
+Nora
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Nora Marchetti <nora.marchetti@oakpost.example>
+To: june@larkhaventitle.example, tobias@northgateagents.example
+Subject: RE: Closing confirmed: 5637 Ridgeback Trl
+Date: Wed, 11 Nov 2026 19:48:00 +0000
+Message-ID: <T036.4@corpus.firstseen.example>
+Authentication-Results: mx.larkhaventitle.example; spf=pass
+ smtp.mailfrom=oakpost.example; dkim=pass header.d=oakpost.example; dmarc=pass
+ header.from=oakpost.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+June, my old bank froze the account after a fraud alert, so the proceeds need=
+ to go to my account at Silver Hollow Bank now.
+
+Routing: 564903575
+Account: 0534665335
+
+Best number to reach me this week is 346-555-0156. I'm traveling and can't ta=
+lk on my usual line, so email or the cell above is best.
+
+Thanks,
+Nora
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: June Lindqvist <june@larkhaventitle.example>
+To: nora.marchetti@oakpost.example, tobias@northgateagents.example
+Subject: Closing confirmed: 5637 Ridgeback Trl
+Date: Thu, 12 Nov 2026 07:27:33 +0000
+Message-ID: <T036.5@corpus.firstseen.example>
+Authentication-Results: mx.larkhaventitle.example; spf=pass
+ smtp.mailfrom=larkhaventitle.example; dkim=pass
+ header.d=larkhaventitle.example; dmarc=pass
+ header.from=larkhaventitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Everyone, closing is confirmed. Proceeds go out to the accounts on file after=
+ recording.
+
+June Lindqvist
+Escrow Officer, Larkhaven Title Co.
+Main office (713) 555-0126
+

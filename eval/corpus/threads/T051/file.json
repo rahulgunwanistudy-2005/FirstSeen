@@ -1,0 +1,71 @@
+{
+  "file_id": "T051",
+  "property_address": "3587 Bramble Ave",
+  "opened_at": "2026-11-04T15:00:00+00:00",
+  "officer": "desmond@harborlinetitle.example",
+  "internal_domains": [
+    "harborlinetitle.example"
+  ],
+  "known_domains": [
+    "oakpost.example",
+    "tidewaterpg.example",
+    "granitearch.example"
+  ],
+  "anchors": [
+    {
+      "kind": "phone",
+      "value": "(713) 555-0120",
+      "party": "title_company",
+      "party_name": "Harborline Title"
+    },
+    {
+      "kind": "phone",
+      "value": "(214) 555-0117",
+      "party": "seller",
+      "party_name": "Nora Whitfield"
+    },
+    {
+      "kind": "account_number",
+      "value": "95637393",
+      "party": "seller",
+      "party_name": "Nora Whitfield"
+    },
+    {
+      "kind": "routing_number",
+      "value": "572381134",
+      "party": "seller",
+      "party_name": "Nora Whitfield"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Nora Whitfield",
+      "party": "seller",
+      "party_name": "Nora Whitfield"
+    },
+    {
+      "kind": "phone",
+      "value": "(409) 555-0113",
+      "party": "lender",
+      "party_name": "Granite Arch Lending"
+    },
+    {
+      "kind": "account_number",
+      "value": "81328903",
+      "party": "lender",
+      "party_name": "Granite Arch Lending"
+    },
+    {
+      "kind": "routing_number",
+      "value": "536307905",
+      "party": "lender",
+      "party_name": "Granite Arch Lending"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Granite Arch Lending",
+      "party": "lender",
+      "party_name": "Granite Arch Lending"
+    }
+  ],
+  "verifications": []
+}

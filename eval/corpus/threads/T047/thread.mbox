@@ -1,0 +1,205 @@
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Harper Delacroix <harper@larkhaventitle.example>
+To: ines@sablewoodrealty.example, priya.fairbanks@lanternmail.example
+Subject: File opened: 3643 Kingfisher Rd
+Date: Sun, 08 Nov 2026 17:24:00 +0000
+Message-ID: <T047.0@corpus.firstseen.example>
+Authentication-Results: mx.larkhaventitle.example; spf=pass
+ smtp.mailfrom=larkhaventitle.example; dkim=pass
+ header.d=larkhaventitle.example; dmarc=pass
+ header.from=larkhaventitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Priya and Ines,
+
+We've opened escrow for 3643 Kingfisher Rd. Your seller proceeds will be wire=
+d to the Prairie Ridge Bank account you gave us at intake. If anything about =
+funds ever changes, call our main office on the number from your opening lett=
+er; we will never change wire details by email.
+
+Harper Delacroix
+Escrow Officer, Larkhaven Title Co.
+Main office (713) 555-0199
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Ines Whitfield <ines@sablewoodrealty.example>
+To: harper@larkhaventitle.example, priya.fairbanks@lanternmail.example
+Subject: RE: File opened: 3643 Kingfisher Rd
+Date: Mon, 09 Nov 2026 19:42:05 +0000
+Message-ID: <T047.1@corpus.firstseen.example>
+Authentication-Results: mx.larkhaventitle.example; spf=pass
+ smtp.mailfrom=sablewoodrealty.example; dkim=pass
+ header.d=sablewoodrealty.example; dmarc=pass
+ header.from=sablewoodrealty.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Appreciate it. The buyers' lender says the appraisal came in on value.
+
+Ines Whitfield | Sablewood Homes Realty
+Cell +1 832 555 0191
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Harper Delacroix <harper@larkhaventitle.example>
+To: ines@sablewoodrealty.example, priya.fairbanks@lanternmail.example
+Subject: Payoff received: 3643 Kingfisher Rd
+Date: Wed, 11 Nov 2026 12:44:39 +0000
+Message-ID: <T047.2@corpus.firstseen.example>
+Authentication-Results: mx.larkhaventitle.example; spf=pass
+ smtp.mailfrom=larkhaventitle.example; dkim=pass
+ header.d=larkhaventitle.example; dmarc=pass
+ header.from=larkhaventitle.example
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============9158601702415052656=="
+
+--===============9158601702415052656==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Bayfront Home Loans sent the payoff statement, attached for your records. Not=
+hing needed from you.
+
+Harper Delacroix
+Escrow Officer, Larkhaven Title Co.
+Main office (713) 555-0199
+
+--===============9158601702415052656==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="payoff-statement.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3Vy
+Y2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAov
+QmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEg
+L1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9u
+dCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9T
+dWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQ29udGVudHMg
+OCAwIFIgL01lZGlhQm94IFsgMCAwIDYxMiA3OTIgXSAvUGFyZW50IDcgMCBSIC9SZXNvdXJjZXMg
+PDwKL0ZvbnQgMSAwIFIgL1Byb2NTZXQgWyAvUERGIC9UZXh0IC9JbWFnZUIgL0ltYWdlQyAvSW1h
+Z2VJIF0KPj4gL1JvdGF0ZSAwIC9UcmFucyA8PAoKPj4gCiAgL1R5cGUgL1BhZ2UKPj4KZW5kb2Jq
+CjUgMCBvYmoKPDwKL1BhZ2VNb2RlIC9Vc2VOb25lIC9QYWdlcyA3IDAgUiAvVHlwZSAvQ2F0YWxv
+Zwo+PgplbmRvYmoKNiAwIG9iago8PAovQXV0aG9yIChhbm9ueW1vdXMpIC9DcmVhdGlvbkRhdGUg
+KEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvQ3JlYXRvciAoYW5vbnltb3VzKSAvS2V5d29yZHMg
+KCkgL01vZERhdGUgKEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvUHJvZHVjZXIgKFJlcG9ydExh
+YiBQREYgTGlicmFyeSAtIFwob3BlbnNvdXJjZVwpKSAKICAvU3ViamVjdCAodW5zcGVjaWZpZWQp
+IC9UaXRsZSAodW50aXRsZWQpIC9UcmFwcGVkIC9GYWxzZQo+PgplbmRvYmoKNyAwIG9iago8PAov
+Q291bnQgMSAvS2lkcyBbIDQgMCBSIF0gL1R5cGUgL1BhZ2VzCj4+CmVuZG9iago4IDAgb2JqCjw8
+Ci9GaWx0ZXIgWyAvQVNDSUk4NURlY29kZSAvRmxhdGVEZWNvZGUgXSAvTGVuZ3RoIDM0Ngo+Pgpz
+dHJlYW0KR2F0bmA5bCNBOCohWW5aNUsuXFsjTVZwL14+MEtmWisxXCVeX2xeLEMjJUp0Ljs6cD5t
+P19OOTRuS3FXS0gwdUg/XzY9JW5EIzU6PW5iMixFRWElZSRKcEA7MlpcL1dLITIlM11mN0IwLCwv
+dCVpJyNYRWcmI2huQGBwUTY0O0xfPyI5JmFZRmIyNVFFIUQiZjRALDYzTkFOKSkwdCdQJU1gXWBm
+PCpINjxFXGUnY0UoOTttWiIiLColIigwWmxFZmpmP2RkbD89Y1RkcTZKamdLQDxJSik2JDg0LmVk
+PHA1RFk6P2tvXV1vSztUWkFKNCg2LVlxPmlBJ1BOPFtAKmlzXjYkQzduTUBYZFlxayNhYTRQaCEv
+Xz5WXDIvKytJaUoxZXJYaSYyLjNeTDwjPW1XN3IpSWdeQFY9V0dJSUpnKDInViMpb2cmTnQ/VkxB
+K140Q1JdTVB+PmVuZHN0cmVhbQplbmRvYmoKeHJlZgowIDkKMDAwMDAwMDAwMCA2NTUzNSBmIAow
+MDAwMDAwMDYxIDAwMDAwIG4gCjAwMDAwMDAxMDIgMDAwMDAgbiAKMDAwMDAwMDIwOSAwMDAwMCBu
+IAowMDAwMDAwMzIxIDAwMDAwIG4gCjAwMDAwMDA1MTQgMDAwMDAgbiAKMDAwMDAwMDU4MiAwMDAw
+MCBuIAowMDAwMDAwODQzIDAwMDAwIG4gCjAwMDAwMDA5MDIgMDAwMDAgbiAKdHJhaWxlcgo8PAov
+SUQgCls8MzRlNzg4ODU0ZTAwMGI5ZTA3NWI4ODAzY2FkZGZjMWY+PDM0ZTc4ODg1NGUwMDBiOWUw
+NzViODgwM2NhZGRmYzFmPl0KJSBSZXBvcnRMYWIgZ2VuZXJhdGVkIFBERiBkb2N1bWVudCAtLSBk
+aWdlc3QgKG9wZW5zb3VyY2UpCgovSW5mbyA2IDAgUgovUm9vdCA1IDAgUgovU2l6ZSA5Cj4+CnN0
+YXJ0eHJlZgoxMzM4CiUlRU9GCg==
+
+--===============9158601702415052656==--
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Priya Fairbanks <priya.fairbanks@lanternmail.example>
+To: harper@larkhaventitle.example, ines@sablewoodrealty.example
+Subject: RE: File opened: 3643 Kingfisher Rd
+Date: Thu, 12 Nov 2026 09:44:43 +0000
+Message-ID: <T047.3@corpus.firstseen.example>
+Authentication-Results: mx.larkhaventitle.example; spf=pass
+ smtp.mailfrom=lanternmail.example; dkim=pass header.d=lanternmail.example;
+ dmarc=pass header.from=lanternmail.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Got it, thank you. Let me know if you need anything else from me.
+
+Priya
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Priya Fairbanks <priya.fairbanks@lanternmail.example>
+To: harper@larkhaventitle.example, ines@sablewoodrealty.example
+Subject: RE: Closing confirmed: 3643 Kingfisher Rd
+Date: Thu, 12 Nov 2026 19:48:00 +0000
+Message-ID: <T047.4@corpus.firstseen.example>
+Authentication-Results: mx.larkhaventitle.example; spf=pass
+ smtp.mailfrom=lanternmail.example; dkim=pass header.d=lanternmail.example;
+ dmarc=pass header.from=lanternmail.example
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============0432683189369778666=="
+
+--===============0432683189369778666==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Attached is the letter from my bank with the account for my proceeds.
+
+Priya
+
+--===============0432683189369778666==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="wire-instructions.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3Vy
+Y2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAov
+QmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEg
+L1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9u
+dCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9T
+dWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQ29udGVudHMg
+OCAwIFIgL01lZGlhQm94IFsgMCAwIDYxMiA3OTIgXSAvUGFyZW50IDcgMCBSIC9SZXNvdXJjZXMg
+PDwKL0ZvbnQgMSAwIFIgL1Byb2NTZXQgWyAvUERGIC9UZXh0IC9JbWFnZUIgL0ltYWdlQyAvSW1h
+Z2VJIF0KPj4gL1JvdGF0ZSAwIC9UcmFucyA8PAoKPj4gCiAgL1R5cGUgL1BhZ2UKPj4KZW5kb2Jq
+CjUgMCBvYmoKPDwKL1BhZ2VNb2RlIC9Vc2VOb25lIC9QYWdlcyA3IDAgUiAvVHlwZSAvQ2F0YWxv
+Zwo+PgplbmRvYmoKNiAwIG9iago8PAovQXV0aG9yIChhbm9ueW1vdXMpIC9DcmVhdGlvbkRhdGUg
+KEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvQ3JlYXRvciAoYW5vbnltb3VzKSAvS2V5d29yZHMg
+KCkgL01vZERhdGUgKEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvUHJvZHVjZXIgKFJlcG9ydExh
+YiBQREYgTGlicmFyeSAtIFwob3BlbnNvdXJjZVwpKSAKICAvU3ViamVjdCAodW5zcGVjaWZpZWQp
+IC9UaXRsZSAodW50aXRsZWQpIC9UcmFwcGVkIC9GYWxzZQo+PgplbmRvYmoKNyAwIG9iago8PAov
+Q291bnQgMSAvS2lkcyBbIDQgMCBSIF0gL1R5cGUgL1BhZ2VzCj4+CmVuZG9iago4IDAgb2JqCjw8
+Ci9GaWx0ZXIgWyAvQVNDSUk4NURlY29kZSAvRmxhdGVEZWNvZGUgXSAvTGVuZ3RoIDMxNQo+Pgpz
+dHJlYW0KR2F0Jkg5bCVVMiYtaCgpXlolRGJLc11PWFZuJjRhNWNAZFY8ZEooMlJzJlIyQTdHdUdx
+bFdmN0s5bjowKjhaQl4jKyElXzdFLWJwK0QsamsjbV5eODVob0VXQ2tbUGVgZ2Y2OmFkIS4xQmNG
+LmlkcnInJllbaVRvLzVNQTAkXlBfZz1uXUJZVCMjbGw/PmVjXzltPDxyJW5FbWRGWSxIXFxlQHUt
+NFkvUyxsZWsuPGhqKkpWYllxaENgcmdoMEEoZiFzJCx1UWRfRkNSPjgnNytSblROZWM3bTImYUYi
+KnBdMVxda3A2cytIQm1nayU/LlNIYWROUykxdUZiYTtxREUrNlRHJWMlczgrPmxsR05MYCRWaTBY
+LEIrI2xvVGZxNyNDLS8sI2VwLyNXUGhyWzRyPCEkXE1SaX4+ZW5kc3RyZWFtCmVuZG9iagp4cmVm
+CjAgOQowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwNjEgMDAwMDAgbiAKMDAwMDAwMDEwMiAw
+MDAwMCBuIAowMDAwMDAwMjA5IDAwMDAwIG4gCjAwMDAwMDAzMjEgMDAwMDAgbiAKMDAwMDAwMDUx
+NCAwMDAwMCBuIAowMDAwMDAwNTgyIDAwMDAwIG4gCjAwMDAwMDA4NDMgMDAwMDAgbiAKMDAwMDAw
+MDkwMiAwMDAwMCBuIAp0cmFpbGVyCjw8Ci9JRCAKWzxiZmJlYjA5M2UyOWMwM2UzYmZkOWE3ZjY1
+MjEwODc1Mj48YmZiZWIwOTNlMjljMDNlM2JmZDlhN2Y2NTIxMDg3NTI+XQolIFJlcG9ydExhYiBn
+ZW5lcmF0ZWQgUERGIGRvY3VtZW50IC0tIGRpZ2VzdCAob3BlbnNvdXJjZSkKCi9JbmZvIDYgMCBS
+Ci9Sb290IDUgMCBSCi9TaXplIDkKPj4Kc3RhcnR4cmVmCjEzMDcKJSVFT0YK
+
+--===============0432683189369778666==--
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Harper Delacroix <harper@larkhaventitle.example>
+To: ines@sablewoodrealty.example, priya.fairbanks@lanternmail.example
+Subject: Closing confirmed: 3643 Kingfisher Rd
+Date: Fri, 13 Nov 2026 08:34:38 +0000
+Message-ID: <T047.5@corpus.firstseen.example>
+Authentication-Results: mx.larkhaventitle.example; spf=pass
+ smtp.mailfrom=larkhaventitle.example; dkim=pass
+ header.d=larkhaventitle.example; dmarc=pass
+ header.from=larkhaventitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Everyone, closing is confirmed. Proceeds go out to the accounts on file after=
+ recording.
+
+Harper Delacroix
+Escrow Officer, Larkhaven Title Co.
+Main office (713) 555-0199
+

@@ -1,0 +1,65 @@
+{
+  "file_id": "26-0418",
+  "property_address": "1418 Alder Ct, Houston TX",
+  "opened_at": "2026-12-01T15:00:00+00:00",
+  "officer": "maya@cedarlinetitle.example",
+  "internal_domains": [
+    "cedarlinetitle.example"
+  ],
+  "known_domains": [
+    "pinecrestmail.example",
+    "northgateagents.example",
+    "bayfronthomeloans.example"
+  ],
+  "anchors": [
+    {
+      "kind": "phone",
+      "value": "(713) 555-0142",
+      "party": "title_company",
+      "party_name": "Cedarline Title & Escrow"
+    },
+    {
+      "kind": "phone",
+      "value": "(281) 555-0110",
+      "party": "seller",
+      "party_name": "Grant Holloway"
+    },
+    {
+      "kind": "account_number",
+      "value": "004512338870",
+      "party": "seller",
+      "party_name": "Grant Holloway"
+    },
+    {
+      "kind": "routing_number",
+      "value": "531000016",
+      "party": "seller",
+      "party_name": "Grant Holloway"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Grant Holloway",
+      "party": "seller",
+      "party_name": "Grant Holloway"
+    },
+    {
+      "kind": "phone",
+      "value": "(281) 555-0177",
+      "party": "lender",
+      "party_name": "Bayfront Home Loans"
+    },
+    {
+      "kind": "account_number",
+      "value": "66120045",
+      "party": "lender",
+      "party_name": "Bayfront Home Loans"
+    },
+    {
+      "kind": "routing_number",
+      "value": "540000007",
+      "party": "lender",
+      "party_name": "Bayfront Home Loans"
+    }
+  ],
+  "verifications": []
+}

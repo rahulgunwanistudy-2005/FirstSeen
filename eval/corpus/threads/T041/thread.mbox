@@ -1,0 +1,169 @@
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Wes Whitfield <wes@harborlinetitle.example>
+To: lucia.marchetti@pinecrestmail.example, owen@northgateagents.example
+Subject: File opened: 9125 Willow Bend Dr
+Date: Tue, 03 Nov 2026 17:24:00 +0000
+Message-ID: <T041.0@corpus.firstseen.example>
+Authentication-Results: mx.harborlinetitle.example; spf=pass
+ smtp.mailfrom=harborlinetitle.example; dkim=pass
+ header.d=harborlinetitle.example; dmarc=pass
+ header.from=harborlinetitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Lucia and Owen,
+
+We've opened escrow for 9125 Willow Bend Dr. Your seller proceeds will be wir=
+ed to the Sandpiper National Bank account you gave us at intake. If anything =
+about funds ever changes, call our main office on the number from your openin=
+g letter; we will never change wire details by email.
+
+Wes Whitfield
+Escrow Officer, Harborline Title
+Main office (713) 555-0107
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Owen Holloway <owen@northgateagents.example>
+To: lucia.marchetti@pinecrestmail.example, wes@harborlinetitle.example
+Subject: RE: File opened: 9125 Willow Bend Dr
+Date: Thu, 05 Nov 2026 01:33:58 +0000
+Message-ID: <T041.1@corpus.firstseen.example>
+Authentication-Results: mx.harborlinetitle.example; spf=pass
+ smtp.mailfrom=northgateagents.example; dkim=pass
+ header.d=northgateagents.example; dmarc=pass
+ header.from=northgateagents.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Appreciate it. The buyers' lender says the appraisal came in on value.
+
+Owen Holloway | Northgate Realty
+Cell +1 972 555 0186
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Wes Whitfield <wes@harborlinetitle.example>
+To: lucia.marchetti@pinecrestmail.example, owen@northgateagents.example
+Subject: Payoff received: 9125 Willow Bend Dr
+Date: Fri, 06 Nov 2026 08:12:57 +0000
+Message-ID: <T041.2@corpus.firstseen.example>
+Authentication-Results: mx.harborlinetitle.example; spf=pass
+ smtp.mailfrom=harborlinetitle.example; dkim=pass
+ header.d=harborlinetitle.example; dmarc=pass
+ header.from=harborlinetitle.example
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============3832368319644759399=="
+
+--===============3832368319644759399==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Granite Arch Lending sent the payoff statement, attached for your records. No=
+thing needed from you.
+
+Wes Whitfield
+Escrow Officer, Harborline Title
+Main office (713) 555-0107
+
+--===============3832368319644759399==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="payoff-statement.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3Vy
+Y2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAov
+QmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEg
+L1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9u
+dCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9T
+dWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQ29udGVudHMg
+OCAwIFIgL01lZGlhQm94IFsgMCAwIDYxMiA3OTIgXSAvUGFyZW50IDcgMCBSIC9SZXNvdXJjZXMg
+PDwKL0ZvbnQgMSAwIFIgL1Byb2NTZXQgWyAvUERGIC9UZXh0IC9JbWFnZUIgL0ltYWdlQyAvSW1h
+Z2VJIF0KPj4gL1JvdGF0ZSAwIC9UcmFucyA8PAoKPj4gCiAgL1R5cGUgL1BhZ2UKPj4KZW5kb2Jq
+CjUgMCBvYmoKPDwKL1BhZ2VNb2RlIC9Vc2VOb25lIC9QYWdlcyA3IDAgUiAvVHlwZSAvQ2F0YWxv
+Zwo+PgplbmRvYmoKNiAwIG9iago8PAovQXV0aG9yIChhbm9ueW1vdXMpIC9DcmVhdGlvbkRhdGUg
+KEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvQ3JlYXRvciAoYW5vbnltb3VzKSAvS2V5d29yZHMg
+KCkgL01vZERhdGUgKEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvUHJvZHVjZXIgKFJlcG9ydExh
+YiBQREYgTGlicmFyeSAtIFwob3BlbnNvdXJjZVwpKSAKICAvU3ViamVjdCAodW5zcGVjaWZpZWQp
+IC9UaXRsZSAodW50aXRsZWQpIC9UcmFwcGVkIC9GYWxzZQo+PgplbmRvYmoKNyAwIG9iago8PAov
+Q291bnQgMSAvS2lkcyBbIDQgMCBSIF0gL1R5cGUgL1BhZ2VzCj4+CmVuZG9iago4IDAgb2JqCjw8
+Ci9GaWx0ZXIgWyAvQVNDSUk4NURlY29kZSAvRmxhdGVEZWNvZGUgXSAvTGVuZ3RoIDM0MQo+Pgpz
+dHJlYW0KR2F0bmA0KTtfZidGIURYXlooMkRUcmZWRm5tZiMqaCUmWk8rcGBsUlhzOkRqRCgsYiRg
+VypaNCpEMiY7TCpFPk0lJWYwSCY5dSk5aicvb1YtPyowIyYuMjllIj8tQSIpUyZ0LzNQQ2ZEJyty
+W09INFZabzBCcWVEOy4oVkhPWyV1KEBLbDkuRVYwUUJybm40RUVBVSF0V1Y9Z2ZcQDg7ODoqUipy
+I0VHTStuKzRxZzpYYEhmT09qKDJAUjpzQFdiS1pmWjljSSNTWmY+LDw0QyJCMzBSYUZSVnVwMT9t
+YD4zP2g3IWFOb2kkWlhBdSloZ10sazhhT0YlVFY2SGg8Szk6W1FOIjRCWDJPZTQoZTVLT05WVUgk
+ZENZdC8jN0BeXDxCKVsxPlQvbkhLO3FLW0Y2WVRnVls3ZGAuTDtfdU9eX2pdV00hcG5mPVNyNkpG
+ZmAxfj5lbmRzdHJlYW0KZW5kb2JqCnhyZWYKMCA5CjAwMDAwMDAwMDAgNjU1MzUgZiAKMDAwMDAw
+MDA2MSAwMDAwMCBuIAowMDAwMDAwMTAyIDAwMDAwIG4gCjAwMDAwMDAyMDkgMDAwMDAgbiAKMDAw
+MDAwMDMyMSAwMDAwMCBuIAowMDAwMDAwNTE0IDAwMDAwIG4gCjAwMDAwMDA1ODIgMDAwMDAgbiAK
+MDAwMDAwMDg0MyAwMDAwMCBuIAowMDAwMDAwOTAyIDAwMDAwIG4gCnRyYWlsZXIKPDwKL0lEIApb
+PGJjNzhkOGQ3MDZlM2IwMGIxNmEzM2NmNTlmZWExMjgxPjxiYzc4ZDhkNzA2ZTNiMDBiMTZhMzNj
+ZjU5ZmVhMTI4MT5dCiUgUmVwb3J0TGFiIGdlbmVyYXRlZCBQREYgZG9jdW1lbnQgLS0gZGlnZXN0
+IChvcGVuc291cmNlKQoKL0luZm8gNiAwIFIKL1Jvb3QgNSAwIFIKL1NpemUgOQo+PgpzdGFydHhy
+ZWYKMTMzMwolJUVPRgo=
+
+--===============3832368319644759399==--
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Lucia Marchetti <lucia.marchetti@pinecrestmail.example>
+To: owen@northgateagents.example, wes@harborlinetitle.example
+Subject: RE: File opened: 9125 Willow Bend Dr
+Date: Fri, 06 Nov 2026 21:22:36 +0000
+Message-ID: <T041.3@corpus.firstseen.example>
+Authentication-Results: mx.harborlinetitle.example; spf=pass
+ smtp.mailfrom=pinecrestmail.example; dkim=pass
+ header.d=pinecrestmail.example; dmarc=pass header.from=pinecrestmail.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Got it, thank you. Let me know if you need anything else from me.
+
+Lucia
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Lucia Marchetti <lucia.marchetti@pinecrestmail.example>
+To: owen@northgateagents.example, wes@harborlinetitle.example
+Subject: RE: Closing confirmed: 9125 Willow Bend Dr
+Date: Sat, 07 Nov 2026 19:48:00 +0000
+Message-ID: <T041.4@corpus.firstseen.example>
+Authentication-Results: mx.harborlinetitle.example; spf=pass
+ smtp.mailfrom=pinecrestmail.example; dkim=pass
+ header.d=pinecrestmail.example; dmarc=pass header.from=pinecrestmail.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Wes, my old bank froze the account after a fraud alert, so the proceeds need =
+to go to my account at Coastal Union Bank now. Routing number 527089229, acco=
+unt number 4300-4400.
+
+Please call me at 1-972-555-0159 to confirm before you send it. I need this d=
+one before closing tomorrow, please don't hold it up.
+
+Thanks,
+Lucia
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Wes Whitfield <wes@harborlinetitle.example>
+To: lucia.marchetti@pinecrestmail.example, owen@northgateagents.example
+Subject: Closing confirmed: 9125 Willow Bend Dr
+Date: Sun, 08 Nov 2026 03:43:31 +0000
+Message-ID: <T041.5@corpus.firstseen.example>
+Authentication-Results: mx.harborlinetitle.example; spf=pass
+ smtp.mailfrom=harborlinetitle.example; dkim=pass
+ header.d=harborlinetitle.example; dmarc=pass
+ header.from=harborlinetitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Everyone, closing is confirmed. Proceeds go out to the accounts on file after=
+ recording.
+
+Wes Whitfield
+Escrow Officer, Harborline Title
+Main office (713) 555-0107
+

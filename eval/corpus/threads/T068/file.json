@@ -1,0 +1,71 @@
+{
+  "file_id": "T068",
+  "property_address": "4923 Alder Ct",
+  "opened_at": "2026-11-07T15:00:00+00:00",
+  "officer": "felix@cedarlinetitle.example",
+  "internal_domains": [
+    "cedarlinetitle.example"
+  ],
+  "known_domains": [
+    "brightinbox.example",
+    "tidewaterpg.example",
+    "kestrelmortgage.example"
+  ],
+  "anchors": [
+    {
+      "kind": "phone",
+      "value": "(713) 555-0154",
+      "party": "title_company",
+      "party_name": "Cedarline Title & Escrow"
+    },
+    {
+      "kind": "phone",
+      "value": "(469) 555-0186",
+      "party": "seller",
+      "party_name": "Owen Kowalczyk"
+    },
+    {
+      "kind": "account_number",
+      "value": "25778296",
+      "party": "seller",
+      "party_name": "Owen Kowalczyk"
+    },
+    {
+      "kind": "routing_number",
+      "value": "581903338",
+      "party": "seller",
+      "party_name": "Owen Kowalczyk"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Owen Kowalczyk",
+      "party": "seller",
+      "party_name": "Owen Kowalczyk"
+    },
+    {
+      "kind": "phone",
+      "value": "(214) 555-0132",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    },
+    {
+      "kind": "account_number",
+      "value": "7583609116",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    },
+    {
+      "kind": "routing_number",
+      "value": "535097753",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Kestrel Mortgage",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    }
+  ],
+  "verifications": []
+}

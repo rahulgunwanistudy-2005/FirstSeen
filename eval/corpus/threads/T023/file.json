@@ -1,0 +1,71 @@
+{
+  "file_id": "T023",
+  "property_address": "5277 Juniper Way",
+  "opened_at": "2026-11-05T15:00:00+00:00",
+  "officer": "maya@larkhaventitle.example",
+  "internal_domains": [
+    "larkhaventitle.example"
+  ],
+  "known_domains": [
+    "lanternmail.example",
+    "northgateagents.example",
+    "kestrelmortgage.example"
+  ],
+  "anchors": [
+    {
+      "kind": "phone",
+      "value": "(713) 555-0101",
+      "party": "title_company",
+      "party_name": "Larkhaven Title Co."
+    },
+    {
+      "kind": "phone",
+      "value": "(214) 555-0150",
+      "party": "seller",
+      "party_name": "Dana Abernathy"
+    },
+    {
+      "kind": "account_number",
+      "value": "1823257091",
+      "party": "seller",
+      "party_name": "Dana Abernathy"
+    },
+    {
+      "kind": "routing_number",
+      "value": "514123279",
+      "party": "seller",
+      "party_name": "Dana Abernathy"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Dana Abernathy",
+      "party": "seller",
+      "party_name": "Dana Abernathy"
+    },
+    {
+      "kind": "phone",
+      "value": "(409) 555-0184",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    },
+    {
+      "kind": "account_number",
+      "value": "243463386998",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    },
+    {
+      "kind": "routing_number",
+      "value": "510872294",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Kestrel Mortgage",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    }
+  ],
+  "verifications": []
+}

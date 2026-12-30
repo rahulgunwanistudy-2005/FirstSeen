@@ -1,0 +1,162 @@
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Rafael Sato <rafael@bluestemtitle.example>
+To: leah.okafor@brightinbox.example, marcus@northgateagents.example
+Subject: File opened: 7892 Cypress Hollow
+Date: Mon, 16 Nov 2026 17:24:00 +0000
+Message-ID: <T056.0@corpus.firstseen.example>
+Authentication-Results: mx.bluestemtitle.example; spf=pass
+ smtp.mailfrom=bluestemtitle.example; dkim=pass
+ header.d=bluestemtitle.example; dmarc=pass header.from=bluestemtitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Leah and Marcus,
+
+We've opened escrow for 7892 Cypress Hollow. Your seller proceeds will be wir=
+ed to the Bayfront Credit Union account you gave us at intake. If anything ab=
+out funds ever changes, call our main office on the number from your opening =
+letter; we will never change wire details by email.
+
+Rafael Sato
+Escrow Officer, Bluestem Title Group
+Main office (713) 555-0171
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Marcus Holloway <marcus@northgateagents.example>
+To: leah.okafor@brightinbox.example, rafael@bluestemtitle.example
+Subject: RE: File opened: 7892 Cypress Hollow
+Date: Tue, 17 Nov 2026 18:00:22 +0000
+Message-ID: <T056.1@corpus.firstseen.example>
+Authentication-Results: mx.bluestemtitle.example; spf=pass
+ smtp.mailfrom=northgateagents.example; dkim=pass
+ header.d=northgateagents.example; dmarc=pass
+ header.from=northgateagents.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Appreciate it. The buyers' lender says the appraisal came in on value.
+
+Marcus Holloway | Northgate Realty
+Cell +1 281 555 0194
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Rafael Sato <rafael@bluestemtitle.example>
+To: leah.okafor@brightinbox.example, marcus@northgateagents.example
+Subject: Payoff received: 7892 Cypress Hollow
+Date: Thu, 19 Nov 2026 13:02:44 +0000
+Message-ID: <T056.2@corpus.firstseen.example>
+Authentication-Results: mx.bluestemtitle.example; spf=pass
+ smtp.mailfrom=bluestemtitle.example; dkim=pass
+ header.d=bluestemtitle.example; dmarc=pass header.from=bluestemtitle.example
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============4982010829921922309=="
+
+--===============4982010829921922309==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Kestrel Mortgage sent the payoff statement, attached for your records. Nothin=
+g needed from you.
+
+Rafael Sato
+Escrow Officer, Bluestem Title Group
+Main office (713) 555-0171
+
+--===============4982010829921922309==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="payoff-statement.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3Vy
+Y2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAov
+QmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEg
+L1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9u
+dCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9T
+dWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQ29udGVudHMg
+OCAwIFIgL01lZGlhQm94IFsgMCAwIDYxMiA3OTIgXSAvUGFyZW50IDcgMCBSIC9SZXNvdXJjZXMg
+PDwKL0ZvbnQgMSAwIFIgL1Byb2NTZXQgWyAvUERGIC9UZXh0IC9JbWFnZUIgL0ltYWdlQyAvSW1h
+Z2VJIF0KPj4gL1JvdGF0ZSAwIC9UcmFucyA8PAoKPj4gCiAgL1R5cGUgL1BhZ2UKPj4KZW5kb2Jq
+CjUgMCBvYmoKPDwKL1BhZ2VNb2RlIC9Vc2VOb25lIC9QYWdlcyA3IDAgUiAvVHlwZSAvQ2F0YWxv
+Zwo+PgplbmRvYmoKNiAwIG9iago8PAovQXV0aG9yIChhbm9ueW1vdXMpIC9DcmVhdGlvbkRhdGUg
+KEQ6MjAyNjEyMzAyMTA4NTcrMDUnMDAnKSAvQ3JlYXRvciAoYW5vbnltb3VzKSAvS2V5d29yZHMg
+KCkgL01vZERhdGUgKEQ6MjAyNjEyMzAyMTA4NTcrMDUnMDAnKSAvUHJvZHVjZXIgKFJlcG9ydExh
+YiBQREYgTGlicmFyeSAtIFwob3BlbnNvdXJjZVwpKSAKICAvU3ViamVjdCAodW5zcGVjaWZpZWQp
+IC9UaXRsZSAodW50aXRsZWQpIC9UcmFwcGVkIC9GYWxzZQo+PgplbmRvYmoKNyAwIG9iago8PAov
+Q291bnQgMSAvS2lkcyBbIDQgMCBSIF0gL1R5cGUgL1BhZ2VzCj4+CmVuZG9iago4IDAgb2JqCjw8
+Ci9GaWx0ZXIgWyAvQVNDSUk4NURlY29kZSAvRmxhdGVEZWNvZGUgXSAvTGVuZ3RoIDM1Mgo+Pgpz
+dHJlYW0KR2F0bmA1dGYqTCheQXBxSWA2WmgiTFVoVVstT2laJ3U8VXUiW3B1aEckZGFdOWgoUiNy
+VitUVE4jZCdqODQhZ0RpUTk6OzEnRUJNcVI6M2k2SzVeaT9sWkhWTXNfZTEzRyo8XWNoWipPM3RW
+Y2BnXTRYcnBiZFBOLjgpNCcvbl4qcVpeYTowNkplNitsUTlAc0BbZCM7U0JSRixMKnBgTFVGZDg0
+cTJPK1RFJWhtRUFCc1ZhcSg+JHQ6LHNCLFNZTlg0VVlUaFRjWXRiJUhNJ3VvSyF1VWltOTVQUzNQ
+RiJkQCZebEpmc0UvbHEmNTlLXVoxQzg8OW0uLGZEV2A2ZldoMGBhUGxMQis3YSEhPVZNNF9QQFE/
+YFZvUFAmV2o3ITNASjdzZD9YXScmZFo9aGsqIyw8Rjwra004Q1lDNiMpX3NVcEMpZl1QMippNSZb
+ZkwhKkA1N1ReVUJbbCl+PmVuZHN0cmVhbQplbmRvYmoKeHJlZgowIDkKMDAwMDAwMDAwMCA2NTUz
+NSBmIAowMDAwMDAwMDYxIDAwMDAwIG4gCjAwMDAwMDAxMDIgMDAwMDAgbiAKMDAwMDAwMDIwOSAw
+MDAwMCBuIAowMDAwMDAwMzIxIDAwMDAwIG4gCjAwMDAwMDA1MTQgMDAwMDAgbiAKMDAwMDAwMDU4
+MiAwMDAwMCBuIAowMDAwMDAwODQzIDAwMDAwIG4gCjAwMDAwMDA5MDIgMDAwMDAgbiAKdHJhaWxl
+cgo8PAovSUQgCls8OWE4NzM1OGU2ZDIyMjFlYmJlMDNmYjY1ODY3MzlhY2U+PDlhODczNThlNmQy
+MjIxZWJiZTAzZmI2NTg2NzM5YWNlPl0KJSBSZXBvcnRMYWIgZ2VuZXJhdGVkIFBERiBkb2N1bWVu
+dCAtLSBkaWdlc3QgKG9wZW5zb3VyY2UpCgovSW5mbyA2IDAgUgovUm9vdCA1IDAgUgovU2l6ZSA5
+Cj4+CnN0YXJ0eHJlZgoxMzQ0CiUlRU9GCg==
+
+--===============4982010829921922309==--
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Leah Okafor <leah.okafor@brightinbox.example>
+To: marcus@northgateagents.example, rafael@bluestemtitle.example
+Subject: RE: File opened: 7892 Cypress Hollow
+Date: Fri, 20 Nov 2026 01:08:14 +0000
+Message-ID: <T056.3@corpus.firstseen.example>
+Authentication-Results: mx.bluestemtitle.example; spf=pass
+ smtp.mailfrom=brightinbox.example; dkim=pass header.d=brightinbox.example;
+ dmarc=pass header.from=brightinbox.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Thanks. I'll bring my ID to the signing on the 18th.
+
+Leah
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Leah Okafor <leah.okafor@brightnbox.example>
+To: leah.okafor@brightinbox.example, marcus@northgateagents.example,
+ rafael@bluestemtitle.example
+Subject: RE: Closing confirmed: 7892 Cypress Hollow
+Date: Fri, 20 Nov 2026 19:48:00 +0000
+Message-ID: <T056.4@corpus.firstseen.example>
+Authentication-Results: mx.bluestemtitle.example; spf=pass
+ smtp.mailfrom=brightnbox.example; dkim=pass header.d=brightnbox.example;
+ dmarc=pass header.from=brightnbox.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Small correction: my cell is (713) 555-0283, I think the one on your sheet ha=
+s a typo. Call me there before you send the proceeds.
+
+Leah
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Rafael Sato <rafael@bluestemtitle.example>
+To: leah.okafor@brightinbox.example, marcus@northgateagents.example
+Subject: Closing confirmed: 7892 Cypress Hollow
+Date: Sat, 21 Nov 2026 11:03:59 +0000
+Message-ID: <T056.5@corpus.firstseen.example>
+Authentication-Results: mx.bluestemtitle.example; spf=pass
+ smtp.mailfrom=bluestemtitle.example; dkim=pass
+ header.d=bluestemtitle.example; dmarc=pass header.from=bluestemtitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Everyone, closing is confirmed. Proceeds go out to the accounts on file after=
+ recording.
+
+Rafael Sato
+Escrow Officer, Bluestem Title Group
+Main office (713) 555-0171
+

@@ -1,0 +1,71 @@
+{
+  "file_id": "T062",
+  "property_address": "3639 Alder Ct",
+  "opened_at": "2026-11-15T15:00:00+00:00",
+  "officer": "maya@cedarlinetitle.example",
+  "internal_domains": [
+    "cedarlinetitle.example"
+  ],
+  "known_domains": [
+    "pinecrestmail.example",
+    "northgateagents.example",
+    "bayfronthomeloans.example"
+  ],
+  "anchors": [
+    {
+      "kind": "phone",
+      "value": "(713) 555-0102",
+      "party": "title_company",
+      "party_name": "Cedarline Title & Escrow"
+    },
+    {
+      "kind": "phone",
+      "value": "(469) 555-0161",
+      "party": "seller",
+      "party_name": "Ines Brandt"
+    },
+    {
+      "kind": "account_number",
+      "value": "7755620338",
+      "party": "seller",
+      "party_name": "Ines Brandt"
+    },
+    {
+      "kind": "routing_number",
+      "value": "589075831",
+      "party": "seller",
+      "party_name": "Ines Brandt"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Ines Brandt",
+      "party": "seller",
+      "party_name": "Ines Brandt"
+    },
+    {
+      "kind": "phone",
+      "value": "(713) 555-0146",
+      "party": "lender",
+      "party_name": "Bayfront Home Loans"
+    },
+    {
+      "kind": "account_number",
+      "value": "138836298190",
+      "party": "lender",
+      "party_name": "Bayfront Home Loans"
+    },
+    {
+      "kind": "routing_number",
+      "value": "553349072",
+      "party": "lender",
+      "party_name": "Bayfront Home Loans"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Bayfront Home Loans",
+      "party": "lender",
+      "party_name": "Bayfront Home Loans"
+    }
+  ],
+  "verifications": []
+}

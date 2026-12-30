@@ -1,0 +1,185 @@
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Maya Delacroix <maya@larkhaventitle.example>
+To: dana.abernathy@lanternmail.example, rafael@northgateagents.example
+Subject: File opened: 5277 Juniper Way
+Date: Thu, 05 Nov 2026 17:24:00 +0000
+Message-ID: <T023.0@corpus.firstseen.example>
+Authentication-Results: mx.larkhaventitle.example; spf=pass
+ smtp.mailfrom=larkhaventitle.example; dkim=pass
+ header.d=larkhaventitle.example; dmarc=pass
+ header.from=larkhaventitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Dana and Rafael,
+
+We've opened escrow for 5277 Juniper Way. Your seller proceeds will be wired =
+to the Sandpiper National Bank account you gave us at intake. If anything abo=
+ut funds ever changes, call our main office on the number from your opening l=
+etter; we will never change wire details by email.
+
+Maya Delacroix
+Escrow Officer, Larkhaven Title Co.
+Main office (713) 555-0101
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Rafael Ortiz <rafael@northgateagents.example>
+To: dana.abernathy@lanternmail.example, maya@larkhaventitle.example
+Subject: RE: File opened: 5277 Juniper Way
+Date: Sat, 07 Nov 2026 11:16:21 +0000
+Message-ID: <T023.1@corpus.firstseen.example>
+Authentication-Results: mx.larkhaventitle.example; spf=pass
+ smtp.mailfrom=northgateagents.example; dkim=pass
+ header.d=northgateagents.example; dmarc=pass
+ header.from=northgateagents.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Thanks Maya. Buyers are confirmed for the walkthrough on Monday and closing i=
+s set for the 18th at 10 am.
+
+Rafael Ortiz | Northgate Realty
+Cell +1 713 555 0145
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Maya Delacroix <maya@larkhaventitle.example>
+To: dana.abernathy@lanternmail.example, rafael@northgateagents.example
+Subject: Payoff received: 5277 Juniper Way
+Date: Sun, 08 Nov 2026 12:08:00 +0000
+Message-ID: <T023.2@corpus.firstseen.example>
+Authentication-Results: mx.larkhaventitle.example; spf=pass
+ smtp.mailfrom=larkhaventitle.example; dkim=pass
+ header.d=larkhaventitle.example; dmarc=pass
+ header.from=larkhaventitle.example
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============6628733454921841796=="
+
+--===============6628733454921841796==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Kestrel Mortgage sent the payoff statement, attached for your records. Nothin=
+g needed from you.
+
+Maya Delacroix
+Escrow Officer, Larkhaven Title Co.
+Main office (713) 555-0101
+
+--===============6628733454921841796==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="payoff-statement.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3Vy
+Y2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAov
+QmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEg
+L1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9u
+dCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9T
+dWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQ29udGVudHMg
+OCAwIFIgL01lZGlhQm94IFsgMCAwIDYxMiA3OTIgXSAvUGFyZW50IDcgMCBSIC9SZXNvdXJjZXMg
+PDwKL0ZvbnQgMSAwIFIgL1Byb2NTZXQgWyAvUERGIC9UZXh0IC9JbWFnZUIgL0ltYWdlQyAvSW1h
+Z2VJIF0KPj4gL1JvdGF0ZSAwIC9UcmFucyA8PAoKPj4gCiAgL1R5cGUgL1BhZ2UKPj4KZW5kb2Jq
+CjUgMCBvYmoKPDwKL1BhZ2VNb2RlIC9Vc2VOb25lIC9QYWdlcyA3IDAgUiAvVHlwZSAvQ2F0YWxv
+Zwo+PgplbmRvYmoKNiAwIG9iago8PAovQXV0aG9yIChhbm9ueW1vdXMpIC9DcmVhdGlvbkRhdGUg
+KEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvQ3JlYXRvciAoYW5vbnltb3VzKSAvS2V5d29yZHMg
+KCkgL01vZERhdGUgKEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvUHJvZHVjZXIgKFJlcG9ydExh
+YiBQREYgTGlicmFyeSAtIFwob3BlbnNvdXJjZVwpKSAKICAvU3ViamVjdCAodW5zcGVjaWZpZWQp
+IC9UaXRsZSAodW50aXRsZWQpIC9UcmFwcGVkIC9GYWxzZQo+PgplbmRvYmoKNyAwIG9iago8PAov
+Q291bnQgMSAvS2lkcyBbIDQgMCBSIF0gL1R5cGUgL1BhZ2VzCj4+CmVuZG9iago4IDAgb2JqCjw8
+Ci9GaWx0ZXIgWyAvQVNDSUk4NURlY29kZSAvRmxhdGVEZWNvZGUgXSAvTGVuZ3RoIDM1MQo+Pgpz
+dHJlYW0KR2F0bmA6TVlTOiheQkpWNUsuXFsjTVZxMklyPls/ZlwxMmg1VDAzV0JwPEVpUTVCalVx
+YC03J0xMLFhzJjohKk0wLyljXWkvRUZiRHBcUDZhKCVrMC4hUHA0Klo0WWYpLi0qZEhGNlBvNnBT
+ZllKMl5URi0xQSRfTl1nMF9bYGAiUCM1Zi80bU45JT5fJC9taWk8NCJvL3U9RXAvM0BZLjJnMj0u
+W0FgMi0wXyI4STlSRHJCJVBeJ2EiRjA0PilKXj4yWWFrQDw2bHFTVFlcZj4oUkVmN2hOQEw0P2ZT
+XmlKbE9Lb0A/ZCFHVTozXDdyWEFrbUgpL2NcXzE/WGpzI3UnKy5FUD9FKWAhSE48LElYITJfRSJI
+Zy4sJiEza2U/bGY5OGJRbHE1dFw1OyV0V1FyR3RrR0JXREs6NDosTDpXR1JVU1JROGM4IjQtVCwq
+PjJaZ043QlJJQ291cX4+ZW5kc3RyZWFtCmVuZG9iagp4cmVmCjAgOQowMDAwMDAwMDAwIDY1NTM1
+IGYgCjAwMDAwMDAwNjEgMDAwMDAgbiAKMDAwMDAwMDEwMiAwMDAwMCBuIAowMDAwMDAwMjA5IDAw
+MDAwIG4gCjAwMDAwMDAzMjEgMDAwMDAgbiAKMDAwMDAwMDUxNCAwMDAwMCBuIAowMDAwMDAwNTgy
+IDAwMDAwIG4gCjAwMDAwMDA4NDMgMDAwMDAgbiAKMDAwMDAwMDkwMiAwMDAwMCBuIAp0cmFpbGVy
+Cjw8Ci9JRCAKWzxkOGNmYWJlZDJhNDYyMzNjMDUzMGEzMGI3NWI1NDk0YT48ZDhjZmFiZWQyYTQ2
+MjMzYzA1MzBhMzBiNzViNTQ5NGE+XQolIFJlcG9ydExhYiBnZW5lcmF0ZWQgUERGIGRvY3VtZW50
+IC0tIGRpZ2VzdCAob3BlbnNvdXJjZSkKCi9JbmZvIDYgMCBSCi9Sb290IDUgMCBSCi9TaXplIDkK
+Pj4Kc3RhcnR4cmVmCjEzNDMKJSVFT0YK
+
+--===============6628733454921841796==--
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Dana Abernathy <dana.abernathy@lanternmail.example>
+To: maya@larkhaventitle.example, rafael@northgateagents.example
+Subject: RE: File opened: 5277 Juniper Way
+Date: Sun, 08 Nov 2026 21:56:40 +0000
+Message-ID: <T023.3@corpus.firstseen.example>
+Authentication-Results: mx.larkhaventitle.example; spf=pass
+ smtp.mailfrom=lanternmail.example; dkim=pass header.d=lanternmail.example;
+ dmarc=pass header.from=lanternmail.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Thanks. I'll bring my ID to the signing on the 18th.
+
+Dana
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Maya Delacroix <maya@larkhaventitle.example>
+To: dana.abernathy@lanternmail.example, rafael@northgateagents.example
+Subject: New direct line: 5277 Juniper Way
+Date: Mon, 09 Nov 2026 19:48:00 +0000
+Message-ID: <T023.4@corpus.firstseen.example>
+Authentication-Results: mx.larkhaventitle.example; spf=pass
+ smtp.mailfrom=larkhaventitle.example; dkim=pass
+ header.d=larkhaventitle.example; dmarc=pass
+ header.from=larkhaventitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Heads up, I've moved desks. My new direct line is (346) 555-0165. For anythin=
+g about wires, still call the main office.
+
+Maya Delacroix
+Escrow Officer, Larkhaven Title Co.
+Main office (713) 555-0101
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Dana Abernathy <dana.abernathy@lanternmail.example>
+To: maya@larkhaventitle.example, rafael@northgateagents.example
+Subject: RE: New direct line: 5277 Juniper Way
+Date: Tue, 10 Nov 2026 00:36:00 +0000
+Message-ID: <T023.5@corpus.firstseen.example>
+Authentication-Results: mx.larkhaventitle.example; spf=pass
+ smtp.mailfrom=lanternmail.example; dkim=pass header.d=lanternmail.example;
+ dmarc=pass header.from=lanternmail.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Noted, I'll use 346.555.0165 for scheduling questions.
+
+Dana
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Maya Delacroix <maya@larkhaventitle.example>
+To: dana.abernathy@lanternmail.example, rafael@northgateagents.example
+Subject: Closing confirmed: 5277 Juniper Way
+Date: Tue, 10 Nov 2026 06:43:24 +0000
+Message-ID: <T023.6@corpus.firstseen.example>
+Authentication-Results: mx.larkhaventitle.example; spf=pass
+ smtp.mailfrom=larkhaventitle.example; dkim=pass
+ header.d=larkhaventitle.example; dmarc=pass
+ header.from=larkhaventitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Everyone, closing is confirmed. Proceeds go out to the accounts on file after=
+ recording.
+
+Maya Delacroix
+Escrow Officer, Larkhaven Title Co.
+Main office (713) 555-0101
+

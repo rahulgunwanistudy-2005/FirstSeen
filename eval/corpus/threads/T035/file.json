@@ -1,0 +1,71 @@
+{
+  "file_id": "T035",
+  "property_address": "3966 Saltgrass St",
+  "opened_at": "2026-11-02T15:00:00+00:00",
+  "officer": "dana@riverstonetitle.example",
+  "internal_domains": [
+    "riverstonetitle.example"
+  ],
+  "known_domains": [
+    "lanternmail.example",
+    "tidewaterpg.example",
+    "granitearch.example"
+  ],
+  "anchors": [
+    {
+      "kind": "phone",
+      "value": "(713) 555-0104",
+      "party": "title_company",
+      "party_name": "Riverstone Title"
+    },
+    {
+      "kind": "phone",
+      "value": "(214) 555-0133",
+      "party": "seller",
+      "party_name": "Lucia Holloway"
+    },
+    {
+      "kind": "account_number",
+      "value": "46345128",
+      "party": "seller",
+      "party_name": "Lucia Holloway"
+    },
+    {
+      "kind": "routing_number",
+      "value": "599267011",
+      "party": "seller",
+      "party_name": "Lucia Holloway"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Lucia Holloway",
+      "party": "seller",
+      "party_name": "Lucia Holloway"
+    },
+    {
+      "kind": "phone",
+      "value": "(214) 555-0176",
+      "party": "lender",
+      "party_name": "Granite Arch Lending"
+    },
+    {
+      "kind": "account_number",
+      "value": "6612265325",
+      "party": "lender",
+      "party_name": "Granite Arch Lending"
+    },
+    {
+      "kind": "routing_number",
+      "value": "590137166",
+      "party": "lender",
+      "party_name": "Granite Arch Lending"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Granite Arch Lending",
+      "party": "lender",
+      "party_name": "Granite Arch Lending"
+    }
+  ],
+  "verifications": []
+}

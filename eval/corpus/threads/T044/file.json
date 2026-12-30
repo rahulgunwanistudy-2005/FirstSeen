@@ -1,0 +1,71 @@
+{
+  "file_id": "T044",
+  "property_address": "470 Kingfisher Rd",
+  "opened_at": "2026-11-17T15:00:00+00:00",
+  "officer": "ada@cedarlinetitle.example",
+  "internal_domains": [
+    "cedarlinetitle.example"
+  ],
+  "known_domains": [
+    "lanternmail.example",
+    "sablewoodrealty.example",
+    "bayfronthomeloans.example"
+  ],
+  "anchors": [
+    {
+      "kind": "phone",
+      "value": "(713) 555-0135",
+      "party": "title_company",
+      "party_name": "Cedarline Title & Escrow"
+    },
+    {
+      "kind": "phone",
+      "value": "(281) 555-0162",
+      "party": "seller",
+      "party_name": "Leah Whitfield"
+    },
+    {
+      "kind": "account_number",
+      "value": "7478271297",
+      "party": "seller",
+      "party_name": "Leah Whitfield"
+    },
+    {
+      "kind": "routing_number",
+      "value": "516028000",
+      "party": "seller",
+      "party_name": "Leah Whitfield"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Leah Whitfield",
+      "party": "seller",
+      "party_name": "Leah Whitfield"
+    },
+    {
+      "kind": "phone",
+      "value": "(713) 555-0176",
+      "party": "lender",
+      "party_name": "Bayfront Home Loans"
+    },
+    {
+      "kind": "account_number",
+      "value": "0771691623",
+      "party": "lender",
+      "party_name": "Bayfront Home Loans"
+    },
+    {
+      "kind": "routing_number",
+      "value": "581571919",
+      "party": "lender",
+      "party_name": "Bayfront Home Loans"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Bayfront Home Loans",
+      "party": "lender",
+      "party_name": "Bayfront Home Loans"
+    }
+  ],
+  "verifications": []
+}

@@ -1,0 +1,71 @@
+{
+  "file_id": "T063",
+  "property_address": "3356 Willow Bend Dr",
+  "opened_at": "2026-11-18T15:00:00+00:00",
+  "officer": "nora@bluestemtitle.example",
+  "internal_domains": [
+    "bluestemtitle.example"
+  ],
+  "known_domains": [
+    "pinecrestmail.example",
+    "tidewaterpg.example",
+    "kestrelmortgage.example"
+  ],
+  "anchors": [
+    {
+      "kind": "phone",
+      "value": "(713) 555-0121",
+      "party": "title_company",
+      "party_name": "Bluestem Title Group"
+    },
+    {
+      "kind": "phone",
+      "value": "(713) 555-0178",
+      "party": "seller",
+      "party_name": "Wes Kowalczyk"
+    },
+    {
+      "kind": "account_number",
+      "value": "68002381",
+      "party": "seller",
+      "party_name": "Wes Kowalczyk"
+    },
+    {
+      "kind": "routing_number",
+      "value": "532507712",
+      "party": "seller",
+      "party_name": "Wes Kowalczyk"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Wes Kowalczyk",
+      "party": "seller",
+      "party_name": "Wes Kowalczyk"
+    },
+    {
+      "kind": "phone",
+      "value": "(972) 555-0162",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    },
+    {
+      "kind": "account_number",
+      "value": "521955131383",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    },
+    {
+      "kind": "routing_number",
+      "value": "535041709",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Kestrel Mortgage",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    }
+  ],
+  "verifications": []
+}

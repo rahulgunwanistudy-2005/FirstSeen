@@ -1,0 +1,71 @@
+{
+  "file_id": "T056",
+  "property_address": "7892 Cypress Hollow",
+  "opened_at": "2026-11-16T15:00:00+00:00",
+  "officer": "rafael@bluestemtitle.example",
+  "internal_domains": [
+    "bluestemtitle.example"
+  ],
+  "known_domains": [
+    "brightinbox.example",
+    "northgateagents.example",
+    "kestrelmortgage.example"
+  ],
+  "anchors": [
+    {
+      "kind": "phone",
+      "value": "(713) 555-0171",
+      "party": "title_company",
+      "party_name": "Bluestem Title Group"
+    },
+    {
+      "kind": "phone",
+      "value": "(713) 555-0183",
+      "party": "seller",
+      "party_name": "Leah Okafor"
+    },
+    {
+      "kind": "account_number",
+      "value": "59661396",
+      "party": "seller",
+      "party_name": "Leah Okafor"
+    },
+    {
+      "kind": "routing_number",
+      "value": "532190462",
+      "party": "seller",
+      "party_name": "Leah Okafor"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Leah Okafor",
+      "party": "seller",
+      "party_name": "Leah Okafor"
+    },
+    {
+      "kind": "phone",
+      "value": "(346) 555-0117",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    },
+    {
+      "kind": "account_number",
+      "value": "46083266",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    },
+    {
+      "kind": "routing_number",
+      "value": "514361277",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Kestrel Mortgage",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    }
+  ],
+  "verifications": []
+}

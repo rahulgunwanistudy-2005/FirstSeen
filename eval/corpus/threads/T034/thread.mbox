@@ -1,0 +1,172 @@
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Rafael Sato <rafael@cedarlinetitle.example>
+To: nora@northgateagents.example, owen.kowalczyk@lanternmail.example
+Subject: File opened: 8406 Ridgeback Trl
+Date: Tue, 10 Nov 2026 17:24:00 +0000
+Message-ID: <T034.0@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=cedarlinetitle.example; dkim=pass
+ header.d=cedarlinetitle.example; dmarc=pass
+ header.from=cedarlinetitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Owen and Nora,
+
+We've opened escrow for 8406 Ridgeback Trl. Your seller proceeds will be wire=
+d to the Prairie Ridge Bank account you gave us at intake. If anything about =
+funds ever changes, call our main office on the number from your opening lett=
+er; we will never change wire details by email.
+
+Rafael Sato
+Escrow Officer, Cedarline Title & Escrow
+Main office (713) 555-0118
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Nora Delacroix <nora@northgateagents.example>
+To: owen.kowalczyk@lanternmail.example, rafael@cedarlinetitle.example
+Subject: RE: File opened: 8406 Ridgeback Trl
+Date: Wed, 11 Nov 2026 17:35:52 +0000
+Message-ID: <T034.1@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=northgateagents.example; dkim=pass
+ header.d=northgateagents.example; dmarc=pass
+ header.from=northgateagents.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Appreciate it. The buyers' lender says the appraisal came in on value.
+
+Nora Delacroix | Northgate Realty
+Cell +1 281 555 0121
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Rafael Sato <rafael@cedarlinetitle.example>
+To: nora@northgateagents.example, owen.kowalczyk@lanternmail.example
+Subject: Payoff received: 8406 Ridgeback Trl
+Date: Fri, 13 Nov 2026 00:14:32 +0000
+Message-ID: <T034.2@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=cedarlinetitle.example; dkim=pass
+ header.d=cedarlinetitle.example; dmarc=pass
+ header.from=cedarlinetitle.example
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============7740444012077792185=="
+
+--===============7740444012077792185==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Kestrel Mortgage sent the payoff statement, attached for your records. Nothin=
+g needed from you.
+
+Rafael Sato
+Escrow Officer, Cedarline Title & Escrow
+Main office (713) 555-0118
+
+--===============7740444012077792185==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="payoff-statement.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3Vy
+Y2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAov
+QmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEg
+L1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9u
+dCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9T
+dWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQ29udGVudHMg
+OCAwIFIgL01lZGlhQm94IFsgMCAwIDYxMiA3OTIgXSAvUGFyZW50IDcgMCBSIC9SZXNvdXJjZXMg
+PDwKL0ZvbnQgMSAwIFIgL1Byb2NTZXQgWyAvUERGIC9UZXh0IC9JbWFnZUIgL0ltYWdlQyAvSW1h
+Z2VJIF0KPj4gL1JvdGF0ZSAwIC9UcmFucyA8PAoKPj4gCiAgL1R5cGUgL1BhZ2UKPj4KZW5kb2Jq
+CjUgMCBvYmoKPDwKL1BhZ2VNb2RlIC9Vc2VOb25lIC9QYWdlcyA3IDAgUiAvVHlwZSAvQ2F0YWxv
+Zwo+PgplbmRvYmoKNiAwIG9iago8PAovQXV0aG9yIChhbm9ueW1vdXMpIC9DcmVhdGlvbkRhdGUg
+KEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvQ3JlYXRvciAoYW5vbnltb3VzKSAvS2V5d29yZHMg
+KCkgL01vZERhdGUgKEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvUHJvZHVjZXIgKFJlcG9ydExh
+YiBQREYgTGlicmFyeSAtIFwob3BlbnNvdXJjZVwpKSAKICAvU3ViamVjdCAodW5zcGVjaWZpZWQp
+IC9UaXRsZSAodW50aXRsZWQpIC9UcmFwcGVkIC9GYWxzZQo+PgplbmRvYmoKNyAwIG9iago8PAov
+Q291bnQgMSAvS2lkcyBbIDQgMCBSIF0gL1R5cGUgL1BhZ2VzCj4+CmVuZG9iago4IDAgb2JqCjw8
+Ci9GaWx0ZXIgWyAvQVNDSUk4NURlY29kZSAvRmxhdGVEZWNvZGUgXSAvTGVuZ3RoIDM0Nwo+Pgpz
+dHJlYW0KR2F0bmBZdGkxaiYtaCgrOltzSnQmcy4xcFsqRnUxRytmJ0I3TDV0ZFJUcSUoQG9wWWpv
+KEo6XlRhaz9QK142IipxIVFFbCtaXlwwaG0qRStOUz5iMSJFWSoxRGRxb0YoNCtLXmBQam46Jmk0
+Tz8mVGlzJDt0ZzQjPmlKMWJIRWdkPWtSJGtkb1tQJSpcXFQvSlctSm9VZk4uPztoIitWOl1ZaUoh
+Y2tIcCIjQTsubTFAT3InNl5NNyc3Z1liXWVhVSFxNUdBJG4zJUVyMEk1QEgsPmAtMlhDQD51U1Ng
+ZSx1XU5YQF5FLTxeVzJKOjRALjhBZDVzN2NVVUFXdTNuXUs2NytSaFNhTDVwQFg1UiQ3LD82PFJJ
+Jl9mOTE1QlheMnRXQ1ZpRSt0Nk5eJHFITj1QYCFjOjIoSUghNS4jLG5NVHBCOGUnLyJuYjNPbEln
+ckFPc3JvZ0cwfj5lbmRzdHJlYW0KZW5kb2JqCnhyZWYKMCA5CjAwMDAwMDAwMDAgNjU1MzUgZiAK
+MDAwMDAwMDA2MSAwMDAwMCBuIAowMDAwMDAwMTAyIDAwMDAwIG4gCjAwMDAwMDAyMDkgMDAwMDAg
+biAKMDAwMDAwMDMyMSAwMDAwMCBuIAowMDAwMDAwNTE0IDAwMDAwIG4gCjAwMDAwMDA1ODIgMDAw
+MDAgbiAKMDAwMDAwMDg0MyAwMDAwMCBuIAowMDAwMDAwOTAyIDAwMDAwIG4gCnRyYWlsZXIKPDwK
+L0lEIApbPDA2ZWMxYjBkYjU1MGMyNGI1N2UyNTk2YjM5MjBjMjJmPjwwNmVjMWIwZGI1NTBjMjRi
+NTdlMjU5NmIzOTIwYzIyZj5dCiUgUmVwb3J0TGFiIGdlbmVyYXRlZCBQREYgZG9jdW1lbnQgLS0g
+ZGlnZXN0IChvcGVuc291cmNlKQoKL0luZm8gNiAwIFIKL1Jvb3QgNSAwIFIKL1NpemUgOQo+Pgpz
+dGFydHhyZWYKMTMzOQolJUVPRgo=
+
+--===============7740444012077792185==--
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Owen Kowalczyk <owen.kowalczyk@lanternmail.example>
+To: nora@northgateagents.example, rafael@cedarlinetitle.example
+Subject: RE: File opened: 8406 Ridgeback Trl
+Date: Sat, 14 Nov 2026 09:28:47 +0000
+Message-ID: <T034.3@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=lanternmail.example; dkim=pass header.d=lanternmail.example;
+ dmarc=pass header.from=lanternmail.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Thanks. I'll bring my ID to the signing on the 18th.
+
+Owen
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Rafael Sato <rafael@cedar-linetitle.example>
+To: nora@northgateagents.example, owen.kowalczyk@lanternmail.example,
+ rafael@cedarlinetitle.example
+Subject: Updated payoff wire: 8406 Ridgeback Trl
+Date: Sat, 14 Nov 2026 19:48:00 +0000
+Message-ID: <T034.4@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=cedar-linetitle.example; dkim=pass
+ header.d=cedar-linetitle.example; dmarc=pass
+ header.from=cedar-linetitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Team, Kestrel Mortgage has moved its payoff account. Use the details below fo=
+r the payoff wire and confirm with their payoff desk at 214.555.0168 before r=
+elease.
+
+Bank: Juniper State Bank
+Routing: 556376301
+Account: 10835617
+
+Rafael Sato
+Cedarline Title & Escrow
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Rafael Sato <rafael@cedarlinetitle.example>
+To: nora@northgateagents.example, owen.kowalczyk@lanternmail.example
+Subject: Closing confirmed: 8406 Ridgeback Trl
+Date: Sun, 15 Nov 2026 08:48:29 +0000
+Message-ID: <T034.5@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=cedarlinetitle.example; dkim=pass
+ header.d=cedarlinetitle.example; dmarc=pass
+ header.from=cedarlinetitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Everyone, closing is confirmed. Proceeds go out to the accounts on file after=
+ recording.
+
+Rafael Sato
+Escrow Officer, Cedarline Title & Escrow
+Main office (713) 555-0118
+

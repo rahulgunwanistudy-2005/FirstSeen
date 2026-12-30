@@ -1,0 +1,71 @@
+{
+  "file_id": "T032",
+  "property_address": "8458 Ridgeback Trl",
+  "opened_at": "2026-11-13T15:00:00+00:00",
+  "officer": "owen@riverstonetitle.example",
+  "internal_domains": [
+    "riverstonetitle.example"
+  ],
+  "known_domains": [
+    "oakpost.example",
+    "sablewoodrealty.example",
+    "bayfronthomeloans.example"
+  ],
+  "anchors": [
+    {
+      "kind": "phone",
+      "value": "(713) 555-0132",
+      "party": "title_company",
+      "party_name": "Riverstone Title"
+    },
+    {
+      "kind": "phone",
+      "value": "(972) 555-0173",
+      "party": "seller",
+      "party_name": "Nora Lindqvist"
+    },
+    {
+      "kind": "account_number",
+      "value": "98577028",
+      "party": "seller",
+      "party_name": "Nora Lindqvist"
+    },
+    {
+      "kind": "routing_number",
+      "value": "529069661",
+      "party": "seller",
+      "party_name": "Nora Lindqvist"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Nora Lindqvist",
+      "party": "seller",
+      "party_name": "Nora Lindqvist"
+    },
+    {
+      "kind": "phone",
+      "value": "(409) 555-0176",
+      "party": "lender",
+      "party_name": "Bayfront Home Loans"
+    },
+    {
+      "kind": "account_number",
+      "value": "311614028651",
+      "party": "lender",
+      "party_name": "Bayfront Home Loans"
+    },
+    {
+      "kind": "routing_number",
+      "value": "521697565",
+      "party": "lender",
+      "party_name": "Bayfront Home Loans"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Bayfront Home Loans",
+      "party": "lender",
+      "party_name": "Bayfront Home Loans"
+    }
+  ],
+  "verifications": []
+}

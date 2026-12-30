@@ -1,0 +1,71 @@
+{
+  "file_id": "T033",
+  "property_address": "3486 Juniper Way",
+  "opened_at": "2026-11-06T15:00:00+00:00",
+  "officer": "harper@cedarlinetitle.example",
+  "internal_domains": [
+    "cedarlinetitle.example"
+  ],
+  "known_domains": [
+    "lanternmail.example",
+    "northgateagents.example",
+    "bayfronthomeloans.example"
+  ],
+  "anchors": [
+    {
+      "kind": "phone",
+      "value": "(713) 555-0106",
+      "party": "title_company",
+      "party_name": "Cedarline Title & Escrow"
+    },
+    {
+      "kind": "phone",
+      "value": "(346) 555-0158",
+      "party": "seller",
+      "party_name": "Desmond Marchetti"
+    },
+    {
+      "kind": "account_number",
+      "value": "654798643179",
+      "party": "seller",
+      "party_name": "Desmond Marchetti"
+    },
+    {
+      "kind": "routing_number",
+      "value": "505782166",
+      "party": "seller",
+      "party_name": "Desmond Marchetti"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Desmond Marchetti",
+      "party": "seller",
+      "party_name": "Desmond Marchetti"
+    },
+    {
+      "kind": "phone",
+      "value": "(972) 555-0126",
+      "party": "lender",
+      "party_name": "Bayfront Home Loans"
+    },
+    {
+      "kind": "account_number",
+      "value": "6805039553",
+      "party": "lender",
+      "party_name": "Bayfront Home Loans"
+    },
+    {
+      "kind": "routing_number",
+      "value": "598750480",
+      "party": "lender",
+      "party_name": "Bayfront Home Loans"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Bayfront Home Loans",
+      "party": "lender",
+      "party_name": "Bayfront Home Loans"
+    }
+  ],
+  "verifications": []
+}

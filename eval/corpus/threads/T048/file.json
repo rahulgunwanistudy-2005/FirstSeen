@@ -1,0 +1,71 @@
+{
+  "file_id": "T048",
+  "property_address": "8170 Quarry Ln",
+  "opened_at": "2026-11-11T15:00:00+00:00",
+  "officer": "ada@riverstonetitle.example",
+  "internal_domains": [
+    "riverstonetitle.example"
+  ],
+  "known_domains": [
+    "meadowmail.example",
+    "tidewaterpg.example",
+    "granitearch.example"
+  ],
+  "anchors": [
+    {
+      "kind": "phone",
+      "value": "(713) 555-0197",
+      "party": "title_company",
+      "party_name": "Riverstone Title"
+    },
+    {
+      "kind": "phone",
+      "value": "(972) 555-0192",
+      "party": "seller",
+      "party_name": "June Iyer"
+    },
+    {
+      "kind": "account_number",
+      "value": "998696316274",
+      "party": "seller",
+      "party_name": "June Iyer"
+    },
+    {
+      "kind": "routing_number",
+      "value": "575055438",
+      "party": "seller",
+      "party_name": "June Iyer"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "June Iyer",
+      "party": "seller",
+      "party_name": "June Iyer"
+    },
+    {
+      "kind": "phone",
+      "value": "(281) 555-0169",
+      "party": "lender",
+      "party_name": "Granite Arch Lending"
+    },
+    {
+      "kind": "account_number",
+      "value": "70606068",
+      "party": "lender",
+      "party_name": "Granite Arch Lending"
+    },
+    {
+      "kind": "routing_number",
+      "value": "593480991",
+      "party": "lender",
+      "party_name": "Granite Arch Lending"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Granite Arch Lending",
+      "party": "lender",
+      "party_name": "Granite Arch Lending"
+    }
+  ],
+  "verifications": []
+}

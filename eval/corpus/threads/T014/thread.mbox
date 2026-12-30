@@ -1,0 +1,166 @@
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Marcus Ortiz <marcus@bluestemtitle.example>
+To: ada.sato@oakpost.example, felix@northgateagents.example
+Subject: File opened: 2349 Kingfisher Rd
+Date: Sat, 14 Nov 2026 17:24:00 +0000
+Message-ID: <T014.0@corpus.firstseen.example>
+Authentication-Results: mx.bluestemtitle.example; spf=pass
+ smtp.mailfrom=bluestemtitle.example; dkim=pass
+ header.d=bluestemtitle.example; dmarc=pass header.from=bluestemtitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Ada and Felix,
+
+We've opened escrow for 2349 Kingfisher Rd. Your seller proceeds will be wire=
+d to the First Meridian Savings Bank account you gave us at intake. If anythi=
+ng about funds ever changes, call our main office on the number from your ope=
+ning letter; we will never change wire details by email.
+
+Marcus Ortiz
+Escrow Officer, Bluestem Title Group
+Main office (713) 555-0149
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Felix Abernathy <felix@northgateagents.example>
+To: ada.sato@oakpost.example, marcus@bluestemtitle.example
+Subject: RE: File opened: 2349 Kingfisher Rd
+Date: Mon, 16 Nov 2026 07:23:08 +0000
+Message-ID: <T014.1@corpus.firstseen.example>
+Authentication-Results: mx.bluestemtitle.example; spf=pass
+ smtp.mailfrom=northgateagents.example; dkim=pass
+ header.d=northgateagents.example; dmarc=pass
+ header.from=northgateagents.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Great, thank you. Inspection repairs are signed off; we're on track for closi=
+ng next week.
+
+Felix Abernathy | Northgate Realty
+Cell +1 713 555 0146
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Marcus Ortiz <marcus@bluestemtitle.example>
+To: ada.sato@oakpost.example, felix@northgateagents.example
+Subject: Payoff received: 2349 Kingfisher Rd
+Date: Mon, 16 Nov 2026 21:22:02 +0000
+Message-ID: <T014.2@corpus.firstseen.example>
+Authentication-Results: mx.bluestemtitle.example; spf=pass
+ smtp.mailfrom=bluestemtitle.example; dkim=pass
+ header.d=bluestemtitle.example; dmarc=pass header.from=bluestemtitle.example
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============0367981139044194172=="
+
+--===============0367981139044194172==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Granite Arch Lending sent the payoff statement, attached for your records. No=
+thing needed from you.
+
+Marcus Ortiz
+Escrow Officer, Bluestem Title Group
+Main office (713) 555-0149
+
+--===============0367981139044194172==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="payoff-statement.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3Vy
+Y2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAov
+QmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEg
+L1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9u
+dCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9T
+dWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQ29udGVudHMg
+OCAwIFIgL01lZGlhQm94IFsgMCAwIDYxMiA3OTIgXSAvUGFyZW50IDcgMCBSIC9SZXNvdXJjZXMg
+PDwKL0ZvbnQgMSAwIFIgL1Byb2NTZXQgWyAvUERGIC9UZXh0IC9JbWFnZUIgL0ltYWdlQyAvSW1h
+Z2VJIF0KPj4gL1JvdGF0ZSAwIC9UcmFucyA8PAoKPj4gCiAgL1R5cGUgL1BhZ2UKPj4KZW5kb2Jq
+CjUgMCBvYmoKPDwKL1BhZ2VNb2RlIC9Vc2VOb25lIC9QYWdlcyA3IDAgUiAvVHlwZSAvQ2F0YWxv
+Zwo+PgplbmRvYmoKNiAwIG9iago8PAovQXV0aG9yIChhbm9ueW1vdXMpIC9DcmVhdGlvbkRhdGUg
+KEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvQ3JlYXRvciAoYW5vbnltb3VzKSAvS2V5d29yZHMg
+KCkgL01vZERhdGUgKEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvUHJvZHVjZXIgKFJlcG9ydExh
+YiBQREYgTGlicmFyeSAtIFwob3BlbnNvdXJjZVwpKSAKICAvU3ViamVjdCAodW5zcGVjaWZpZWQp
+IC9UaXRsZSAodW50aXRsZWQpIC9UcmFwcGVkIC9GYWxzZQo+PgplbmRvYmoKNyAwIG9iago8PAov
+Q291bnQgMSAvS2lkcyBbIDQgMCBSIF0gL1R5cGUgL1BhZ2VzCj4+CmVuZG9iago4IDAgb2JqCjw8
+Ci9GaWx0ZXIgWyAvQVNDSUk4NURlY29kZSAvRmxhdGVEZWNvZGUgXSAvTGVuZ3RoIDM0Mgo+Pgpz
+dHJlYW0KR2F0bmA2IzIqLCheQW9GSiZRYk4jTVlEVGU5WyVHNDA3MS8pXTQzNjE2JC0vTiRYQzty
+cWZoTVVQRTAvT2NbSi1HZVQ2TydWbXM4R2ZwPDQsVFs9I2Fya0tIbjAqSGkrZF1NWUIvYW1YK18n
+IzAhbmd0cSgqQEhgSlpUVkFKJnUnWiFxSGBpbUxRbGxpIVBALWFUL0hNWGdDYWtqSE1OLjZiKV07
+Rihqb2gzWjpOS0ctM3VDaz4qTy8mMipNLj5JRjhlQlNUOz4qVGM3MV4pTyEvZ0QiRyROJilAaztz
+Y0Z0QVxZLjQhPzk2Vj5AIWBILiFQTmswOylmQCtxbnA0a0JlRVc6TTpJNlIuLzM7OldBaGs9Z2pt
+b1lbLWpHWSk8cFUmQzA7IkAhJkE9U19DWUVWMnJkcDdVKUtvMmJzTGA+Q15kRDpNOjtGZnBNXj4v
+SS9AcH4+ZW5kc3RyZWFtCmVuZG9iagp4cmVmCjAgOQowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAw
+MDAwNjEgMDAwMDAgbiAKMDAwMDAwMDEwMiAwMDAwMCBuIAowMDAwMDAwMjA5IDAwMDAwIG4gCjAw
+MDAwMDAzMjEgMDAwMDAgbiAKMDAwMDAwMDUxNCAwMDAwMCBuIAowMDAwMDAwNTgyIDAwMDAwIG4g
+CjAwMDAwMDA4NDMgMDAwMDAgbiAKMDAwMDAwMDkwMiAwMDAwMCBuIAp0cmFpbGVyCjw8Ci9JRCAK
+Wzw0NzA0ZDgzYWNkNjJiM2UyZTY5NjVhZThiYjQ4MzhiYj48NDcwNGQ4M2FjZDYyYjNlMmU2OTY1
+YWU4YmI0ODM4YmI+XQolIFJlcG9ydExhYiBnZW5lcmF0ZWQgUERGIGRvY3VtZW50IC0tIGRpZ2Vz
+dCAob3BlbnNvdXJjZSkKCi9JbmZvIDYgMCBSCi9Sb290IDUgMCBSCi9TaXplIDkKPj4Kc3RhcnR4
+cmVmCjEzMzQKJSVFT0YK
+
+--===============0367981139044194172==--
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Ada Sato <ada.sato@oakpost.example>
+To: felix@northgateagents.example, marcus@bluestemtitle.example
+Subject: RE: File opened: 2349 Kingfisher Rd
+Date: Tue, 17 Nov 2026 20:28:50 +0000
+Message-ID: <T014.3@corpus.firstseen.example>
+Authentication-Results: mx.bluestemtitle.example; spf=pass
+ smtp.mailfrom=oakpost.example; dkim=pass header.d=oakpost.example; dmarc=pass
+ header.from=oakpost.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Thanks. I'll bring my ID to the signing on the 18th.
+
+Ada
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Ada Sato <ada.sato@oakpost.example>
+To: felix@northgateagents.example, marcus@bluestemtitle.example
+Subject: RE: Closing confirmed: 2349 Kingfisher Rd
+Date: Wed, 18 Nov 2026 19:48:00 +0000
+Message-ID: <T014.4@corpus.firstseen.example>
+Authentication-Results: mx.bluestemtitle.example; spf=pass
+ smtp.mailfrom=oakpost.example; dkim=pass header.d=oakpost.example; dmarc=pass
+ header.from=oakpost.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hello Marcus, I've consolidated everything with Juniper State Bank. Please up=
+date the wire for my proceeds.
+
+Routing: 503122692
+Account: 1581344294
+
+Thanks,
+Ada
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Marcus Ortiz <marcus@bluestemtitle.example>
+To: ada.sato@oakpost.example, felix@northgateagents.example
+Subject: Closing confirmed: 2349 Kingfisher Rd
+Date: Thu, 19 Nov 2026 11:54:38 +0000
+Message-ID: <T014.5@corpus.firstseen.example>
+Authentication-Results: mx.bluestemtitle.example; spf=pass
+ smtp.mailfrom=bluestemtitle.example; dkim=pass
+ header.d=bluestemtitle.example; dmarc=pass header.from=bluestemtitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Everyone, closing is confirmed. Proceeds go out to the accounts on file after=
+ recording.
+
+Marcus Ortiz
+Escrow Officer, Bluestem Title Group
+Main office (713) 555-0149
+

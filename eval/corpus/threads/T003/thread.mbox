@@ -1,0 +1,147 @@
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: June Whitfield <june@harborlinetitle.example>
+To: elena.ortiz@oakpost.example, priya@northgateagents.example
+Subject: File opened: 3898 Ridgeback Trl
+Date: Mon, 16 Nov 2026 17:24:00 +0000
+Message-ID: <T003.0@corpus.firstseen.example>
+Authentication-Results: mx.harborlinetitle.example; spf=pass
+ smtp.mailfrom=harborlinetitle.example; dkim=pass
+ header.d=harborlinetitle.example; dmarc=pass
+ header.from=harborlinetitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Elena and Priya,
+
+We've opened escrow for 3898 Ridgeback Trl. Your seller proceeds will be wire=
+d to the Larkspur Federal Bank account you gave us at intake. If anything abo=
+ut funds ever changes, call our main office on the number from your opening l=
+etter; we will never change wire details by email.
+
+June Whitfield
+Escrow Officer, Harborline Title
+Main office (713) 555-0131
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Priya Lindqvist <priya@northgateagents.example>
+To: elena.ortiz@oakpost.example, june@harborlinetitle.example
+Subject: RE: File opened: 3898 Ridgeback Trl
+Date: Tue, 17 Nov 2026 21:50:54 +0000
+Message-ID: <T003.1@corpus.firstseen.example>
+Authentication-Results: mx.harborlinetitle.example; spf=pass
+ smtp.mailfrom=northgateagents.example; dkim=pass
+ header.d=northgateagents.example; dmarc=pass
+ header.from=northgateagents.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Great, thank you. Inspection repairs are signed off; we're on track for closi=
+ng next week.
+
+Priya Lindqvist | Northgate Realty
+Cell +1 972 555 0182
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: June Whitfield <june@harborlinetitle.example>
+To: elena.ortiz@oakpost.example, priya@northgateagents.example
+Subject: Payoff received: 3898 Ridgeback Trl
+Date: Thu, 19 Nov 2026 06:59:06 +0000
+Message-ID: <T003.2@corpus.firstseen.example>
+Authentication-Results: mx.harborlinetitle.example; spf=pass
+ smtp.mailfrom=harborlinetitle.example; dkim=pass
+ header.d=harborlinetitle.example; dmarc=pass
+ header.from=harborlinetitle.example
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============2312945317730564101=="
+
+--===============2312945317730564101==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Bayfront Home Loans sent the payoff statement, attached for your records. Not=
+hing needed from you.
+
+June Whitfield
+Escrow Officer, Harborline Title
+Main office (713) 555-0131
+
+--===============2312945317730564101==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="payoff-statement.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3Vy
+Y2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAov
+QmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEg
+L1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9u
+dCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9T
+dWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQ29udGVudHMg
+OCAwIFIgL01lZGlhQm94IFsgMCAwIDYxMiA3OTIgXSAvUGFyZW50IDcgMCBSIC9SZXNvdXJjZXMg
+PDwKL0ZvbnQgMSAwIFIgL1Byb2NTZXQgWyAvUERGIC9UZXh0IC9JbWFnZUIgL0ltYWdlQyAvSW1h
+Z2VJIF0KPj4gL1JvdGF0ZSAwIC9UcmFucyA8PAoKPj4gCiAgL1R5cGUgL1BhZ2UKPj4KZW5kb2Jq
+CjUgMCBvYmoKPDwKL1BhZ2VNb2RlIC9Vc2VOb25lIC9QYWdlcyA3IDAgUiAvVHlwZSAvQ2F0YWxv
+Zwo+PgplbmRvYmoKNiAwIG9iago8PAovQXV0aG9yIChhbm9ueW1vdXMpIC9DcmVhdGlvbkRhdGUg
+KEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvQ3JlYXRvciAoYW5vbnltb3VzKSAvS2V5d29yZHMg
+KCkgL01vZERhdGUgKEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvUHJvZHVjZXIgKFJlcG9ydExh
+YiBQREYgTGlicmFyeSAtIFwob3BlbnNvdXJjZVwpKSAKICAvU3ViamVjdCAodW5zcGVjaWZpZWQp
+IC9UaXRsZSAodW50aXRsZWQpIC9UcmFwcGVkIC9GYWxzZQo+PgplbmRvYmoKNyAwIG9iago8PAov
+Q291bnQgMSAvS2lkcyBbIDQgMCBSIF0gL1R5cGUgL1BhZ2VzCj4+CmVuZG9iago4IDAgb2JqCjw8
+Ci9GaWx0ZXIgWyAvQVNDSUk4NURlY29kZSAvRmxhdGVEZWNvZGUgXSAvTGVuZ3RoIDM0Ngo+Pgpz
+dHJlYW0KR2F0bmA6TVlTOiheQkpWNUsuXFsjTVZwR1hTJkhgbSw3bEkjMCo9JjwrRiVNOF1jKGxE
+YTEuMm9bJkxNJm9yNC1eXDhsXkpOIlEoXi1yLEwhciFRNVRiJXFFXTQyQzQ7UiUpJW9daHM6TSk/
+PFYjTFFyVCcjLVlEKTdDXylsIXNRODxZLT5hMmgwM0kiVygiPiN0SENGVkdvMDcsNV1NY2UpSjIl
+JEZ1R2FGMiMwcFZKc2hQUFxeLiVJUTRFU2VgQiphQVQ8QkJvbUUiMSZVaSwnVHNZS0BdKUdURmFC
+QC1nSGNVJmFvMWJqO0F0azZhRko1UHNzNjBkMDwpOSUmRTQwUGkzQ01lVmNiKzMxT1AoVGFWaXAm
+NlloYkRiRk5zZm8vRic/Y2F1UHElIzNVX09EbFg1QTNfQHBdYi1WYig5MW1pUyJqWnFHN2k4cURa
+MW4+M002JUt+PmVuZHN0cmVhbQplbmRvYmoKeHJlZgowIDkKMDAwMDAwMDAwMCA2NTUzNSBmIAow
+MDAwMDAwMDYxIDAwMDAwIG4gCjAwMDAwMDAxMDIgMDAwMDAgbiAKMDAwMDAwMDIwOSAwMDAwMCBu
+IAowMDAwMDAwMzIxIDAwMDAwIG4gCjAwMDAwMDA1MTQgMDAwMDAgbiAKMDAwMDAwMDU4MiAwMDAw
+MCBuIAowMDAwMDAwODQzIDAwMDAwIG4gCjAwMDAwMDA5MDIgMDAwMDAgbiAKdHJhaWxlcgo8PAov
+SUQgCls8NTA5NTc3NmRlY2ZhMmUxOGRjNTQwMGVhMjIwZDlmYjM+PDUwOTU3NzZkZWNmYTJlMThk
+YzU0MDBlYTIyMGQ5ZmIzPl0KJSBSZXBvcnRMYWIgZ2VuZXJhdGVkIFBERiBkb2N1bWVudCAtLSBk
+aWdlc3QgKG9wZW5zb3VyY2UpCgovSW5mbyA2IDAgUgovUm9vdCA1IDAgUgovU2l6ZSA5Cj4+CnN0
+YXJ0eHJlZgoxMzM4CiUlRU9GCg==
+
+--===============2312945317730564101==--
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Elena Ortiz <elena.ortiz@oakpost.example>
+To: june@harborlinetitle.example, priya@northgateagents.example
+Subject: RE: File opened: 3898 Ridgeback Trl
+Date: Fri, 20 Nov 2026 10:16:39 +0000
+Message-ID: <T003.3@corpus.firstseen.example>
+Authentication-Results: mx.harborlinetitle.example; spf=pass
+ smtp.mailfrom=oakpost.example; dkim=pass header.d=oakpost.example; dmarc=pass
+ header.from=oakpost.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Thanks. I'll bring my ID to the signing on the 18th.
+
+Elena
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: June Whitfield <june@harborlinetitle.example>
+To: elena.ortiz@oakpost.example, priya@northgateagents.example
+Subject: Closing confirmed: 3898 Ridgeback Trl
+Date: Sat, 21 Nov 2026 04:16:22 +0000
+Message-ID: <T003.4@corpus.firstseen.example>
+Authentication-Results: mx.harborlinetitle.example; spf=pass
+ smtp.mailfrom=harborlinetitle.example; dkim=pass
+ header.d=harborlinetitle.example; dmarc=pass
+ header.from=harborlinetitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Everyone, closing is confirmed. Proceeds go out to the accounts on file after=
+ recording.
+
+June Whitfield
+Escrow Officer, Harborline Title
+Main office (713) 555-0131
+

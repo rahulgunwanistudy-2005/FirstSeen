@@ -1,0 +1,71 @@
+{
+  "file_id": "T054",
+  "property_address": "2309 Juniper Way",
+  "opened_at": "2026-11-20T15:00:00+00:00",
+  "officer": "leah@bluestemtitle.example",
+  "internal_domains": [
+    "bluestemtitle.example"
+  ],
+  "known_domains": [
+    "lanternmail.example",
+    "sablewoodrealty.example",
+    "granitearch.example"
+  ],
+  "anchors": [
+    {
+      "kind": "phone",
+      "value": "(713) 555-0171",
+      "party": "title_company",
+      "party_name": "Bluestem Title Group"
+    },
+    {
+      "kind": "phone",
+      "value": "(214) 555-0163",
+      "party": "seller",
+      "party_name": "Grant Brandt"
+    },
+    {
+      "kind": "account_number",
+      "value": "5946395466",
+      "party": "seller",
+      "party_name": "Grant Brandt"
+    },
+    {
+      "kind": "routing_number",
+      "value": "531550456",
+      "party": "seller",
+      "party_name": "Grant Brandt"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Grant Brandt",
+      "party": "seller",
+      "party_name": "Grant Brandt"
+    },
+    {
+      "kind": "phone",
+      "value": "(409) 555-0152",
+      "party": "lender",
+      "party_name": "Granite Arch Lending"
+    },
+    {
+      "kind": "account_number",
+      "value": "4480483694",
+      "party": "lender",
+      "party_name": "Granite Arch Lending"
+    },
+    {
+      "kind": "routing_number",
+      "value": "574433543",
+      "party": "lender",
+      "party_name": "Granite Arch Lending"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Granite Arch Lending",
+      "party": "lender",
+      "party_name": "Granite Arch Lending"
+    }
+  ],
+  "verifications": []
+}

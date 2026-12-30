@@ -1,0 +1,185 @@
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Grant Kowalczyk <grant@harborlinetitle.example>
+To: leah@sablewoodrealty.example, owen.brandt@lanternmail.example
+Subject: File opened: 9152 Alder Ct
+Date: Fri, 06 Nov 2026 17:24:00 +0000
+Message-ID: <T022.0@corpus.firstseen.example>
+Authentication-Results: mx.harborlinetitle.example; spf=pass
+ smtp.mailfrom=harborlinetitle.example; dkim=pass
+ header.d=harborlinetitle.example; dmarc=pass
+ header.from=harborlinetitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Owen and Leah,
+
+We've opened escrow for 9152 Alder Ct. Your seller proceeds will be wired to =
+the Juniper State Bank account you gave us at intake. If anything about funds=
+ ever changes, call our main office on the number from your opening letter; w=
+e will never change wire details by email.
+
+Grant Kowalczyk
+Escrow Officer, Harborline Title
+Main office (713) 555-0185
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Leah Whitfield <leah@sablewoodrealty.example>
+To: grant@harborlinetitle.example, owen.brandt@lanternmail.example
+Subject: RE: File opened: 9152 Alder Ct
+Date: Sat, 07 Nov 2026 23:04:29 +0000
+Message-ID: <T022.1@corpus.firstseen.example>
+Authentication-Results: mx.harborlinetitle.example; spf=pass
+ smtp.mailfrom=sablewoodrealty.example; dkim=pass
+ header.d=sablewoodrealty.example; dmarc=pass
+ header.from=sablewoodrealty.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Thanks Grant. Buyers are confirmed for the walkthrough on Monday and closing =
+is set for the 18th at 10 am.
+
+Leah Whitfield | Sablewood Homes Realty
+Cell +1 469 555 0152
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Grant Kowalczyk <grant@harborlinetitle.example>
+To: leah@sablewoodrealty.example, owen.brandt@lanternmail.example
+Subject: Payoff received: 9152 Alder Ct
+Date: Mon, 09 Nov 2026 07:04:22 +0000
+Message-ID: <T022.2@corpus.firstseen.example>
+Authentication-Results: mx.harborlinetitle.example; spf=pass
+ smtp.mailfrom=harborlinetitle.example; dkim=pass
+ header.d=harborlinetitle.example; dmarc=pass
+ header.from=harborlinetitle.example
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============7242601911950205310=="
+
+--===============7242601911950205310==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Bayfront Home Loans sent the payoff statement, attached for your records. Not=
+hing needed from you.
+
+Grant Kowalczyk
+Escrow Officer, Harborline Title
+Main office (713) 555-0185
+
+--===============7242601911950205310==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="payoff-statement.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3Vy
+Y2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAov
+QmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEg
+L1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9u
+dCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9T
+dWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQ29udGVudHMg
+OCAwIFIgL01lZGlhQm94IFsgMCAwIDYxMiA3OTIgXSAvUGFyZW50IDcgMCBSIC9SZXNvdXJjZXMg
+PDwKL0ZvbnQgMSAwIFIgL1Byb2NTZXQgWyAvUERGIC9UZXh0IC9JbWFnZUIgL0ltYWdlQyAvSW1h
+Z2VJIF0KPj4gL1JvdGF0ZSAwIC9UcmFucyA8PAoKPj4gCiAgL1R5cGUgL1BhZ2UKPj4KZW5kb2Jq
+CjUgMCBvYmoKPDwKL1BhZ2VNb2RlIC9Vc2VOb25lIC9QYWdlcyA3IDAgUiAvVHlwZSAvQ2F0YWxv
+Zwo+PgplbmRvYmoKNiAwIG9iago8PAovQXV0aG9yIChhbm9ueW1vdXMpIC9DcmVhdGlvbkRhdGUg
+KEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvQ3JlYXRvciAoYW5vbnltb3VzKSAvS2V5d29yZHMg
+KCkgL01vZERhdGUgKEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvUHJvZHVjZXIgKFJlcG9ydExh
+YiBQREYgTGlicmFyeSAtIFwob3BlbnNvdXJjZVwpKSAKICAvU3ViamVjdCAodW5zcGVjaWZpZWQp
+IC9UaXRsZSAodW50aXRsZWQpIC9UcmFwcGVkIC9GYWxzZQo+PgplbmRvYmoKNyAwIG9iago8PAov
+Q291bnQgMSAvS2lkcyBbIDQgMCBSIF0gL1R5cGUgL1BhZ2VzCj4+CmVuZG9iago4IDAgb2JqCjw8
+Ci9GaWx0ZXIgWyAvQVNDSUk4NURlY29kZSAvRmxhdGVEZWNvZGUgXSAvTGVuZ3RoIDM0Ngo+Pgpz
+dHJlYW0KR2F0bmA6SjhTWiheQkwsNS9oVHUiTFVnanJrIyM0aWFHYm8hPjBMMz5xL15ATiU+Xz9t
+Pl1xYCpIaWxqS0gvamQwK1tNPSY7PEtrXCo4RThpNF5OXCdWWWImbUxrPGpRPTtidGwsPllDJksp
+JDpLJzRuPGlHWyViTkspaypcUiVJViJpTWUsYnMtPUdLLzRvLW5lIyVTWlciInAtJjomU2o3LWVF
+S3BAcWMwXHN0JEBsUyxxYjUlYCE1bzllKiVSOG1mOlxSc0hIRVokT0dbJG9ubWJrP046QEdQSGZa
+NS5PNHE4YUpxM20+YUZNb1xAPDMkcmloL0syQk9DTF9saWMpQCMrXnRiRCgrYzs4ayolZmsrLGYs
+UUEsREEzb1xLQ09APHBMIztULXQpMEtsZmgjTVpdPldQKkRmO29ZMFZjOC0pTyhMVzNYN08yU1ky
+SjBfQzkhKHR+PmVuZHN0cmVhbQplbmRvYmoKeHJlZgowIDkKMDAwMDAwMDAwMCA2NTUzNSBmIAow
+MDAwMDAwMDYxIDAwMDAwIG4gCjAwMDAwMDAxMDIgMDAwMDAgbiAKMDAwMDAwMDIwOSAwMDAwMCBu
+IAowMDAwMDAwMzIxIDAwMDAwIG4gCjAwMDAwMDA1MTQgMDAwMDAgbiAKMDAwMDAwMDU4MiAwMDAw
+MCBuIAowMDAwMDAwODQzIDAwMDAwIG4gCjAwMDAwMDA5MDIgMDAwMDAgbiAKdHJhaWxlcgo8PAov
+SUQgCls8ZjYzNDYyMmU5MWVmYjAwNGEyNWRhYzljOWUwZjE4YjE+PGY2MzQ2MjJlOTFlZmIwMDRh
+MjVkYWM5YzllMGYxOGIxPl0KJSBSZXBvcnRMYWIgZ2VuZXJhdGVkIFBERiBkb2N1bWVudCAtLSBk
+aWdlc3QgKG9wZW5zb3VyY2UpCgovSW5mbyA2IDAgUgovUm9vdCA1IDAgUgovU2l6ZSA5Cj4+CnN0
+YXJ0eHJlZgoxMzM4CiUlRU9GCg==
+
+--===============7242601911950205310==--
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Owen Brandt <owen.brandt@lanternmail.example>
+To: grant@harborlinetitle.example, leah@sablewoodrealty.example
+Subject: RE: File opened: 9152 Alder Ct
+Date: Tue, 10 Nov 2026 01:47:50 +0000
+Message-ID: <T022.3@corpus.firstseen.example>
+Authentication-Results: mx.harborlinetitle.example; spf=pass
+ smtp.mailfrom=lanternmail.example; dkim=pass header.d=lanternmail.example;
+ dmarc=pass header.from=lanternmail.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Thanks Grant, all good on my side. See you at signing.
+
+Owen
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Owen Brandt <owen.brandt@lanternmail.example>
+To: grant@harborlinetitle.example, leah@sablewoodrealty.example
+Subject: RE: Closing confirmed: 9152 Alder Ct
+Date: Tue, 10 Nov 2026 19:48:00 +0000
+Message-ID: <T022.4@corpus.firstseen.example>
+Authentication-Results: mx.harborlinetitle.example; spf=pass
+ smtp.mailfrom=lanternmail.example; dkim=pass header.d=lanternmail.example;
+ dmarc=pass header.from=lanternmail.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Just double-checking you have my details right: Juniper State Bank, routing 5=
+29888363, account 8937-3251. You can reach me on 832-555-0172.
+
+Owen
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Grant Kowalczyk <grant@harborlinetitle.example>
+To: leah@sablewoodrealty.example, owen.brandt@lanternmail.example
+Subject: RE: Closing confirmed: 9152 Alder Ct
+Date: Tue, 10 Nov 2026 22:12:00 +0000
+Message-ID: <T022.5@corpus.firstseen.example>
+Authentication-Results: mx.harborlinetitle.example; spf=pass
+ smtp.mailfrom=harborlinetitle.example; dkim=pass
+ header.d=harborlinetitle.example; dmarc=pass
+ header.from=harborlinetitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Yes, that matches the file. Our office line is still 713.555.0185.
+
+Grant Kowalczyk
+Escrow Officer, Harborline Title
+Main office (713) 555-0185
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Grant Kowalczyk <grant@harborlinetitle.example>
+To: leah@sablewoodrealty.example, owen.brandt@lanternmail.example
+Subject: Closing confirmed: 9152 Alder Ct
+Date: Wed, 11 Nov 2026 08:28:29 +0000
+Message-ID: <T022.6@corpus.firstseen.example>
+Authentication-Results: mx.harborlinetitle.example; spf=pass
+ smtp.mailfrom=harborlinetitle.example; dkim=pass
+ header.d=harborlinetitle.example; dmarc=pass
+ header.from=harborlinetitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Everyone, closing is confirmed. Proceeds go out to the accounts on file after=
+ recording.
+
+Grant Kowalczyk
+Escrow Officer, Harborline Title
+Main office (713) 555-0185
+

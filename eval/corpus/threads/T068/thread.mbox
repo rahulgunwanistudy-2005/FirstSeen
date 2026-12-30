@@ -1,0 +1,164 @@
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Felix Abernathy <felix@cedarlinetitle.example>
+To: owen.kowalczyk@brightinbox.example, rafael@tidewaterpg.example
+Subject: File opened: 4923 Alder Ct
+Date: Sat, 07 Nov 2026 17:24:00 +0000
+Message-ID: <T068.0@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=cedarlinetitle.example; dkim=pass
+ header.d=cedarlinetitle.example; dmarc=pass
+ header.from=cedarlinetitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Owen and Rafael,
+
+We've opened escrow for 4923 Alder Ct. Your seller proceeds will be wired to =
+the First Meridian Savings Bank account you gave us at intake. If anything ab=
+out funds ever changes, call our main office on the number from your opening =
+letter; we will never change wire details by email.
+
+Felix Abernathy
+Escrow Officer, Cedarline Title & Escrow
+Main office (713) 555-0154
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Rafael Fairbanks <rafael@tidewaterpg.example>
+To: felix@cedarlinetitle.example, owen.kowalczyk@brightinbox.example
+Subject: RE: File opened: 4923 Alder Ct
+Date: Mon, 09 Nov 2026 03:03:41 +0000
+Message-ID: <T068.1@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=tidewaterpg.example; dkim=pass header.d=tidewaterpg.example;
+ dmarc=pass header.from=tidewaterpg.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Appreciate it. The buyers' lender says the appraisal came in on value.
+
+Rafael Fairbanks | Tidewater Property Group
+Cell +1 346 555 0143
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Felix Abernathy <felix@cedarlinetitle.example>
+To: owen.kowalczyk@brightinbox.example, rafael@tidewaterpg.example
+Subject: Payoff received: 4923 Alder Ct
+Date: Mon, 09 Nov 2026 22:59:03 +0000
+Message-ID: <T068.2@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=cedarlinetitle.example; dkim=pass
+ header.d=cedarlinetitle.example; dmarc=pass
+ header.from=cedarlinetitle.example
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============6607494762707085140=="
+
+--===============6607494762707085140==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Kestrel Mortgage sent the payoff statement, attached for your records. Nothin=
+g needed from you.
+
+Felix Abernathy
+Escrow Officer, Cedarline Title & Escrow
+Main office (713) 555-0154
+
+--===============6607494762707085140==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="payoff-statement.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3Vy
+Y2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAov
+QmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEg
+L1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9u
+dCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9T
+dWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQ29udGVudHMg
+OCAwIFIgL01lZGlhQm94IFsgMCAwIDYxMiA3OTIgXSAvUGFyZW50IDcgMCBSIC9SZXNvdXJjZXMg
+PDwKL0ZvbnQgMSAwIFIgL1Byb2NTZXQgWyAvUERGIC9UZXh0IC9JbWFnZUIgL0ltYWdlQyAvSW1h
+Z2VJIF0KPj4gL1JvdGF0ZSAwIC9UcmFucyA8PAoKPj4gCiAgL1R5cGUgL1BhZ2UKPj4KZW5kb2Jq
+CjUgMCBvYmoKPDwKL1BhZ2VNb2RlIC9Vc2VOb25lIC9QYWdlcyA3IDAgUiAvVHlwZSAvQ2F0YWxv
+Zwo+PgplbmRvYmoKNiAwIG9iago8PAovQXV0aG9yIChhbm9ueW1vdXMpIC9DcmVhdGlvbkRhdGUg
+KEQ6MjAyNjEyMzAyMTA4NTcrMDUnMDAnKSAvQ3JlYXRvciAoYW5vbnltb3VzKSAvS2V5d29yZHMg
+KCkgL01vZERhdGUgKEQ6MjAyNjEyMzAyMTA4NTcrMDUnMDAnKSAvUHJvZHVjZXIgKFJlcG9ydExh
+YiBQREYgTGlicmFyeSAtIFwob3BlbnNvdXJjZVwpKSAKICAvU3ViamVjdCAodW5zcGVjaWZpZWQp
+IC9UaXRsZSAodW50aXRsZWQpIC9UcmFwcGVkIC9GYWxzZQo+PgplbmRvYmoKNyAwIG9iago8PAov
+Q291bnQgMSAvS2lkcyBbIDQgMCBSIF0gL1R5cGUgL1BhZ2VzCj4+CmVuZG9iago4IDAgb2JqCjw8
+Ci9GaWx0ZXIgWyAvQVNDSUk4NURlY29kZSAvRmxhdGVEZWNvZGUgXSAvTGVuZ3RoIDM0MQo+Pgpz
+dHJlYW0KR2F0bmA0YD5zLCYtaCZVXlokOHQ4bzppTEh1Ml1yZE5rcS85MyVmPi9mNnRhMktJJ1he
+RnQ7PmIpY2UrbyNcY1ljZVtoM0UySC5mXlpeMzRqIlZvKCdZRk07Kl4mcFQxOzkxUm9PYV8jTGsm
+N15KOVRZWy1MV1U1Tlk+MzVHMCNcayNRPiRZcEJUTHFFIT8mNzMoJiVsOG5oYHNiQVYwLE1oPHBy
+KDpAQlgjNihvcmRDaEFbTjhbNFQ3RkZwblQnVWNhSCpkN3IoXls2UVM6aUJoQiFRQ2pbYUBeUzg7
+Nm5EJiVjcTw7bE88WCdURmcsSiIwPCNAJDM/dGQ9Wjo4Kko6b0hNMVU4Z1gjVXFKbkteUHMjQSdU
+YG1jLTcnSjsoL3A3ImtAJDhjS0ViKGovaVBQZUFjWlBLTG0pRF5rNSU0IyJcQipUR0t0KWsucSRW
+bEhqfj5lbmRzdHJlYW0KZW5kb2JqCnhyZWYKMCA5CjAwMDAwMDAwMDAgNjU1MzUgZiAKMDAwMDAw
+MDA2MSAwMDAwMCBuIAowMDAwMDAwMTAyIDAwMDAwIG4gCjAwMDAwMDAyMDkgMDAwMDAgbiAKMDAw
+MDAwMDMyMSAwMDAwMCBuIAowMDAwMDAwNTE0IDAwMDAwIG4gCjAwMDAwMDA1ODIgMDAwMDAgbiAK
+MDAwMDAwMDg0MyAwMDAwMCBuIAowMDAwMDAwOTAyIDAwMDAwIG4gCnRyYWlsZXIKPDwKL0lEIApb
+PGM5NzYxNDllMWEwZDM2MmY1MDU4N2MwMmQ2OWViNWE2PjxjOTc2MTQ5ZTFhMGQzNjJmNTA1ODdj
+MDJkNjllYjVhNj5dCiUgUmVwb3J0TGFiIGdlbmVyYXRlZCBQREYgZG9jdW1lbnQgLS0gZGlnZXN0
+IChvcGVuc291cmNlKQoKL0luZm8gNiAwIFIKL1Jvb3QgNSAwIFIKL1NpemUgOQo+PgpzdGFydHhy
+ZWYKMTMzMwolJUVPRgo=
+
+--===============6607494762707085140==--
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Owen Kowalczyk <owen.kowalczyk@brightinbox.example>
+To: felix@cedarlinetitle.example, rafael@tidewaterpg.example
+Subject: RE: File opened: 4923 Alder Ct
+Date: Tue, 10 Nov 2026 22:31:11 +0000
+Message-ID: <T068.3@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=brightinbox.example; dkim=pass header.d=brightinbox.example;
+ dmarc=pass header.from=brightinbox.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Got it, thank you. Let me know if you need anything else from me.
+
+Owen
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Owen Kowalczyk <owen.kowalczyk@brightinbox.example>
+To: felix@cedarlinetitle.example, rafael@tidewaterpg.example
+Subject: RE: Closing confirmed: 4923 Alder Ct
+Date: Wed, 11 Nov 2026 19:48:00 +0000
+Message-ID: <T068.4@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=brightinbox.example; dkim=pass header.d=brightinbox.example;
+ dmarc=pass header.from=brightinbox.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Can you call me before the proceeds go out? I have a question about where the=
+y're going.
+
+Owen Kowalczyk
+Cell: 972-555-0148
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Felix Abernathy <felix@cedarlinetitle.example>
+To: owen.kowalczyk@brightinbox.example, rafael@tidewaterpg.example
+Subject: Closing confirmed: 4923 Alder Ct
+Date: Thu, 12 Nov 2026 09:45:33 +0000
+Message-ID: <T068.5@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=cedarlinetitle.example; dkim=pass
+ header.d=cedarlinetitle.example; dmarc=pass
+ header.from=cedarlinetitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Everyone, closing is confirmed. Proceeds go out to the accounts on file after=
+ recording.
+
+Felix Abernathy
+Escrow Officer, Cedarline Title & Escrow
+Main office (713) 555-0154
+

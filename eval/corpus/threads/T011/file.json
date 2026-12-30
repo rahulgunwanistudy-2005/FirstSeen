@@ -1,0 +1,88 @@
+{
+  "file_id": "T011",
+  "property_address": "7037 Quarry Ln",
+  "opened_at": "2026-11-12T15:00:00+00:00",
+  "officer": "lucia@cedarlinetitle.example",
+  "internal_domains": [
+    "cedarlinetitle.example"
+  ],
+  "known_domains": [
+    "lanternmail.example",
+    "tidewaterpg.example",
+    "kestrelmortgage.example"
+  ],
+  "anchors": [
+    {
+      "kind": "phone",
+      "value": "(713) 555-0116",
+      "party": "title_company",
+      "party_name": "Cedarline Title & Escrow"
+    },
+    {
+      "kind": "phone",
+      "value": "(409) 555-0136",
+      "party": "seller",
+      "party_name": "June Castellanos"
+    },
+    {
+      "kind": "account_number",
+      "value": "35259814",
+      "party": "seller",
+      "party_name": "June Castellanos"
+    },
+    {
+      "kind": "routing_number",
+      "value": "551109081",
+      "party": "seller",
+      "party_name": "June Castellanos"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "June Castellanos",
+      "party": "seller",
+      "party_name": "June Castellanos"
+    },
+    {
+      "kind": "phone",
+      "value": "(832) 555-0130",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    },
+    {
+      "kind": "account_number",
+      "value": "3851059408",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    },
+    {
+      "kind": "routing_number",
+      "value": "577064184",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Kestrel Mortgage",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    }
+  ],
+  "verifications": [
+    {
+      "kind": "account_number",
+      "value": "8418965079",
+      "verified_via": "(409) 555-0136",
+      "method": "Called seller at the number on file",
+      "by": "lucia@cedarlinetitle.example",
+      "at": "2026-11-17T00:36:00+00:00"
+    },
+    {
+      "kind": "routing_number",
+      "value": "569773771",
+      "verified_via": "(409) 555-0136",
+      "method": "Called seller at the number on file",
+      "by": "lucia@cedarlinetitle.example",
+      "at": "2026-11-17T00:36:00+00:00"
+    }
+  ]
+}

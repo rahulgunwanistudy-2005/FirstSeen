@@ -1,0 +1,71 @@
+{
+  "file_id": "T006",
+  "property_address": "7738 Quarry Ln",
+  "opened_at": "2026-11-03T15:00:00+00:00",
+  "officer": "felix@harborlinetitle.example",
+  "internal_domains": [
+    "harborlinetitle.example"
+  ],
+  "known_domains": [
+    "meadowmail.example",
+    "sablewoodrealty.example",
+    "bayfronthomeloans.example"
+  ],
+  "anchors": [
+    {
+      "kind": "phone",
+      "value": "(713) 555-0144",
+      "party": "title_company",
+      "party_name": "Harborline Title"
+    },
+    {
+      "kind": "phone",
+      "value": "(469) 555-0175",
+      "party": "seller",
+      "party_name": "Owen Okafor"
+    },
+    {
+      "kind": "account_number",
+      "value": "9072467140",
+      "party": "seller",
+      "party_name": "Owen Okafor"
+    },
+    {
+      "kind": "routing_number",
+      "value": "558241764",
+      "party": "seller",
+      "party_name": "Owen Okafor"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Owen Okafor",
+      "party": "seller",
+      "party_name": "Owen Okafor"
+    },
+    {
+      "kind": "phone",
+      "value": "(409) 555-0141",
+      "party": "lender",
+      "party_name": "Bayfront Home Loans"
+    },
+    {
+      "kind": "account_number",
+      "value": "1970661985",
+      "party": "lender",
+      "party_name": "Bayfront Home Loans"
+    },
+    {
+      "kind": "routing_number",
+      "value": "529202648",
+      "party": "lender",
+      "party_name": "Bayfront Home Loans"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Bayfront Home Loans",
+      "party": "lender",
+      "party_name": "Bayfront Home Loans"
+    }
+  ],
+  "verifications": []
+}

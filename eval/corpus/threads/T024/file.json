@@ -1,0 +1,71 @@
+{
+  "file_id": "T024",
+  "property_address": "2286 Cypress Hollow",
+  "opened_at": "2026-11-14T15:00:00+00:00",
+  "officer": "marcus@riverstonetitle.example",
+  "internal_domains": [
+    "riverstonetitle.example"
+  ],
+  "known_domains": [
+    "oakpost.example",
+    "northgateagents.example",
+    "kestrelmortgage.example"
+  ],
+  "anchors": [
+    {
+      "kind": "phone",
+      "value": "(713) 555-0104",
+      "party": "title_company",
+      "party_name": "Riverstone Title"
+    },
+    {
+      "kind": "phone",
+      "value": "(281) 555-0121",
+      "party": "seller",
+      "party_name": "Dana Marchetti"
+    },
+    {
+      "kind": "account_number",
+      "value": "8483852590",
+      "party": "seller",
+      "party_name": "Dana Marchetti"
+    },
+    {
+      "kind": "routing_number",
+      "value": "505369974",
+      "party": "seller",
+      "party_name": "Dana Marchetti"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Dana Marchetti",
+      "party": "seller",
+      "party_name": "Dana Marchetti"
+    },
+    {
+      "kind": "phone",
+      "value": "(346) 555-0164",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    },
+    {
+      "kind": "account_number",
+      "value": "993876934449",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    },
+    {
+      "kind": "routing_number",
+      "value": "510546465",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Kestrel Mortgage",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    }
+  ],
+  "verifications": []
+}

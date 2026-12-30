@@ -1,0 +1,71 @@
+{
+  "file_id": "T030",
+  "property_address": "2061 Saltgrass St",
+  "opened_at": "2026-11-16T15:00:00+00:00",
+  "officer": "harper@harborlinetitle.example",
+  "internal_domains": [
+    "harborlinetitle.example"
+  ],
+  "known_domains": [
+    "meadowmail.example",
+    "sablewoodrealty.example",
+    "kestrelmortgage.example"
+  ],
+  "anchors": [
+    {
+      "kind": "phone",
+      "value": "(713) 555-0131",
+      "party": "title_company",
+      "party_name": "Harborline Title"
+    },
+    {
+      "kind": "phone",
+      "value": "(281) 555-0132",
+      "party": "seller",
+      "party_name": "Tobias Ortiz"
+    },
+    {
+      "kind": "account_number",
+      "value": "00058083",
+      "party": "seller",
+      "party_name": "Tobias Ortiz"
+    },
+    {
+      "kind": "routing_number",
+      "value": "543449005",
+      "party": "seller",
+      "party_name": "Tobias Ortiz"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Tobias Ortiz",
+      "party": "seller",
+      "party_name": "Tobias Ortiz"
+    },
+    {
+      "kind": "phone",
+      "value": "(214) 555-0134",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    },
+    {
+      "kind": "account_number",
+      "value": "9099496341",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    },
+    {
+      "kind": "routing_number",
+      "value": "547490267",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Kestrel Mortgage",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    }
+  ],
+  "verifications": []
+}

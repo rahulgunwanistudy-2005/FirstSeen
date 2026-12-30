@@ -1,0 +1,65 @@
+{
+  "file_id": "26-0440",
+  "property_address": "58 Saltgrass St, Galveston TX",
+  "opened_at": "2026-12-05T15:00:00+00:00",
+  "officer": "maya@cedarlinetitle.example",
+  "internal_domains": [
+    "cedarlinetitle.example"
+  ],
+  "known_domains": [
+    "brightinbox.example",
+    "northgateagents.example",
+    "bayfronthomeloans.example"
+  ],
+  "anchors": [
+    {
+      "kind": "phone",
+      "value": "(713) 555-0142",
+      "party": "title_company",
+      "party_name": "Cedarline Title & Escrow"
+    },
+    {
+      "kind": "phone",
+      "value": "(972) 555-0148",
+      "party": "seller",
+      "party_name": "Desmond Okafor"
+    },
+    {
+      "kind": "account_number",
+      "value": "772011456603",
+      "party": "seller",
+      "party_name": "Desmond Okafor"
+    },
+    {
+      "kind": "routing_number",
+      "value": "531000016",
+      "party": "seller",
+      "party_name": "Desmond Okafor"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Desmond Okafor",
+      "party": "seller",
+      "party_name": "Desmond Okafor"
+    },
+    {
+      "kind": "phone",
+      "value": "(281) 555-0177",
+      "party": "lender",
+      "party_name": "Bayfront Home Loans"
+    },
+    {
+      "kind": "account_number",
+      "value": "99012384",
+      "party": "lender",
+      "party_name": "Bayfront Home Loans"
+    },
+    {
+      "kind": "routing_number",
+      "value": "540000007",
+      "party": "lender",
+      "party_name": "Bayfront Home Loans"
+    }
+  ],
+  "verifications": []
+}

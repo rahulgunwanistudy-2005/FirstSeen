@@ -1,0 +1,146 @@
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Wes Holloway <wes@larkhaventitle.example>
+To: ada.iyer@pinecrestmail.example, lucia@sablewoodrealty.example
+Subject: File opened: 7514 Bramble Ave
+Date: Sun, 08 Nov 2026 17:24:00 +0000
+Message-ID: <T009.0@corpus.firstseen.example>
+Authentication-Results: mx.larkhaventitle.example; spf=pass
+ smtp.mailfrom=larkhaventitle.example; dkim=pass
+ header.d=larkhaventitle.example; dmarc=pass
+ header.from=larkhaventitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Ada and Lucia,
+
+We've opened escrow for 7514 Bramble Ave. Your seller proceeds will be wired =
+to the Sandpiper National Bank account you gave us at intake. If anything abo=
+ut funds ever changes, call our main office on the number from your opening l=
+etter; we will never change wire details by email.
+
+Wes Holloway
+Escrow Officer, Larkhaven Title Co.
+Main office (713) 555-0132
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Lucia Ortiz <lucia@sablewoodrealty.example>
+To: ada.iyer@pinecrestmail.example, wes@larkhaventitle.example
+Subject: RE: File opened: 7514 Bramble Ave
+Date: Mon, 09 Nov 2026 22:02:11 +0000
+Message-ID: <T009.1@corpus.firstseen.example>
+Authentication-Results: mx.larkhaventitle.example; spf=pass
+ smtp.mailfrom=sablewoodrealty.example; dkim=pass
+ header.d=sablewoodrealty.example; dmarc=pass
+ header.from=sablewoodrealty.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Appreciate it. The buyers' lender says the appraisal came in on value.
+
+Lucia Ortiz | Sablewood Homes Realty
+Cell +1 214 555 0178
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Wes Holloway <wes@larkhaventitle.example>
+To: ada.iyer@pinecrestmail.example, lucia@sablewoodrealty.example
+Subject: Payoff received: 7514 Bramble Ave
+Date: Wed, 11 Nov 2026 03:30:08 +0000
+Message-ID: <T009.2@corpus.firstseen.example>
+Authentication-Results: mx.larkhaventitle.example; spf=pass
+ smtp.mailfrom=larkhaventitle.example; dkim=pass
+ header.d=larkhaventitle.example; dmarc=pass
+ header.from=larkhaventitle.example
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============8910981039186157283=="
+
+--===============8910981039186157283==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Bayfront Home Loans sent the payoff statement, attached for your records. Not=
+hing needed from you.
+
+Wes Holloway
+Escrow Officer, Larkhaven Title Co.
+Main office (713) 555-0132
+
+--===============8910981039186157283==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="payoff-statement.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3Vy
+Y2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAov
+QmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEg
+L1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9u
+dCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9T
+dWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQ29udGVudHMg
+OCAwIFIgL01lZGlhQm94IFsgMCAwIDYxMiA3OTIgXSAvUGFyZW50IDcgMCBSIC9SZXNvdXJjZXMg
+PDwKL0ZvbnQgMSAwIFIgL1Byb2NTZXQgWyAvUERGIC9UZXh0IC9JbWFnZUIgL0ltYWdlQyAvSW1h
+Z2VJIF0KPj4gL1JvdGF0ZSAwIC9UcmFucyA8PAoKPj4gCiAgL1R5cGUgL1BhZ2UKPj4KZW5kb2Jq
+CjUgMCBvYmoKPDwKL1BhZ2VNb2RlIC9Vc2VOb25lIC9QYWdlcyA3IDAgUiAvVHlwZSAvQ2F0YWxv
+Zwo+PgplbmRvYmoKNiAwIG9iago8PAovQXV0aG9yIChhbm9ueW1vdXMpIC9DcmVhdGlvbkRhdGUg
+KEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvQ3JlYXRvciAoYW5vbnltb3VzKSAvS2V5d29yZHMg
+KCkgL01vZERhdGUgKEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvUHJvZHVjZXIgKFJlcG9ydExh
+YiBQREYgTGlicmFyeSAtIFwob3BlbnNvdXJjZVwpKSAKICAvU3ViamVjdCAodW5zcGVjaWZpZWQp
+IC9UaXRsZSAodW50aXRsZWQpIC9UcmFwcGVkIC9GYWxzZQo+PgplbmRvYmoKNyAwIG9iago8PAov
+Q291bnQgMSAvS2lkcyBbIDQgMCBSIF0gL1R5cGUgL1BhZ2VzCj4+CmVuZG9iago4IDAgb2JqCjw8
+Ci9GaWx0ZXIgWyAvQVNDSUk4NURlY29kZSAvRmxhdGVEZWNvZGUgXSAvTGVuZ3RoIDM0NAo+Pgpz
+dHJlYW0KR2F0bmA6TVlTOiheQkpWNUsuXFsjTVkxVTI7VE4qNDFJTVo1VDAzV2csTj8sNnJHJyNt
+SDpqOCpkU0RmNjRXSkNRXFk7WW5BW2htXCdkTWduNXA1NSsvL3JHKyR0YnJcUURSSXM1b2hWTHRF
+ZlEjR0pET2l1YkhuSlRucSFyZ15gWiVFJygkaCZnYjlLLkE/WmFUUm1PKjBhKllhZTxuL0ZFaylw
+VHNXNzxRXl90T0xOQm4oWHJDOVdQX0AsSmVHR0YycyZSPDcpR11BJUU9LzcyOytjJHBcJVAvJmBu
+XixBInVqVGFDdUEqKlZNcU9FV2ZfMm9WXFA8KCsuZEkzZ05TWVE5TDBPaF9CYGAwMGg3RzwtIWpU
+WystVyshbXNqKCEmaGFRWjghZWtVVic3cVBdI0klRGRXSmBdMCNfX1FAWGtpZlY9YFVoXzZvOVEm
+I19JaEhpfj5lbmRzdHJlYW0KZW5kb2JqCnhyZWYKMCA5CjAwMDAwMDAwMDAgNjU1MzUgZiAKMDAw
+MDAwMDA2MSAwMDAwMCBuIAowMDAwMDAwMTAyIDAwMDAwIG4gCjAwMDAwMDAyMDkgMDAwMDAgbiAK
+MDAwMDAwMDMyMSAwMDAwMCBuIAowMDAwMDAwNTE0IDAwMDAwIG4gCjAwMDAwMDA1ODIgMDAwMDAg
+biAKMDAwMDAwMDg0MyAwMDAwMCBuIAowMDAwMDAwOTAyIDAwMDAwIG4gCnRyYWlsZXIKPDwKL0lE
+IApbPDMwNzg3OTBjMDEyZDZjZmFhMGEyM2UwY2Y1OTE3YjM5PjwzMDc4NzkwYzAxMmQ2Y2ZhYTBh
+MjNlMGNmNTkxN2IzOT5dCiUgUmVwb3J0TGFiIGdlbmVyYXRlZCBQREYgZG9jdW1lbnQgLS0gZGln
+ZXN0IChvcGVuc291cmNlKQoKL0luZm8gNiAwIFIKL1Jvb3QgNSAwIFIKL1NpemUgOQo+PgpzdGFy
+dHhyZWYKMTMzNgolJUVPRgo=
+
+--===============8910981039186157283==--
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Ada Iyer <ada.iyer@pinecrestmail.example>
+To: lucia@sablewoodrealty.example, wes@larkhaventitle.example
+Subject: RE: File opened: 7514 Bramble Ave
+Date: Thu, 12 Nov 2026 11:36:22 +0000
+Message-ID: <T009.3@corpus.firstseen.example>
+Authentication-Results: mx.larkhaventitle.example; spf=pass
+ smtp.mailfrom=pinecrestmail.example; dkim=pass
+ header.d=pinecrestmail.example; dmarc=pass header.from=pinecrestmail.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Thanks Wes, all good on my side. See you at signing.
+
+Ada
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Wes Holloway <wes@larkhaventitle.example>
+To: ada.iyer@pinecrestmail.example, lucia@sablewoodrealty.example
+Subject: Closing confirmed: 7514 Bramble Ave
+Date: Fri, 13 Nov 2026 06:47:42 +0000
+Message-ID: <T009.4@corpus.firstseen.example>
+Authentication-Results: mx.larkhaventitle.example; spf=pass
+ smtp.mailfrom=larkhaventitle.example; dkim=pass
+ header.d=larkhaventitle.example; dmarc=pass
+ header.from=larkhaventitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Everyone, closing is confirmed. Proceeds go out to the accounts on file after=
+ recording.
+
+Wes Holloway
+Escrow Officer, Larkhaven Title Co.
+Main office (713) 555-0132
+

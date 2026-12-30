@@ -1,0 +1,165 @@
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Maya Sato <maya@copperfieldescrow.example>
+To: caleb@sablewoodrealty.example, rafael.holloway@brightinbox.example
+Subject: File opened: 2752 Juniper Way
+Date: Thu, 19 Nov 2026 17:24:00 +0000
+Message-ID: <T061.0@corpus.firstseen.example>
+Authentication-Results: mx.copperfieldescrow.example; spf=pass
+ smtp.mailfrom=copperfieldescrow.example; dkim=pass
+ header.d=copperfieldescrow.example; dmarc=pass
+ header.from=copperfieldescrow.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Rafael and Caleb,
+
+We've opened escrow for 2752 Juniper Way. Your seller proceeds will be wired =
+to the Larkspur Federal Bank account you gave us at intake. If anything about=
+ funds ever changes, call our main office on the number from your opening let=
+ter; we will never change wire details by email.
+
+Maya Sato
+Escrow Officer, Copperfield Escrow
+Main office (713) 555-0112
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Caleb Ortiz <caleb@sablewoodrealty.example>
+To: maya@copperfieldescrow.example, rafael.holloway@brightinbox.example
+Subject: RE: File opened: 2752 Juniper Way
+Date: Sat, 21 Nov 2026 10:43:16 +0000
+Message-ID: <T061.1@corpus.firstseen.example>
+Authentication-Results: mx.copperfieldescrow.example; spf=pass
+ smtp.mailfrom=sablewoodrealty.example; dkim=pass
+ header.d=sablewoodrealty.example; dmarc=pass
+ header.from=sablewoodrealty.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Great, thank you. Inspection repairs are signed off; we're on track for closi=
+ng next week.
+
+Caleb Ortiz | Sablewood Homes Realty
+Cell +1 346 555 0128
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Maya Sato <maya@copperfieldescrow.example>
+To: caleb@sablewoodrealty.example, rafael.holloway@brightinbox.example
+Subject: Payoff received: 2752 Juniper Way
+Date: Sat, 21 Nov 2026 19:50:16 +0000
+Message-ID: <T061.2@corpus.firstseen.example>
+Authentication-Results: mx.copperfieldescrow.example; spf=pass
+ smtp.mailfrom=copperfieldescrow.example; dkim=pass
+ header.d=copperfieldescrow.example; dmarc=pass
+ header.from=copperfieldescrow.example
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============6476947125488361456=="
+
+--===============6476947125488361456==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Granite Arch Lending sent the payoff statement, attached for your records. No=
+thing needed from you.
+
+Maya Sato
+Escrow Officer, Copperfield Escrow
+Main office (713) 555-0112
+
+--===============6476947125488361456==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="payoff-statement.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3Vy
+Y2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAov
+QmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEg
+L1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9u
+dCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9T
+dWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQ29udGVudHMg
+OCAwIFIgL01lZGlhQm94IFsgMCAwIDYxMiA3OTIgXSAvUGFyZW50IDcgMCBSIC9SZXNvdXJjZXMg
+PDwKL0ZvbnQgMSAwIFIgL1Byb2NTZXQgWyAvUERGIC9UZXh0IC9JbWFnZUIgL0ltYWdlQyAvSW1h
+Z2VJIF0KPj4gL1JvdGF0ZSAwIC9UcmFucyA8PAoKPj4gCiAgL1R5cGUgL1BhZ2UKPj4KZW5kb2Jq
+CjUgMCBvYmoKPDwKL1BhZ2VNb2RlIC9Vc2VOb25lIC9QYWdlcyA3IDAgUiAvVHlwZSAvQ2F0YWxv
+Zwo+PgplbmRvYmoKNiAwIG9iago8PAovQXV0aG9yIChhbm9ueW1vdXMpIC9DcmVhdGlvbkRhdGUg
+KEQ6MjAyNjEyMzAyMTA4NTcrMDUnMDAnKSAvQ3JlYXRvciAoYW5vbnltb3VzKSAvS2V5d29yZHMg
+KCkgL01vZERhdGUgKEQ6MjAyNjEyMzAyMTA4NTcrMDUnMDAnKSAvUHJvZHVjZXIgKFJlcG9ydExh
+YiBQREYgTGlicmFyeSAtIFwob3BlbnNvdXJjZVwpKSAKICAvU3ViamVjdCAodW5zcGVjaWZpZWQp
+IC9UaXRsZSAodW50aXRsZWQpIC9UcmFwcGVkIC9GYWxzZQo+PgplbmRvYmoKNyAwIG9iago8PAov
+Q291bnQgMSAvS2lkcyBbIDQgMCBSIF0gL1R5cGUgL1BhZ2VzCj4+CmVuZG9iago4IDAgb2JqCjw8
+Ci9GaWx0ZXIgWyAvQVNDSUk4NURlY29kZSAvRmxhdGVEZWNvZGUgXSAvTGVuZ3RoIDM0NQo+Pgpz
+dHJlYW0KR2F0bmA6TVtpaiheQkpWNUsuXFsjTVl1Mk05WDsoRj4xOWowTG0jUWlZJlJYTF9fXyNJ
+L0RUbU4jbTlPJHE5WUtyLVZpbkpnO3MoU29rOiYnIjhlXTY2VFFwb0hvOklVNjpHPjordDI/TTkn
+RGQkIlNoUVg4JHFtRCImZCpYSWNHKVxVc2ExXV9bNzU1QiRnPENIYidoRCZfak00RXRGM2NrKnFq
+YGonNERmNmZGJFZYRClZQkhNczExaFJNYF1mIz4/U0pwWFMvMDJqJ25KXTRZLitRW2pCKjdTOERH
+N2pYMjlzS1tuKiVpWWc/Ujg9N2V1I1hyZFtaS00sTS4kNSIpLkc5NmNjbi83R2tGYGkjPXA/K1c5
+cUQ+V2JtUWt0WW9BMyIhcWBvcWUsNDY8N0JmPSNBYjYyQWxBKVticXVQYmUwayhoOy8oaVRDWVtu
+SSUtI1hxOn4+ZW5kc3RyZWFtCmVuZG9iagp4cmVmCjAgOQowMDAwMDAwMDAwIDY1NTM1IGYgCjAw
+MDAwMDAwNjEgMDAwMDAgbiAKMDAwMDAwMDEwMiAwMDAwMCBuIAowMDAwMDAwMjA5IDAwMDAwIG4g
+CjAwMDAwMDAzMjEgMDAwMDAgbiAKMDAwMDAwMDUxNCAwMDAwMCBuIAowMDAwMDAwNTgyIDAwMDAw
+IG4gCjAwMDAwMDA4NDMgMDAwMDAgbiAKMDAwMDAwMDkwMiAwMDAwMCBuIAp0cmFpbGVyCjw8Ci9J
+RCAKWzw2YzVlMjNhYzYwOTUxZjJiYTQ0Njg0MmM4ZGQ4OGY5Mz48NmM1ZTIzYWM2MDk1MWYyYmE0
+NDY4NDJjOGRkODhmOTM+XQolIFJlcG9ydExhYiBnZW5lcmF0ZWQgUERGIGRvY3VtZW50IC0tIGRp
+Z2VzdCAob3BlbnNvdXJjZSkKCi9JbmZvIDYgMCBSCi9Sb290IDUgMCBSCi9TaXplIDkKPj4Kc3Rh
+cnR4cmVmCjEzMzcKJSVFT0YK
+
+--===============6476947125488361456==--
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Rafael Holloway <rafael.holloway@brightinbox.example>
+To: caleb@sablewoodrealty.example, maya@copperfieldescrow.example
+Subject: RE: File opened: 2752 Juniper Way
+Date: Mon, 23 Nov 2026 04:16:27 +0000
+Message-ID: <T061.3@corpus.firstseen.example>
+Authentication-Results: mx.copperfieldescrow.example; spf=pass
+ smtp.mailfrom=brightinbox.example; dkim=pass header.d=brightinbox.example;
+ dmarc=pass header.from=brightinbox.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Thanks Maya, all good on my side. See you at signing.
+
+Rafael
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Rafael Holloway <rafael.holloway@brightinbox.example>
+To: caleb@sablewoodrealty.example, maya@copperfieldescrow.example
+Subject: RE: Closing confirmed: 2752 Juniper Way
+Date: Mon, 23 Nov 2026 19:48:00 +0000
+Message-ID: <T061.4@corpus.firstseen.example>
+Authentication-Results: mx.copperfieldescrow.example; spf=pass
+ smtp.mailfrom=brightinbox.example; dkim=pass header.d=brightinbox.example;
+ dmarc=pass header.from=brightinbox.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Maya, I noticed a typo in the account I gave you at intake. It should be 0100=
+693137 at Larkspur Federal Bank, routing 588573473. Sorry about that!
+
+Rafael
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Maya Sato <maya@copperfieldescrow.example>
+To: caleb@sablewoodrealty.example, rafael.holloway@brightinbox.example
+Subject: Closing confirmed: 2752 Juniper Way
+Date: Tue, 24 Nov 2026 13:50:59 +0000
+Message-ID: <T061.5@corpus.firstseen.example>
+Authentication-Results: mx.copperfieldescrow.example; spf=pass
+ smtp.mailfrom=copperfieldescrow.example; dkim=pass
+ header.d=copperfieldescrow.example; dmarc=pass
+ header.from=copperfieldescrow.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Everyone, closing is confirmed. Proceeds go out to the accounts on file after=
+ recording.
+
+Maya Sato
+Escrow Officer, Copperfield Escrow
+Main office (713) 555-0112
+

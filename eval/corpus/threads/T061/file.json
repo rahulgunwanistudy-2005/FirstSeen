@@ -1,0 +1,71 @@
+{
+  "file_id": "T061",
+  "property_address": "2752 Juniper Way",
+  "opened_at": "2026-11-19T15:00:00+00:00",
+  "officer": "maya@copperfieldescrow.example",
+  "internal_domains": [
+    "copperfieldescrow.example"
+  ],
+  "known_domains": [
+    "brightinbox.example",
+    "sablewoodrealty.example",
+    "granitearch.example"
+  ],
+  "anchors": [
+    {
+      "kind": "phone",
+      "value": "(713) 555-0112",
+      "party": "title_company",
+      "party_name": "Copperfield Escrow"
+    },
+    {
+      "kind": "phone",
+      "value": "(346) 555-0103",
+      "party": "seller",
+      "party_name": "Rafael Holloway"
+    },
+    {
+      "kind": "account_number",
+      "value": "0100693177",
+      "party": "seller",
+      "party_name": "Rafael Holloway"
+    },
+    {
+      "kind": "routing_number",
+      "value": "588573473",
+      "party": "seller",
+      "party_name": "Rafael Holloway"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Rafael Holloway",
+      "party": "seller",
+      "party_name": "Rafael Holloway"
+    },
+    {
+      "kind": "phone",
+      "value": "(214) 555-0185",
+      "party": "lender",
+      "party_name": "Granite Arch Lending"
+    },
+    {
+      "kind": "account_number",
+      "value": "563267892552",
+      "party": "lender",
+      "party_name": "Granite Arch Lending"
+    },
+    {
+      "kind": "routing_number",
+      "value": "508648605",
+      "party": "lender",
+      "party_name": "Granite Arch Lending"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Granite Arch Lending",
+      "party": "lender",
+      "party_name": "Granite Arch Lending"
+    }
+  ],
+  "verifications": []
+}

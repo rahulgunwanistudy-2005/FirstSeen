@@ -1,0 +1,184 @@
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Marcus Holloway <marcus@riverstonetitle.example>
+To: dana.marchetti@oakpost.example, nora@northgateagents.example
+Subject: File opened: 2286 Cypress Hollow
+Date: Sat, 14 Nov 2026 17:24:00 +0000
+Message-ID: <T024.0@corpus.firstseen.example>
+Authentication-Results: mx.riverstonetitle.example; spf=pass
+ smtp.mailfrom=riverstonetitle.example; dkim=pass
+ header.d=riverstonetitle.example; dmarc=pass
+ header.from=riverstonetitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Dana and Nora,
+
+We've opened escrow for 2286 Cypress Hollow. Your seller proceeds will be wir=
+ed to the Larkspur Federal Bank account you gave us at intake. If anything ab=
+out funds ever changes, call our main office on the number from your opening =
+letter; we will never change wire details by email.
+
+Marcus Holloway
+Escrow Officer, Riverstone Title
+Main office (713) 555-0104
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Nora Iyer <nora@northgateagents.example>
+To: dana.marchetti@oakpost.example, marcus@riverstonetitle.example
+Subject: RE: File opened: 2286 Cypress Hollow
+Date: Sun, 15 Nov 2026 15:58:04 +0000
+Message-ID: <T024.1@corpus.firstseen.example>
+Authentication-Results: mx.riverstonetitle.example; spf=pass
+ smtp.mailfrom=northgateagents.example; dkim=pass
+ header.d=northgateagents.example; dmarc=pass
+ header.from=northgateagents.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Appreciate it. The buyers' lender says the appraisal came in on value.
+
+Nora Iyer | Northgate Realty
+Cell +1 832 555 0149
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Marcus Holloway <marcus@riverstonetitle.example>
+To: dana.marchetti@oakpost.example, nora@northgateagents.example
+Subject: Payoff received: 2286 Cypress Hollow
+Date: Mon, 16 Nov 2026 18:31:52 +0000
+Message-ID: <T024.2@corpus.firstseen.example>
+Authentication-Results: mx.riverstonetitle.example; spf=pass
+ smtp.mailfrom=riverstonetitle.example; dkim=pass
+ header.d=riverstonetitle.example; dmarc=pass
+ header.from=riverstonetitle.example
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============4243617813243096272=="
+
+--===============4243617813243096272==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Kestrel Mortgage sent the payoff statement, attached for your records. Nothin=
+g needed from you.
+
+Marcus Holloway
+Escrow Officer, Riverstone Title
+Main office (713) 555-0104
+
+--===============4243617813243096272==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="payoff-statement.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3Vy
+Y2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAov
+QmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEg
+L1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9u
+dCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9T
+dWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQ29udGVudHMg
+OCAwIFIgL01lZGlhQm94IFsgMCAwIDYxMiA3OTIgXSAvUGFyZW50IDcgMCBSIC9SZXNvdXJjZXMg
+PDwKL0ZvbnQgMSAwIFIgL1Byb2NTZXQgWyAvUERGIC9UZXh0IC9JbWFnZUIgL0ltYWdlQyAvSW1h
+Z2VJIF0KPj4gL1JvdGF0ZSAwIC9UcmFucyA8PAoKPj4gCiAgL1R5cGUgL1BhZ2UKPj4KZW5kb2Jq
+CjUgMCBvYmoKPDwKL1BhZ2VNb2RlIC9Vc2VOb25lIC9QYWdlcyA3IDAgUiAvVHlwZSAvQ2F0YWxv
+Zwo+PgplbmRvYmoKNiAwIG9iago8PAovQXV0aG9yIChhbm9ueW1vdXMpIC9DcmVhdGlvbkRhdGUg
+KEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvQ3JlYXRvciAoYW5vbnltb3VzKSAvS2V5d29yZHMg
+KCkgL01vZERhdGUgKEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvUHJvZHVjZXIgKFJlcG9ydExh
+YiBQREYgTGlicmFyeSAtIFwob3BlbnNvdXJjZVwpKSAKICAvU3ViamVjdCAodW5zcGVjaWZpZWQp
+IC9UaXRsZSAodW50aXRsZWQpIC9UcmFwcGVkIC9GYWxzZQo+PgplbmRvYmoKNyAwIG9iago8PAov
+Q291bnQgMSAvS2lkcyBbIDQgMCBSIF0gL1R5cGUgL1BhZ2VzCj4+CmVuZG9iago4IDAgb2JqCjw8
+Ci9GaWx0ZXIgWyAvQVNDSUk4NURlY29kZSAvRmxhdGVEZWNvZGUgXSAvTGVuZ3RoIDM1Mgo+Pgpz
+dHJlYW0KR2F0bmA2IzIqLCdGNCxTNUszWlQlXm02TDtZP29eQVsmVF4xYl0tSUEvXkFxLTUlUUBE
+bmYlP2woSm8lakg3PkFyOC1LNCQsIl8zX2s1SUUuZSdxcCs/aTBvNjZAVm8idE1ESXFZbmAnMz41
+J2M8JCJHZXEtM0ZbXG1BbCInIV4vbkclKExCImBcYTtEQGE3L0dTQ1k3N2Q0MTIoYl9uMzxgUmNq
+bF0xUDdWTHFOKkRJdVY8WFFzQmtJYFYnLzJjZD08U2tXNFFUQlJpI0tESm5YIl9WPDJWOVlTJDFd
+XV0mOHUjc088OWlyOkU4VjdHV2pGN3VYSF4wbk8hQmBAU2c3JDw6JDUsc041Oj1qLiZXUzBrI2FU
+dFBbcDNIWyJJZjNjYkhdWS1qWi8lJDdNYXVGSGlETVAuYDpPakpuP25lT21GakxOdS9cQDArQyNd
+Z2smcVo4KTRbKTQ3UG1+PmVuZHN0cmVhbQplbmRvYmoKeHJlZgowIDkKMDAwMDAwMDAwMCA2NTUz
+NSBmIAowMDAwMDAwMDYxIDAwMDAwIG4gCjAwMDAwMDAxMDIgMDAwMDAgbiAKMDAwMDAwMDIwOSAw
+MDAwMCBuIAowMDAwMDAwMzIxIDAwMDAwIG4gCjAwMDAwMDA1MTQgMDAwMDAgbiAKMDAwMDAwMDU4
+MiAwMDAwMCBuIAowMDAwMDAwODQzIDAwMDAwIG4gCjAwMDAwMDA5MDIgMDAwMDAgbiAKdHJhaWxl
+cgo8PAovSUQgCls8NTZmNDg5OGRjODRhOTc1NDI2NmNmYzc5MjU1NWY1YzU+PDU2ZjQ4OThkYzg0
+YTk3NTQyNjZjZmM3OTI1NTVmNWM1Pl0KJSBSZXBvcnRMYWIgZ2VuZXJhdGVkIFBERiBkb2N1bWVu
+dCAtLSBkaWdlc3QgKG9wZW5zb3VyY2UpCgovSW5mbyA2IDAgUgovUm9vdCA1IDAgUgovU2l6ZSA5
+Cj4+CnN0YXJ0eHJlZgoxMzQ0CiUlRU9GCg==
+
+--===============4243617813243096272==--
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Dana Marchetti <dana.marchetti@oakpost.example>
+To: marcus@riverstonetitle.example, nora@northgateagents.example
+Subject: RE: File opened: 2286 Cypress Hollow
+Date: Wed, 18 Nov 2026 05:21:48 +0000
+Message-ID: <T024.3@corpus.firstseen.example>
+Authentication-Results: mx.riverstonetitle.example; spf=pass
+ smtp.mailfrom=oakpost.example; dkim=pass header.d=oakpost.example; dmarc=pass
+ header.from=oakpost.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Thanks Marcus, all good on my side. See you at signing.
+
+Dana
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Marcus Holloway <marcus@riverstonetitle.example>
+To: dana.marchetti@oakpost.example, nora@northgateagents.example
+Subject: New direct line: 2286 Cypress Hollow
+Date: Wed, 18 Nov 2026 19:48:00 +0000
+Message-ID: <T024.4@corpus.firstseen.example>
+Authentication-Results: mx.riverstonetitle.example; spf=pass
+ smtp.mailfrom=riverstonetitle.example; dkim=pass
+ header.d=riverstonetitle.example; dmarc=pass
+ header.from=riverstonetitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Heads up, I've moved desks. My new direct line is (214) 555-0102. For anythin=
+g about wires, still call the main office.
+
+Marcus Holloway
+Escrow Officer, Riverstone Title
+Main office (713) 555-0104
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Dana Marchetti <dana.marchetti@oakpost.example>
+To: marcus@riverstonetitle.example, nora@northgateagents.example
+Subject: RE: New direct line: 2286 Cypress Hollow
+Date: Thu, 19 Nov 2026 00:36:00 +0000
+Message-ID: <T024.5@corpus.firstseen.example>
+Authentication-Results: mx.riverstonetitle.example; spf=pass
+ smtp.mailfrom=oakpost.example; dkim=pass header.d=oakpost.example; dmarc=pass
+ header.from=oakpost.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Noted, I'll use 214.555.0102 for scheduling questions.
+
+Dana
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Marcus Holloway <marcus@riverstonetitle.example>
+To: dana.marchetti@oakpost.example, nora@northgateagents.example
+Subject: Closing confirmed: 2286 Cypress Hollow
+Date: Thu, 19 Nov 2026 04:09:45 +0000
+Message-ID: <T024.6@corpus.firstseen.example>
+Authentication-Results: mx.riverstonetitle.example; spf=pass
+ smtp.mailfrom=riverstonetitle.example; dkim=pass
+ header.d=riverstonetitle.example; dmarc=pass
+ header.from=riverstonetitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Everyone, closing is confirmed. Proceeds go out to the accounts on file after=
+ recording.
+
+Marcus Holloway
+Escrow Officer, Riverstone Title
+Main office (713) 555-0104
+

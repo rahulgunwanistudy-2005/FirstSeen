@@ -1,0 +1,185 @@
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Wes Kowalczyk <wes@copperfieldescrow.example>
+To: ada@sablewoodrealty.example, ines.lindqvist@lanternmail.example
+Subject: File opened: 5190 Saltgrass St
+Date: Fri, 13 Nov 2026 17:24:00 +0000
+Message-ID: <T019.0@corpus.firstseen.example>
+Authentication-Results: mx.copperfieldescrow.example; spf=pass
+ smtp.mailfrom=copperfieldescrow.example; dkim=pass
+ header.d=copperfieldescrow.example; dmarc=pass
+ header.from=copperfieldescrow.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Ines and Ada,
+
+We've opened escrow for 5190 Saltgrass St. Your seller proceeds will be wired=
+ to the Juniper State Bank account you gave us at intake. If anything about f=
+unds ever changes, call our main office on the number from your opening lette=
+r; we will never change wire details by email.
+
+Wes Kowalczyk
+Escrow Officer, Copperfield Escrow
+Main office (713) 555-0199
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Ada Ortiz <ada@sablewoodrealty.example>
+To: ines.lindqvist@lanternmail.example, wes@copperfieldescrow.example
+Subject: RE: File opened: 5190 Saltgrass St
+Date: Sat, 14 Nov 2026 17:09:23 +0000
+Message-ID: <T019.1@corpus.firstseen.example>
+Authentication-Results: mx.copperfieldescrow.example; spf=pass
+ smtp.mailfrom=sablewoodrealty.example; dkim=pass
+ header.d=sablewoodrealty.example; dmarc=pass
+ header.from=sablewoodrealty.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Great, thank you. Inspection repairs are signed off; we're on track for closi=
+ng next week.
+
+Ada Ortiz | Sablewood Homes Realty
+Cell +1 214 555 0114
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Wes Kowalczyk <wes@copperfieldescrow.example>
+To: ada@sablewoodrealty.example, ines.lindqvist@lanternmail.example
+Subject: Payoff received: 5190 Saltgrass St
+Date: Mon, 16 Nov 2026 03:12:59 +0000
+Message-ID: <T019.2@corpus.firstseen.example>
+Authentication-Results: mx.copperfieldescrow.example; spf=pass
+ smtp.mailfrom=copperfieldescrow.example; dkim=pass
+ header.d=copperfieldescrow.example; dmarc=pass
+ header.from=copperfieldescrow.example
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============4991342968101132909=="
+
+--===============4991342968101132909==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Granite Arch Lending sent the payoff statement, attached for your records. No=
+thing needed from you.
+
+Wes Kowalczyk
+Escrow Officer, Copperfield Escrow
+Main office (713) 555-0199
+
+--===============4991342968101132909==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="payoff-statement.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3Vy
+Y2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAov
+QmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEg
+L1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9u
+dCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9T
+dWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQ29udGVudHMg
+OCAwIFIgL01lZGlhQm94IFsgMCAwIDYxMiA3OTIgXSAvUGFyZW50IDcgMCBSIC9SZXNvdXJjZXMg
+PDwKL0ZvbnQgMSAwIFIgL1Byb2NTZXQgWyAvUERGIC9UZXh0IC9JbWFnZUIgL0ltYWdlQyAvSW1h
+Z2VJIF0KPj4gL1JvdGF0ZSAwIC9UcmFucyA8PAoKPj4gCiAgL1R5cGUgL1BhZ2UKPj4KZW5kb2Jq
+CjUgMCBvYmoKPDwKL1BhZ2VNb2RlIC9Vc2VOb25lIC9QYWdlcyA3IDAgUiAvVHlwZSAvQ2F0YWxv
+Zwo+PgplbmRvYmoKNiAwIG9iago8PAovQXV0aG9yIChhbm9ueW1vdXMpIC9DcmVhdGlvbkRhdGUg
+KEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvQ3JlYXRvciAoYW5vbnltb3VzKSAvS2V5d29yZHMg
+KCkgL01vZERhdGUgKEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvUHJvZHVjZXIgKFJlcG9ydExh
+YiBQREYgTGlicmFyeSAtIFwob3BlbnNvdXJjZVwpKSAKICAvU3ViamVjdCAodW5zcGVjaWZpZWQp
+IC9UaXRsZSAodW50aXRsZWQpIC9UcmFwcGVkIC9GYWxzZQo+PgplbmRvYmoKNyAwIG9iago8PAov
+Q291bnQgMSAvS2lkcyBbIDQgMCBSIF0gL1R5cGUgL1BhZ2VzCj4+CmVuZG9iago4IDAgb2JqCjw8
+Ci9GaWx0ZXIgWyAvQVNDSUk4NURlY29kZSAvRmxhdGVEZWNvZGUgXSAvTGVuZ3RoIDM0Nwo+Pgpz
+dHJlYW0KR2F0bmBdbCZIVidGIURYOk49Q007SHA8PyZEM1dfPy4nZkRZLFkpcz5bZ1Q0YEp0b29u
+RmUuPjw+aShiPE9QI1tpTm1xQyttOV5PQkBSITlealNjcyMjVSNJXSpNbCpRJ2AiQF06LjM6ODZF
+Vi9MXipKJnI4WFYpWW49Tks0ZnQ8cCFvYjBZanEjJVBfJChPTmI1a2NzWlZyS29VUVwvb0wib1s4
+My8tKVFWa1pnR148WURhRWtdYDQuMU5NRDVDVyheblZFMHNEWHFIcGhtSERQMkZBWSJnMCpKK2k3
+KE1LXUdZUzJGPmRZMz46PzddPyJyUTdydShydSgkLmpvQjNYNzRyPlxxXjZJI1pzUkgpSnFXNF0t
+SGddLSE3YzApKDEscGEuIyhwR3RvVmtgZG0uLCE6YmBfSVBNbzhQTGhfZmo8UmcrTDAkXkM+dWgo
+SCxtPy1sb0kqfj5lbmRzdHJlYW0KZW5kb2JqCnhyZWYKMCA5CjAwMDAwMDAwMDAgNjU1MzUgZiAK
+MDAwMDAwMDA2MSAwMDAwMCBuIAowMDAwMDAwMTAyIDAwMDAwIG4gCjAwMDAwMDAyMDkgMDAwMDAg
+biAKMDAwMDAwMDMyMSAwMDAwMCBuIAowMDAwMDAwNTE0IDAwMDAwIG4gCjAwMDAwMDA1ODIgMDAw
+MDAgbiAKMDAwMDAwMDg0MyAwMDAwMCBuIAowMDAwMDAwOTAyIDAwMDAwIG4gCnRyYWlsZXIKPDwK
+L0lEIApbPDE3MWQ4Nzg3NGMxNzYxYTQ4NmJiNmY5Y2NlYzI2Mjg3PjwxNzFkODc4NzRjMTc2MWE0
+ODZiYjZmOWNjZWMyNjI4Nz5dCiUgUmVwb3J0TGFiIGdlbmVyYXRlZCBQREYgZG9jdW1lbnQgLS0g
+ZGlnZXN0IChvcGVuc291cmNlKQoKL0luZm8gNiAwIFIKL1Jvb3QgNSAwIFIKL1NpemUgOQo+Pgpz
+dGFydHhyZWYKMTMzOQolJUVPRgo=
+
+--===============4991342968101132909==--
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Ines Lindqvist <ines.lindqvist@lanternmail.example>
+To: ada@sablewoodrealty.example, wes@copperfieldescrow.example
+Subject: RE: File opened: 5190 Saltgrass St
+Date: Tue, 17 Nov 2026 07:59:02 +0000
+Message-ID: <T019.3@corpus.firstseen.example>
+Authentication-Results: mx.copperfieldescrow.example; spf=pass
+ smtp.mailfrom=lanternmail.example; dkim=pass header.d=lanternmail.example;
+ dmarc=pass header.from=lanternmail.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Got it, thank you. Let me know if you need anything else from me.
+
+Ines
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Ines Lindqvist <ines.lindqvist@lanternmail.example>
+To: ada@sablewoodrealty.example, wes@copperfieldescrow.example
+Subject: RE: Closing confirmed: 5190 Saltgrass St
+Date: Tue, 17 Nov 2026 19:48:00 +0000
+Message-ID: <T019.4@corpus.firstseen.example>
+Authentication-Results: mx.copperfieldescrow.example; spf=pass
+ smtp.mailfrom=lanternmail.example; dkim=pass header.d=lanternmail.example;
+ dmarc=pass header.from=lanternmail.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Just double-checking you have my details right: Juniper State Bank, routing 5=
+14005494, account 0108-2772-6761. You can reach me on 214-555-0108.
+
+Ines
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Wes Kowalczyk <wes@copperfieldescrow.example>
+To: ada@sablewoodrealty.example, ines.lindqvist@lanternmail.example
+Subject: RE: Closing confirmed: 5190 Saltgrass St
+Date: Tue, 17 Nov 2026 22:12:00 +0000
+Message-ID: <T019.5@corpus.firstseen.example>
+Authentication-Results: mx.copperfieldescrow.example; spf=pass
+ smtp.mailfrom=copperfieldescrow.example; dkim=pass
+ header.d=copperfieldescrow.example; dmarc=pass
+ header.from=copperfieldescrow.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Yes, that matches the file. Our office line is still 713-555-0199.
+
+Wes Kowalczyk
+Escrow Officer, Copperfield Escrow
+Main office (713) 555-0199
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Wes Kowalczyk <wes@copperfieldescrow.example>
+To: ada@sablewoodrealty.example, ines.lindqvist@lanternmail.example
+Subject: Closing confirmed: 5190 Saltgrass St
+Date: Wed, 18 Nov 2026 13:43:32 +0000
+Message-ID: <T019.6@corpus.firstseen.example>
+Authentication-Results: mx.copperfieldescrow.example; spf=pass
+ smtp.mailfrom=copperfieldescrow.example; dkim=pass
+ header.d=copperfieldescrow.example; dmarc=pass
+ header.from=copperfieldescrow.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Everyone, closing is confirmed. Proceeds go out to the accounts on file after=
+ recording.
+
+Wes Kowalczyk
+Escrow Officer, Copperfield Escrow
+Main office (713) 555-0199
+

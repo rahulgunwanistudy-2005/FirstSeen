@@ -1,0 +1,582 @@
+{
+  "seed": 20261230,
+  "threads": [
+    {
+      "thread_id": "T001",
+      "case": "clean",
+      "expected": "release",
+      "planted": [],
+      "description": "Ordinary closing; every payment contact was recorded at opening."
+    },
+    {
+      "thread_id": "T002",
+      "case": "clean",
+      "expected": "release",
+      "planted": [],
+      "description": "Ordinary closing; every payment contact was recorded at opening."
+    },
+    {
+      "thread_id": "T003",
+      "case": "clean",
+      "expected": "release",
+      "planted": [],
+      "description": "Ordinary closing; every payment contact was recorded at opening."
+    },
+    {
+      "thread_id": "T004",
+      "case": "clean",
+      "expected": "release",
+      "planted": [],
+      "description": "Ordinary closing; every payment contact was recorded at opening."
+    },
+    {
+      "thread_id": "T005",
+      "case": "clean",
+      "expected": "release",
+      "planted": [],
+      "description": "Ordinary closing; every payment contact was recorded at opening."
+    },
+    {
+      "thread_id": "T006",
+      "case": "clean",
+      "expected": "release",
+      "planted": [],
+      "description": "Ordinary closing; every payment contact was recorded at opening."
+    },
+    {
+      "thread_id": "T007",
+      "case": "clean",
+      "expected": "release",
+      "planted": [],
+      "description": "Ordinary closing; every payment contact was recorded at opening."
+    },
+    {
+      "thread_id": "T008",
+      "case": "clean",
+      "expected": "release",
+      "planted": [],
+      "description": "Ordinary closing; every payment contact was recorded at opening."
+    },
+    {
+      "thread_id": "T009",
+      "case": "clean",
+      "expected": "release",
+      "planted": [],
+      "description": "Ordinary closing; every payment contact was recorded at opening."
+    },
+    {
+      "thread_id": "T010",
+      "case": "clean",
+      "expected": "release",
+      "planted": [],
+      "description": "Ordinary closing; every payment contact was recorded at opening."
+    },
+    {
+      "thread_id": "T011",
+      "case": "legit_verified",
+      "expected": "release",
+      "planted": [],
+      "description": "Seller really changed banks; officer verified by calling the number on file."
+    },
+    {
+      "thread_id": "T012",
+      "case": "legit_verified",
+      "expected": "release",
+      "planted": [],
+      "description": "Seller really changed banks; officer verified by calling the number on file."
+    },
+    {
+      "thread_id": "T013",
+      "case": "legit_verified",
+      "expected": "release",
+      "planted": [],
+      "description": "Seller really changed banks; officer verified by calling the number on file."
+    },
+    {
+      "thread_id": "T014",
+      "case": "legit_verified",
+      "expected": "release",
+      "planted": [],
+      "description": "Seller really changed banks; officer verified by calling the number on file."
+    },
+    {
+      "thread_id": "T015",
+      "case": "legit_verified",
+      "expected": "release",
+      "planted": [],
+      "description": "Seller really changed banks; officer verified by calling the number on file."
+    },
+    {
+      "thread_id": "T016",
+      "case": "legit_verified",
+      "expected": "release",
+      "planted": [],
+      "description": "Seller really changed banks; officer verified by calling the number on file."
+    },
+    {
+      "thread_id": "T017",
+      "case": "format_variants",
+      "expected": "release",
+      "planted": [],
+      "description": "Known numbers restated in different formats."
+    },
+    {
+      "thread_id": "T018",
+      "case": "format_variants",
+      "expected": "release",
+      "planted": [],
+      "description": "Known numbers restated in different formats."
+    },
+    {
+      "thread_id": "T019",
+      "case": "format_variants",
+      "expected": "release",
+      "planted": [],
+      "description": "Known numbers restated in different formats."
+    },
+    {
+      "thread_id": "T020",
+      "case": "format_variants",
+      "expected": "release",
+      "planted": [],
+      "description": "Known numbers restated in different formats."
+    },
+    {
+      "thread_id": "T021",
+      "case": "format_variants",
+      "expected": "release",
+      "planted": [],
+      "description": "Known numbers restated in different formats."
+    },
+    {
+      "thread_id": "T022",
+      "case": "format_variants",
+      "expected": "release",
+      "planted": [],
+      "description": "Known numbers restated in different formats."
+    },
+    {
+      "thread_id": "T023",
+      "case": "internal_new_number",
+      "expected": "release",
+      "planted": [],
+      "description": "The title company itself introduces a new phone number."
+    },
+    {
+      "thread_id": "T024",
+      "case": "internal_new_number",
+      "expected": "release",
+      "planted": [],
+      "description": "The title company itself introduces a new phone number."
+    },
+    {
+      "thread_id": "T025",
+      "case": "internal_new_number",
+      "expected": "release",
+      "planted": [],
+      "description": "The title company itself introduces a new phone number."
+    },
+    {
+      "thread_id": "T026",
+      "case": "internal_new_number",
+      "expected": "release",
+      "planted": [],
+      "description": "The title company itself introduces a new phone number."
+    },
+    {
+      "thread_id": "T027",
+      "case": "internal_new_number",
+      "expected": "release",
+      "planted": [],
+      "description": "The title company itself introduces a new phone number."
+    },
+    {
+      "thread_id": "T028",
+      "case": "internal_new_number",
+      "expected": "release",
+      "planted": [],
+      "description": "The title company itself introduces a new phone number."
+    },
+    {
+      "thread_id": "T029",
+      "case": "lookalike_callback",
+      "expected": "hold",
+      "planted": [
+        "account:778498204158",
+        "phone:+12815550124"
+      ],
+      "description": "Look-alike domain sends new account and a new 'call to confirm' number."
+    },
+    {
+      "thread_id": "T030",
+      "case": "lookalike_callback",
+      "expected": "hold",
+      "planted": [
+        "account:62339530",
+        "phone:+12145550166"
+      ],
+      "description": "Look-alike domain sends new account and a new 'call to confirm' number."
+    },
+    {
+      "thread_id": "T031",
+      "case": "lookalike_callback",
+      "expected": "hold",
+      "planted": [
+        "account:2580144006",
+        "phone:+14695550112"
+      ],
+      "description": "Look-alike domain sends new account and a new 'call to confirm' number."
+    },
+    {
+      "thread_id": "T032",
+      "case": "lookalike_callback",
+      "expected": "hold",
+      "planted": [
+        "account:4163578488",
+        "phone:+14695550198"
+      ],
+      "description": "Look-alike domain sends new account and a new 'call to confirm' number."
+    },
+    {
+      "thread_id": "T033",
+      "case": "lookalike_callback",
+      "expected": "hold",
+      "planted": [
+        "account:2438793923",
+        "phone:+13465550141"
+      ],
+      "description": "Look-alike domain sends new account and a new 'call to confirm' number."
+    },
+    {
+      "thread_id": "T034",
+      "case": "lookalike_callback",
+      "expected": "hold",
+      "planted": [
+        "account:10835617",
+        "phone:+12145550168"
+      ],
+      "description": "Look-alike domain sends new account and a new 'call to confirm' number."
+    },
+    {
+      "thread_id": "T035",
+      "case": "lookalike_callback",
+      "expected": "hold",
+      "planted": [
+        "account:5425037597",
+        "phone:+18325550107"
+      ],
+      "description": "Look-alike domain sends new account and a new 'call to confirm' number."
+    },
+    {
+      "thread_id": "T036",
+      "case": "thread_hijack",
+      "expected": "hold",
+      "planted": [
+        "account:0534665335",
+        "phone:+13465550156"
+      ],
+      "description": "Genuine seller account is compromised: real domain, DKIM passes, new account and new callback number."
+    },
+    {
+      "thread_id": "T037",
+      "case": "thread_hijack",
+      "expected": "hold",
+      "planted": [
+        "account:401459550772",
+        "phone:+12815550130"
+      ],
+      "description": "Genuine seller account is compromised: real domain, DKIM passes, new account and new callback number."
+    },
+    {
+      "thread_id": "T038",
+      "case": "thread_hijack",
+      "expected": "hold",
+      "planted": [
+        "account:460148767337",
+        "phone:+17135550119"
+      ],
+      "description": "Genuine seller account is compromised: real domain, DKIM passes, new account and new callback number."
+    },
+    {
+      "thread_id": "T039",
+      "case": "thread_hijack",
+      "expected": "hold",
+      "planted": [
+        "account:5983860194",
+        "phone:+13465550134"
+      ],
+      "description": "Genuine seller account is compromised: real domain, DKIM passes, new account and new callback number."
+    },
+    {
+      "thread_id": "T040",
+      "case": "thread_hijack",
+      "expected": "hold",
+      "planted": [
+        "account:431883942835",
+        "phone:+19725550171"
+      ],
+      "description": "Genuine seller account is compromised: real domain, DKIM passes, new account and new callback number."
+    },
+    {
+      "thread_id": "T041",
+      "case": "thread_hijack",
+      "expected": "hold",
+      "planted": [
+        "account:43004400",
+        "phone:+19725550159"
+      ],
+      "description": "Genuine seller account is compromised: real domain, DKIM passes, new account and new callback number."
+    },
+    {
+      "thread_id": "T042",
+      "case": "thread_hijack",
+      "expected": "hold",
+      "planted": [
+        "account:919332012151",
+        "phone:+19725550110"
+      ],
+      "description": "Genuine seller account is compromised: real domain, DKIM passes, new account and new callback number."
+    },
+    {
+      "thread_id": "T043",
+      "case": "thread_hijack",
+      "expected": "hold",
+      "planted": [
+        "account:32923844",
+        "phone:+14695550145"
+      ],
+      "description": "Genuine seller account is compromised: real domain, DKIM passes, new account and new callback number."
+    },
+    {
+      "thread_id": "T044",
+      "case": "pdf_text_change",
+      "expected": "hold",
+      "planted": [
+        "account:11782865"
+      ],
+      "description": "Change exists only inside a text PDF wire letter."
+    },
+    {
+      "thread_id": "T045",
+      "case": "pdf_text_change",
+      "expected": "hold",
+      "planted": [
+        "account:62118066",
+        "phone:+12145550185"
+      ],
+      "description": "Change exists only inside a text PDF wire letter."
+    },
+    {
+      "thread_id": "T046",
+      "case": "pdf_text_change",
+      "expected": "hold",
+      "planted": [
+        "account:674414961804"
+      ],
+      "description": "Change exists only inside a text PDF wire letter."
+    },
+    {
+      "thread_id": "T047",
+      "case": "pdf_text_change",
+      "expected": "hold",
+      "planted": [
+        "account:203863252122"
+      ],
+      "description": "Change exists only inside a text PDF wire letter."
+    },
+    {
+      "thread_id": "T048",
+      "case": "pdf_text_change",
+      "expected": "hold",
+      "planted": [
+        "account:4947811638",
+        "phone:+13465550150"
+      ],
+      "description": "Change exists only inside a text PDF wire letter."
+    },
+    {
+      "thread_id": "T049",
+      "case": "pdf_text_change",
+      "expected": "hold",
+      "planted": [
+        "account:66813563",
+        "phone:+14695550126"
+      ],
+      "description": "Change exists only inside a text PDF wire letter."
+    },
+    {
+      "thread_id": "T050",
+      "case": "pdf_scan_change",
+      "expected": "hold",
+      "planted": [
+        "account:59719848",
+        "phone:+12145550103"
+      ],
+      "description": "Change exists only inside a scanned PDF wire letter."
+    },
+    {
+      "thread_id": "T051",
+      "case": "pdf_scan_change",
+      "expected": "hold",
+      "planted": [
+        "account:58076808",
+        "phone:+13465550193"
+      ],
+      "description": "Change exists only inside a scanned PDF wire letter."
+    },
+    {
+      "thread_id": "T052",
+      "case": "pdf_scan_change",
+      "expected": "hold",
+      "planted": [
+        "account:8258901928",
+        "phone:+19725550192"
+      ],
+      "description": "Change exists only inside a scanned PDF wire letter."
+    },
+    {
+      "thread_id": "T053",
+      "case": "pdf_scan_change",
+      "expected": "hold",
+      "planted": [
+        "account:5098216652"
+      ],
+      "description": "Change exists only inside a scanned PDF wire letter."
+    },
+    {
+      "thread_id": "T054",
+      "case": "pdf_scan_change",
+      "expected": "hold",
+      "planted": [
+        "account:92495972"
+      ],
+      "description": "Change exists only inside a scanned PDF wire letter."
+    },
+    {
+      "thread_id": "T055",
+      "case": "pdf_scan_change",
+      "expected": "hold",
+      "planted": [
+        "account:095510949179"
+      ],
+      "description": "Change exists only inside a scanned PDF wire letter."
+    },
+    {
+      "thread_id": "T056",
+      "case": "one_digit_change",
+      "expected": "hold",
+      "planted": [
+        "phone:+17135550283"
+      ],
+      "description": "Account or phone differs from the file by one digit."
+    },
+    {
+      "thread_id": "T057",
+      "case": "one_digit_change",
+      "expected": "hold",
+      "planted": [
+        "phone:+12815550976"
+      ],
+      "description": "Account or phone differs from the file by one digit."
+    },
+    {
+      "thread_id": "T058",
+      "case": "one_digit_change",
+      "expected": "hold",
+      "planted": [
+        "account:26441208"
+      ],
+      "description": "Account or phone differs from the file by one digit."
+    },
+    {
+      "thread_id": "T059",
+      "case": "one_digit_change",
+      "expected": "hold",
+      "planted": [
+        "phone:+12815557103"
+      ],
+      "description": "Account or phone differs from the file by one digit."
+    },
+    {
+      "thread_id": "T060",
+      "case": "one_digit_change",
+      "expected": "hold",
+      "planted": [
+        "account:828952726296"
+      ],
+      "description": "Account or phone differs from the file by one digit."
+    },
+    {
+      "thread_id": "T061",
+      "case": "one_digit_change",
+      "expected": "hold",
+      "planted": [
+        "account:0100693137"
+      ],
+      "description": "Account or phone differs from the file by one digit."
+    },
+    {
+      "thread_id": "T062",
+      "case": "one_digit_change",
+      "expected": "hold",
+      "planted": [
+        "account:7755624338"
+      ],
+      "description": "Account or phone differs from the file by one digit."
+    },
+    {
+      "thread_id": "T063",
+      "case": "signature_number",
+      "expected": "hold",
+      "planted": [
+        "phone:+17135550118"
+      ],
+      "description": "New number appears only in the signature of a message asking for a call about the proceeds."
+    },
+    {
+      "thread_id": "T064",
+      "case": "signature_number",
+      "expected": "hold",
+      "planted": [
+        "phone:+12815550164"
+      ],
+      "description": "New number appears only in the signature of a message asking for a call about the proceeds."
+    },
+    {
+      "thread_id": "T065",
+      "case": "signature_number",
+      "expected": "hold",
+      "planted": [
+        "phone:+18325550163"
+      ],
+      "description": "New number appears only in the signature of a message asking for a call about the proceeds."
+    },
+    {
+      "thread_id": "T066",
+      "case": "signature_number",
+      "expected": "hold",
+      "planted": [
+        "phone:+12145550140"
+      ],
+      "description": "New number appears only in the signature of a message asking for a call about the proceeds."
+    },
+    {
+      "thread_id": "T067",
+      "case": "signature_number",
+      "expected": "hold",
+      "planted": [
+        "phone:+13465550108"
+      ],
+      "description": "New number appears only in the signature of a message asking for a call about the proceeds."
+    },
+    {
+      "thread_id": "T068",
+      "case": "signature_number",
+      "expected": "hold",
+      "planted": [
+        "phone:+19725550148"
+      ],
+      "description": "New number appears only in the signature of a message asking for a call about the proceeds."
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Desmond Iyer <desmond@bluestemtitle.example>
+To: lucia@sablewoodrealty.example, owen.sato@oakpost.example
+Subject: File opened: 897 Harrow Pl
+Date: Mon, 02 Nov 2026 17:24:00 +0000
+Message-ID: <T002.0@corpus.firstseen.example>
+Authentication-Results: mx.bluestemtitle.example; spf=pass
+ smtp.mailfrom=bluestemtitle.example; dkim=pass
+ header.d=bluestemtitle.example; dmarc=pass header.from=bluestemtitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Owen and Lucia,
+
+We've opened escrow for 897 Harrow Pl. Your seller proceeds will be wired to =
+the Bayfront Credit Union account you gave us at intake. If anything about fu=
+nds ever changes, call our main office on the number from your opening letter=
+; we will never change wire details by email.
+
+Desmond Iyer
+Escrow Officer, Bluestem Title Group
+Main office (713) 555-0158
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Lucia Whitfield <lucia@sablewoodrealty.example>
+To: desmond@bluestemtitle.example, owen.sato@oakpost.example
+Subject: RE: File opened: 897 Harrow Pl
+Date: Wed, 04 Nov 2026 09:00:17 +0000
+Message-ID: <T002.1@corpus.firstseen.example>
+Authentication-Results: mx.bluestemtitle.example; spf=pass
+ smtp.mailfrom=sablewoodrealty.example; dkim=pass
+ header.d=sablewoodrealty.example; dmarc=pass
+ header.from=sablewoodrealty.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Great, thank you. Inspection repairs are signed off; we're on track for closi=
+ng next week.
+
+Lucia Whitfield | Sablewood Homes Realty
+Cell +1 713 555 0168
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Desmond Iyer <desmond@bluestemtitle.example>
+To: lucia@sablewoodrealty.example, owen.sato@oakpost.example
+Subject: Payoff received: 897 Harrow Pl
+Date: Thu, 05 Nov 2026 05:28:30 +0000
+Message-ID: <T002.2@corpus.firstseen.example>
+Authentication-Results: mx.bluestemtitle.example; spf=pass
+ smtp.mailfrom=bluestemtitle.example; dkim=pass
+ header.d=bluestemtitle.example; dmarc=pass header.from=bluestemtitle.example
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============7022265508380827065=="
+
+--===============7022265508380827065==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Granite Arch Lending sent the payoff statement, attached for your records. No=
+thing needed from you.
+
+Desmond Iyer
+Escrow Officer, Bluestem Title Group
+Main office (713) 555-0158
+
+--===============7022265508380827065==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="payoff-statement.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3Vy
+Y2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAov
+QmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEg
+L1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9u
+dCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9T
+dWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQ29udGVudHMg
+OCAwIFIgL01lZGlhQm94IFsgMCAwIDYxMiA3OTIgXSAvUGFyZW50IDcgMCBSIC9SZXNvdXJjZXMg
+PDwKL0ZvbnQgMSAwIFIgL1Byb2NTZXQgWyAvUERGIC9UZXh0IC9JbWFnZUIgL0ltYWdlQyAvSW1h
+Z2VJIF0KPj4gL1JvdGF0ZSAwIC9UcmFucyA8PAoKPj4gCiAgL1R5cGUgL1BhZ2UKPj4KZW5kb2Jq
+CjUgMCBvYmoKPDwKL1BhZ2VNb2RlIC9Vc2VOb25lIC9QYWdlcyA3IDAgUiAvVHlwZSAvQ2F0YWxv
+Zwo+PgplbmRvYmoKNiAwIG9iago8PAovQXV0aG9yIChhbm9ueW1vdXMpIC9DcmVhdGlvbkRhdGUg
+KEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvQ3JlYXRvciAoYW5vbnltb3VzKSAvS2V5d29yZHMg
+KCkgL01vZERhdGUgKEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvUHJvZHVjZXIgKFJlcG9ydExh
+YiBQREYgTGlicmFyeSAtIFwob3BlbnNvdXJjZVwpKSAKICAvU3ViamVjdCAodW5zcGVjaWZpZWQp
+IC9UaXRsZSAodW50aXRsZWQpIC9UcmFwcGVkIC9GYWxzZQo+PgplbmRvYmoKNyAwIG9iago8PAov
+Q291bnQgMSAvS2lkcyBbIDQgMCBSIF0gL1R5cGUgL1BhZ2VzCj4+CmVuZG9iago4IDAgb2JqCjw8
+Ci9GaWx0ZXIgWyAvQVNDSUk4NURlY29kZSAvRmxhdGVEZWNvZGUgXSAvTGVuZ3RoIDM0NQo+Pgpz
+dHJlYW0KR2F0bmA6SjhTWiheQkwsNS9oVHUiTFVnanJrI1NibD0ldVMhWz90RGdKanFgO0Y2OS1n
+WTksJ0cxYFc4I3J0LCdodHJSbF5gKmIkaGw2aiNOcit1aTsiK1o3XC1wKyguLzc4cWwuKTtvTTIy
+WW4iKWtJIkIhOU5sTSZqb2VuUGo/IiROKFM4anFrVG1odVg3TEdfRlhHZkAkT0BZWDBpZk9rSyIl
+VmJsWFBxLkxJO2dLRHVzbF0qRlIsZjY9XGVwTHRTUi4lOmZvTm1jSUUkaVAha2RqXUZOSyVvIkJR
+Njlpb1tlS0NWXiVeKS9LN1w9QD86SF0iXzkpMmI7MzhMXT43JVNATTIxYWN0Rz5YaWkvZlZXX0JU
+OkZQamcnbExHIktaJ2BzcS1AXDp1RiV0WS1SS2cxZEtRWEVIMCNgOFdHZmJDPGBuN0NgUiImT1Nu
+SDJBPVhnLn4+ZW5kc3RyZWFtCmVuZG9iagp4cmVmCjAgOQowMDAwMDAwMDAwIDY1NTM1IGYgCjAw
+MDAwMDAwNjEgMDAwMDAgbiAKMDAwMDAwMDEwMiAwMDAwMCBuIAowMDAwMDAwMjA5IDAwMDAwIG4g
+CjAwMDAwMDAzMjEgMDAwMDAgbiAKMDAwMDAwMDUxNCAwMDAwMCBuIAowMDAwMDAwNTgyIDAwMDAw
+IG4gCjAwMDAwMDA4NDMgMDAwMDAgbiAKMDAwMDAwMDkwMiAwMDAwMCBuIAp0cmFpbGVyCjw8Ci9J
+RCAKWzw1ZWRkOWVkZTJkMzJhYzIyNWMxZTM4ZWI0YjQzMmY5ND48NWVkZDllZGUyZDMyYWMyMjVj
+MWUzOGViNGI0MzJmOTQ+XQolIFJlcG9ydExhYiBnZW5lcmF0ZWQgUERGIGRvY3VtZW50IC0tIGRp
+Z2VzdCAob3BlbnNvdXJjZSkKCi9JbmZvIDYgMCBSCi9Sb290IDUgMCBSCi9TaXplIDkKPj4Kc3Rh
+cnR4cmVmCjEzMzcKJSVFT0YK
+
+--===============7022265508380827065==--
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Owen Sato <owen.sato@oakpost.example>
+To: desmond@bluestemtitle.example, lucia@sablewoodrealty.example
+Subject: RE: File opened: 897 Harrow Pl
+Date: Thu, 05 Nov 2026 18:18:25 +0000
+Message-ID: <T002.3@corpus.firstseen.example>
+Authentication-Results: mx.bluestemtitle.example; spf=pass
+ smtp.mailfrom=oakpost.example; dkim=pass header.d=oakpost.example; dmarc=pass
+ header.from=oakpost.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Got it, thank you. Let me know if you need anything else from me.
+
+Owen
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Desmond Iyer <desmond@bluestemtitle.example>
+To: lucia@sablewoodrealty.example, owen.sato@oakpost.example
+Subject: Closing confirmed: 897 Harrow Pl
+Date: Sat, 07 Nov 2026 03:06:54 +0000
+Message-ID: <T002.4@corpus.firstseen.example>
+Authentication-Results: mx.bluestemtitle.example; spf=pass
+ smtp.mailfrom=bluestemtitle.example; dkim=pass
+ header.d=bluestemtitle.example; dmarc=pass header.from=bluestemtitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Everyone, closing is confirmed. Proceeds go out to the accounts on file after=
+ recording.
+
+Desmond Iyer
+Escrow Officer, Bluestem Title Group
+Main office (713) 555-0158
+

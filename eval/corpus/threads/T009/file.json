@@ -1,0 +1,71 @@
+{
+  "file_id": "T009",
+  "property_address": "7514 Bramble Ave",
+  "opened_at": "2026-11-08T15:00:00+00:00",
+  "officer": "wes@larkhaventitle.example",
+  "internal_domains": [
+    "larkhaventitle.example"
+  ],
+  "known_domains": [
+    "pinecrestmail.example",
+    "sablewoodrealty.example",
+    "bayfronthomeloans.example"
+  ],
+  "anchors": [
+    {
+      "kind": "phone",
+      "value": "(713) 555-0132",
+      "party": "title_company",
+      "party_name": "Larkhaven Title Co."
+    },
+    {
+      "kind": "phone",
+      "value": "(281) 555-0197",
+      "party": "seller",
+      "party_name": "Ada Iyer"
+    },
+    {
+      "kind": "account_number",
+      "value": "7880702100",
+      "party": "seller",
+      "party_name": "Ada Iyer"
+    },
+    {
+      "kind": "routing_number",
+      "value": "555354120",
+      "party": "seller",
+      "party_name": "Ada Iyer"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Ada Iyer",
+      "party": "seller",
+      "party_name": "Ada Iyer"
+    },
+    {
+      "kind": "phone",
+      "value": "(972) 555-0135",
+      "party": "lender",
+      "party_name": "Bayfront Home Loans"
+    },
+    {
+      "kind": "account_number",
+      "value": "38084905",
+      "party": "lender",
+      "party_name": "Bayfront Home Loans"
+    },
+    {
+      "kind": "routing_number",
+      "value": "599848799",
+      "party": "lender",
+      "party_name": "Bayfront Home Loans"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Bayfront Home Loans",
+      "party": "lender",
+      "party_name": "Bayfront Home Loans"
+    }
+  ],
+  "verifications": []
+}

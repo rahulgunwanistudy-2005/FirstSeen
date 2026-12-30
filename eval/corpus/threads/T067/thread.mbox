@@ -1,0 +1,162 @@
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Grant Castellanos <grant@bluestemtitle.example>
+To: ines.lindqvist@pinecrestmail.example, maya@northgateagents.example
+Subject: File opened: 7366 Alder Ct
+Date: Wed, 04 Nov 2026 17:24:00 +0000
+Message-ID: <T067.0@corpus.firstseen.example>
+Authentication-Results: mx.bluestemtitle.example; spf=pass
+ smtp.mailfrom=bluestemtitle.example; dkim=pass
+ header.d=bluestemtitle.example; dmarc=pass header.from=bluestemtitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Ines and Maya,
+
+We've opened escrow for 7366 Alder Ct. Your seller proceeds will be wired to =
+the Prairie Ridge Bank account you gave us at intake. If anything about funds=
+ ever changes, call our main office on the number from your opening letter; w=
+e will never change wire details by email.
+
+Grant Castellanos
+Escrow Officer, Bluestem Title Group
+Main office (713) 555-0172
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Maya Brandt <maya@northgateagents.example>
+To: grant@bluestemtitle.example, ines.lindqvist@pinecrestmail.example
+Subject: RE: File opened: 7366 Alder Ct
+Date: Fri, 06 Nov 2026 03:44:14 +0000
+Message-ID: <T067.1@corpus.firstseen.example>
+Authentication-Results: mx.bluestemtitle.example; spf=pass
+ smtp.mailfrom=northgateagents.example; dkim=pass
+ header.d=northgateagents.example; dmarc=pass
+ header.from=northgateagents.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Appreciate it. The buyers' lender says the appraisal came in on value.
+
+Maya Brandt | Northgate Realty
+Cell +1 409 555 0114
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Grant Castellanos <grant@bluestemtitle.example>
+To: ines.lindqvist@pinecrestmail.example, maya@northgateagents.example
+Subject: Payoff received: 7366 Alder Ct
+Date: Sat, 07 Nov 2026 09:21:41 +0000
+Message-ID: <T067.2@corpus.firstseen.example>
+Authentication-Results: mx.bluestemtitle.example; spf=pass
+ smtp.mailfrom=bluestemtitle.example; dkim=pass
+ header.d=bluestemtitle.example; dmarc=pass header.from=bluestemtitle.example
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============6518824997347670998=="
+
+--===============6518824997347670998==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Bayfront Home Loans sent the payoff statement, attached for your records. Not=
+hing needed from you.
+
+Grant Castellanos
+Escrow Officer, Bluestem Title Group
+Main office (713) 555-0172
+
+--===============6518824997347670998==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="payoff-statement.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3Vy
+Y2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAov
+QmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEg
+L1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9u
+dCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9T
+dWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQ29udGVudHMg
+OCAwIFIgL01lZGlhQm94IFsgMCAwIDYxMiA3OTIgXSAvUGFyZW50IDcgMCBSIC9SZXNvdXJjZXMg
+PDwKL0ZvbnQgMSAwIFIgL1Byb2NTZXQgWyAvUERGIC9UZXh0IC9JbWFnZUIgL0ltYWdlQyAvSW1h
+Z2VJIF0KPj4gL1JvdGF0ZSAwIC9UcmFucyA8PAoKPj4gCiAgL1R5cGUgL1BhZ2UKPj4KZW5kb2Jq
+CjUgMCBvYmoKPDwKL1BhZ2VNb2RlIC9Vc2VOb25lIC9QYWdlcyA3IDAgUiAvVHlwZSAvQ2F0YWxv
+Zwo+PgplbmRvYmoKNiAwIG9iago8PAovQXV0aG9yIChhbm9ueW1vdXMpIC9DcmVhdGlvbkRhdGUg
+KEQ6MjAyNjEyMzAyMTA4NTcrMDUnMDAnKSAvQ3JlYXRvciAoYW5vbnltb3VzKSAvS2V5d29yZHMg
+KCkgL01vZERhdGUgKEQ6MjAyNjEyMzAyMTA4NTcrMDUnMDAnKSAvUHJvZHVjZXIgKFJlcG9ydExh
+YiBQREYgTGlicmFyeSAtIFwob3BlbnNvdXJjZVwpKSAKICAvU3ViamVjdCAodW5zcGVjaWZpZWQp
+IC9UaXRsZSAodW50aXRsZWQpIC9UcmFwcGVkIC9GYWxzZQo+PgplbmRvYmoKNyAwIG9iago8PAov
+Q291bnQgMSAvS2lkcyBbIDQgMCBSIF0gL1R5cGUgL1BhZ2VzCj4+CmVuZG9iago4IDAgb2JqCjw8
+Ci9GaWx0ZXIgWyAvQVNDSUk4NURlY29kZSAvRmxhdGVEZWNvZGUgXSAvTGVuZ3RoIDM0OQo+Pgpz
+dHJlYW0KR2F0bmA1dGYqTCheQXBxSWA2WmgiTFtLV1stSzwvJ2I/aUIkXSkjW0NmPzJFQTdWW2RJ
+ckZfL20nJyxrLGluRzhUJ21zWTVyOVE6Xi9ZUiUnKSlQMU0nM2ZMSDpLLE9YUT04Z2B1IXEiNm1W
+O0EsS0xZbChcLjMoJ1xIIyRmOjJHcz5YM2EpaFldYS0oUyFkPVEmXFw/RDY4NUA+a08pIzJXMnVq
+KVBwQyswXG9GdDBxPEg3bTZkS2g9YFAjQjRgJW8kUi1sW2lIRVk+KCJJR2Y5clhjPF1oVUcidEN0
+NFRPKyw7I09yTC9hIml0OVZGZVckUGVvKTRpJkpLLTBRXFVcbTAoYTxSIkJ0UF5VYSkhTk9kVVEu
+S1dhJUouWlgqSi08dUJzKCtkQWZTUjgzPE86VEFWNUszSWAvJiQ8OGBfZXI1RWVTWUUtZlBPI2lG
+Q28lViRRVVt1W2Z+PmVuZHN0cmVhbQplbmRvYmoKeHJlZgowIDkKMDAwMDAwMDAwMCA2NTUzNSBm
+IAowMDAwMDAwMDYxIDAwMDAwIG4gCjAwMDAwMDAxMDIgMDAwMDAgbiAKMDAwMDAwMDIwOSAwMDAw
+MCBuIAowMDAwMDAwMzIxIDAwMDAwIG4gCjAwMDAwMDA1MTQgMDAwMDAgbiAKMDAwMDAwMDU4MiAw
+MDAwMCBuIAowMDAwMDAwODQzIDAwMDAwIG4gCjAwMDAwMDA5MDIgMDAwMDAgbiAKdHJhaWxlcgo8
+PAovSUQgCls8NDNhNGE1MTBiMDVjN2VlMzU5ZGM3NTllMzk2YWIyNjE+PDQzYTRhNTEwYjA1Yzdl
+ZTM1OWRjNzU5ZTM5NmFiMjYxPl0KJSBSZXBvcnRMYWIgZ2VuZXJhdGVkIFBERiBkb2N1bWVudCAt
+LSBkaWdlc3QgKG9wZW5zb3VyY2UpCgovSW5mbyA2IDAgUgovUm9vdCA1IDAgUgovU2l6ZSA5Cj4+
+CnN0YXJ0eHJlZgoxMzQxCiUlRU9GCg==
+
+--===============6518824997347670998==--
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Ines Lindqvist <ines.lindqvist@pinecrestmail.example>
+To: grant@bluestemtitle.example, maya@northgateagents.example
+Subject: RE: File opened: 7366 Alder Ct
+Date: Sun, 08 Nov 2026 10:59:44 +0000
+Message-ID: <T067.3@corpus.firstseen.example>
+Authentication-Results: mx.bluestemtitle.example; spf=pass
+ smtp.mailfrom=pinecrestmail.example; dkim=pass
+ header.d=pinecrestmail.example; dmarc=pass header.from=pinecrestmail.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Thanks. I'll bring my ID to the signing on the 18th.
+
+Ines
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Ines Lindqvist <ines.lindqvist@pinecrestmail.example>
+To: grant@bluestemtitle.example, maya@northgateagents.example
+Subject: RE: Closing confirmed: 7366 Alder Ct
+Date: Sun, 08 Nov 2026 19:48:00 +0000
+Message-ID: <T067.4@corpus.firstseen.example>
+Authentication-Results: mx.bluestemtitle.example; spf=pass
+ smtp.mailfrom=pinecrestmail.example; dkim=pass
+ header.d=pinecrestmail.example; dmarc=pass header.from=pinecrestmail.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Can you call me before the proceeds go out? I have a question about where the=
+y're going.
+
+Ines Lindqvist
+Cell: 346-555-0108
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Grant Castellanos <grant@bluestemtitle.example>
+To: ines.lindqvist@pinecrestmail.example, maya@northgateagents.example
+Subject: Closing confirmed: 7366 Alder Ct
+Date: Mon, 09 Nov 2026 14:50:34 +0000
+Message-ID: <T067.5@corpus.firstseen.example>
+Authentication-Results: mx.bluestemtitle.example; spf=pass
+ smtp.mailfrom=bluestemtitle.example; dkim=pass
+ header.d=bluestemtitle.example; dmarc=pass header.from=bluestemtitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Everyone, closing is confirmed. Proceeds go out to the accounts on file after=
+ recording.
+
+Grant Castellanos
+Escrow Officer, Bluestem Title Group
+Main office (713) 555-0172
+

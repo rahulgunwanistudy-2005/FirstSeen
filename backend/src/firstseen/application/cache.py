@@ -13,6 +13,7 @@ from firstseen.application.ports import (
     DecisionRequest,
     Extraction,
     Extractor,
+    ModelUnavailableError,
     Transcription,
     Usage,
 )
@@ -91,8 +92,8 @@ def _usage_from(d: dict[str, object], cached: bool) -> Usage:
     )
 
 
-class CacheMissError(LookupError):
-    """Raised in replay-only mode when a model answer was never recorded."""
+class CacheMissError(ModelUnavailableError):
+    """Replay-only mode and the model answer was never recorded."""
 
 
 class CachedExtractor:

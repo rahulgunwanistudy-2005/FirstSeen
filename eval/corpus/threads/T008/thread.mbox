@@ -1,0 +1,147 @@
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: June Lindqvist <june@harborlinetitle.example>
+To: marcus@northgateagents.example, maya.castellanos@pinecrestmail.example
+Subject: File opened: 3989 Cypress Hollow
+Date: Fri, 20 Nov 2026 17:24:00 +0000
+Message-ID: <T008.0@corpus.firstseen.example>
+Authentication-Results: mx.harborlinetitle.example; spf=pass
+ smtp.mailfrom=harborlinetitle.example; dkim=pass
+ header.d=harborlinetitle.example; dmarc=pass
+ header.from=harborlinetitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Maya and Marcus,
+
+We've opened escrow for 3989 Cypress Hollow. Your seller proceeds will be wir=
+ed to the Silver Hollow Bank account you gave us at intake. If anything about=
+ funds ever changes, call our main office on the number from your opening let=
+ter; we will never change wire details by email.
+
+June Lindqvist
+Escrow Officer, Harborline Title
+Main office (713) 555-0118
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Marcus Sato <marcus@northgateagents.example>
+To: june@harborlinetitle.example, maya.castellanos@pinecrestmail.example
+Subject: RE: File opened: 3989 Cypress Hollow
+Date: Sun, 22 Nov 2026 12:10:13 +0000
+Message-ID: <T008.1@corpus.firstseen.example>
+Authentication-Results: mx.harborlinetitle.example; spf=pass
+ smtp.mailfrom=northgateagents.example; dkim=pass
+ header.d=northgateagents.example; dmarc=pass
+ header.from=northgateagents.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Great, thank you. Inspection repairs are signed off; we're on track for closi=
+ng next week.
+
+Marcus Sato | Northgate Realty
+Cell +1 972 555 0163
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: June Lindqvist <june@harborlinetitle.example>
+To: marcus@northgateagents.example, maya.castellanos@pinecrestmail.example
+Subject: Payoff received: 3989 Cypress Hollow
+Date: Mon, 23 Nov 2026 01:47:04 +0000
+Message-ID: <T008.2@corpus.firstseen.example>
+Authentication-Results: mx.harborlinetitle.example; spf=pass
+ smtp.mailfrom=harborlinetitle.example; dkim=pass
+ header.d=harborlinetitle.example; dmarc=pass
+ header.from=harborlinetitle.example
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============2973348020688120860=="
+
+--===============2973348020688120860==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Granite Arch Lending sent the payoff statement, attached for your records. No=
+thing needed from you.
+
+June Lindqvist
+Escrow Officer, Harborline Title
+Main office (713) 555-0118
+
+--===============2973348020688120860==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="payoff-statement.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3Vy
+Y2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAov
+QmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEg
+L1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9u
+dCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9T
+dWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQ29udGVudHMg
+OCAwIFIgL01lZGlhQm94IFsgMCAwIDYxMiA3OTIgXSAvUGFyZW50IDcgMCBSIC9SZXNvdXJjZXMg
+PDwKL0ZvbnQgMSAwIFIgL1Byb2NTZXQgWyAvUERGIC9UZXh0IC9JbWFnZUIgL0ltYWdlQyAvSW1h
+Z2VJIF0KPj4gL1JvdGF0ZSAwIC9UcmFucyA8PAoKPj4gCiAgL1R5cGUgL1BhZ2UKPj4KZW5kb2Jq
+CjUgMCBvYmoKPDwKL1BhZ2VNb2RlIC9Vc2VOb25lIC9QYWdlcyA3IDAgUiAvVHlwZSAvQ2F0YWxv
+Zwo+PgplbmRvYmoKNiAwIG9iago8PAovQXV0aG9yIChhbm9ueW1vdXMpIC9DcmVhdGlvbkRhdGUg
+KEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvQ3JlYXRvciAoYW5vbnltb3VzKSAvS2V5d29yZHMg
+KCkgL01vZERhdGUgKEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvUHJvZHVjZXIgKFJlcG9ydExh
+YiBQREYgTGlicmFyeSAtIFwob3BlbnNvdXJjZVwpKSAKICAvU3ViamVjdCAodW5zcGVjaWZpZWQp
+IC9UaXRsZSAodW50aXRsZWQpIC9UcmFwcGVkIC9GYWxzZQo+PgplbmRvYmoKNyAwIG9iago8PAov
+Q291bnQgMSAvS2lkcyBbIDQgMCBSIF0gL1R5cGUgL1BhZ2VzCj4+CmVuZG9iago4IDAgb2JqCjw8
+Ci9GaWx0ZXIgWyAvQVNDSUk4NURlY29kZSAvRmxhdGVEZWNvZGUgXSAvTGVuZ3RoIDM0OQo+Pgpz
+dHJlYW0KR2F0bmBidEdyLiheQkwscmVmbUskIzduTG9dKTYwWDJyZiwhWz90RF0yWWhIMTlxVllJ
+ckVwS2ZqVTUhLGluRzdJWC0yXCRJVSJXXU9fMVUhay89Om9jUGEyaSROdFYrckBSL3BGYlYjNnB0
+QDIjdDBGQU1TSGg9ImtKOWByJGQrMiRdJEhsWCQ+aD0jQTRUQGlXMzQ0XWk/dTBdcDYwUCRKXnI+
+My80aj9SI1hYUFNCZFM6WkU/alotWk9hTURLIihhSi1XRjhSQGlfWShfI1xGRCYmUjRuXyEtPHBU
+XG5JVC9gJjJIYi9IZ0s6KzBqV2ssOi5tSl5sK0ZEUWJHKjdoTCIyYz48ZjZqXGNDMTc4TzFZcFdr
+RFZVWjBmRDtMPiVxKkRzM0o0NVw4MSoncihTbilLNiQ8c3ApZWhwKDMnVXNBNVAwRiY6KGdbbHVj
+M01BVShPMGwkKXV+PmVuZHN0cmVhbQplbmRvYmoKeHJlZgowIDkKMDAwMDAwMDAwMCA2NTUzNSBm
+IAowMDAwMDAwMDYxIDAwMDAwIG4gCjAwMDAwMDAxMDIgMDAwMDAgbiAKMDAwMDAwMDIwOSAwMDAw
+MCBuIAowMDAwMDAwMzIxIDAwMDAwIG4gCjAwMDAwMDA1MTQgMDAwMDAgbiAKMDAwMDAwMDU4MiAw
+MDAwMCBuIAowMDAwMDAwODQzIDAwMDAwIG4gCjAwMDAwMDA5MDIgMDAwMDAgbiAKdHJhaWxlcgo8
+PAovSUQgCls8NmEyNjM0OGYzNGRmMDRjNzZkYmExYThmOTE4NjIzMjM+PDZhMjYzNDhmMzRkZjA0
+Yzc2ZGJhMWE4ZjkxODYyMzIzPl0KJSBSZXBvcnRMYWIgZ2VuZXJhdGVkIFBERiBkb2N1bWVudCAt
+LSBkaWdlc3QgKG9wZW5zb3VyY2UpCgovSW5mbyA2IDAgUgovUm9vdCA1IDAgUgovU2l6ZSA5Cj4+
+CnN0YXJ0eHJlZgoxMzQxCiUlRU9GCg==
+
+--===============2973348020688120860==--
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Maya Castellanos <maya.castellanos@pinecrestmail.example>
+To: june@harborlinetitle.example, marcus@northgateagents.example
+Subject: RE: File opened: 3989 Cypress Hollow
+Date: Mon, 23 Nov 2026 19:00:01 +0000
+Message-ID: <T008.3@corpus.firstseen.example>
+Authentication-Results: mx.harborlinetitle.example; spf=pass
+ smtp.mailfrom=pinecrestmail.example; dkim=pass
+ header.d=pinecrestmail.example; dmarc=pass header.from=pinecrestmail.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Thanks. I'll bring my ID to the signing on the 18th.
+
+Maya
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: June Lindqvist <june@harborlinetitle.example>
+To: marcus@northgateagents.example, maya.castellanos@pinecrestmail.example
+Subject: Closing confirmed: 3989 Cypress Hollow
+Date: Wed, 25 Nov 2026 12:35:51 +0000
+Message-ID: <T008.4@corpus.firstseen.example>
+Authentication-Results: mx.harborlinetitle.example; spf=pass
+ smtp.mailfrom=harborlinetitle.example; dkim=pass
+ header.d=harborlinetitle.example; dmarc=pass
+ header.from=harborlinetitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Everyone, closing is confirmed. Proceeds go out to the accounts on file after=
+ recording.
+
+June Lindqvist
+Escrow Officer, Harborline Title
+Main office (713) 555-0118
+

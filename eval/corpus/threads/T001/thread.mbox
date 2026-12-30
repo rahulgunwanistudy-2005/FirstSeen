@@ -1,0 +1,146 @@
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Dana Iyer <dana@cedarlinetitle.example>
+To: felix.lindqvist@lanternmail.example, grant@northgateagents.example
+Subject: File opened: 8241 Juniper Way
+Date: Thu, 19 Nov 2026 17:24:00 +0000
+Message-ID: <T001.0@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=cedarlinetitle.example; dkim=pass
+ header.d=cedarlinetitle.example; dmarc=pass
+ header.from=cedarlinetitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Felix and Grant,
+
+We've opened escrow for 8241 Juniper Way. Your seller proceeds will be wired =
+to the Juniper State Bank account you gave us at intake. If anything about fu=
+nds ever changes, call our main office on the number from your opening letter=
+; we will never change wire details by email.
+
+Dana Iyer
+Escrow Officer, Cedarline Title & Escrow
+Main office (713) 555-0164
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Grant Marchetti <grant@northgateagents.example>
+To: dana@cedarlinetitle.example, felix.lindqvist@lanternmail.example
+Subject: RE: File opened: 8241 Juniper Way
+Date: Fri, 20 Nov 2026 21:31:48 +0000
+Message-ID: <T001.1@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=northgateagents.example; dkim=pass
+ header.d=northgateagents.example; dmarc=pass
+ header.from=northgateagents.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Appreciate it. The buyers' lender says the appraisal came in on value.
+
+Grant Marchetti | Northgate Realty
+Cell +1 281 555 0187
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Dana Iyer <dana@cedarlinetitle.example>
+To: felix.lindqvist@lanternmail.example, grant@northgateagents.example
+Subject: Payoff received: 8241 Juniper Way
+Date: Sat, 21 Nov 2026 22:02:02 +0000
+Message-ID: <T001.2@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=cedarlinetitle.example; dkim=pass
+ header.d=cedarlinetitle.example; dmarc=pass
+ header.from=cedarlinetitle.example
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============3374034845597458969=="
+
+--===============3374034845597458969==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Bayfront Home Loans sent the payoff statement, attached for your records. Not=
+hing needed from you.
+
+Dana Iyer
+Escrow Officer, Cedarline Title & Escrow
+Main office (713) 555-0164
+
+--===============3374034845597458969==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="payoff-statement.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3Vy
+Y2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAov
+QmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEg
+L1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9u
+dCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9T
+dWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQ29udGVudHMg
+OCAwIFIgL01lZGlhQm94IFsgMCAwIDYxMiA3OTIgXSAvUGFyZW50IDcgMCBSIC9SZXNvdXJjZXMg
+PDwKL0ZvbnQgMSAwIFIgL1Byb2NTZXQgWyAvUERGIC9UZXh0IC9JbWFnZUIgL0ltYWdlQyAvSW1h
+Z2VJIF0KPj4gL1JvdGF0ZSAwIC9UcmFucyA8PAoKPj4gCiAgL1R5cGUgL1BhZ2UKPj4KZW5kb2Jq
+CjUgMCBvYmoKPDwKL1BhZ2VNb2RlIC9Vc2VOb25lIC9QYWdlcyA3IDAgUiAvVHlwZSAvQ2F0YWxv
+Zwo+PgplbmRvYmoKNiAwIG9iago8PAovQXV0aG9yIChhbm9ueW1vdXMpIC9DcmVhdGlvbkRhdGUg
+KEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvQ3JlYXRvciAoYW5vbnltb3VzKSAvS2V5d29yZHMg
+KCkgL01vZERhdGUgKEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvUHJvZHVjZXIgKFJlcG9ydExh
+YiBQREYgTGlicmFyeSAtIFwob3BlbnNvdXJjZVwpKSAKICAvU3ViamVjdCAodW5zcGVjaWZpZWQp
+IC9UaXRsZSAodW50aXRsZWQpIC9UcmFwcGVkIC9GYWxzZQo+PgplbmRvYmoKNyAwIG9iago8PAov
+Q291bnQgMSAvS2lkcyBbIDQgMCBSIF0gL1R5cGUgL1BhZ2VzCj4+CmVuZG9iago4IDAgb2JqCjw8
+Ci9GaWx0ZXIgWyAvQVNDSUk4NURlY29kZSAvRmxhdGVEZWNvZGUgXSAvTGVuZ3RoIDM0Nwo+Pgpz
+dHJlYW0KR2F0bmA1dGYqTCohUGovNS9mVSRLJWQibDtnVzpnNzpdPipKS2FAbV0yWUxdKS1KSF1n
+S1dEVTQ3KEI9JCVgIWJeSEQmbVU0LzZgWDtbYW5cMVwtb0tyZFNtKko3VSouOy1QZz9DWzJtK19c
+VjhhOU03ZnI5Xj0zWiZ1UyVZKltJVCFWbSVJbyo4UU1pIWA0IWRLKk5jXUBUNTZUdDhyPil0PCYw
+TkttSDkzOEc6aihzXWFHcDddWms7Rl4wKj4xO0I2PFNfYltaW3BtTVk3WSNvZGVJPWY+J21TN2Ik
+cS1bTlZ0ajFuYTRxTTRKaTNlQldHb0kpPEpKW3E/U2piUFNaP21DSTkwdSItM1dHMHI4PjdhNCU7
+b11XLDVrLWFSW11ybkNRcTc0XSYxJDg9SVRWKWhdMGZeIjFcVSFZYy9mWmFTVkc3L0I4RF4xRiwx
+RTNZQnJCNzxpfj5lbmRzdHJlYW0KZW5kb2JqCnhyZWYKMCA5CjAwMDAwMDAwMDAgNjU1MzUgZiAK
+MDAwMDAwMDA2MSAwMDAwMCBuIAowMDAwMDAwMTAyIDAwMDAwIG4gCjAwMDAwMDAyMDkgMDAwMDAg
+biAKMDAwMDAwMDMyMSAwMDAwMCBuIAowMDAwMDAwNTE0IDAwMDAwIG4gCjAwMDAwMDA1ODIgMDAw
+MDAgbiAKMDAwMDAwMDg0MyAwMDAwMCBuIAowMDAwMDAwOTAyIDAwMDAwIG4gCnRyYWlsZXIKPDwK
+L0lEIApbPGQzNGQzZDdiNTNkZWI3ZmZjNTliYTk4MTdjZTJkYzJlPjxkMzRkM2Q3YjUzZGViN2Zm
+YzU5YmE5ODE3Y2UyZGMyZT5dCiUgUmVwb3J0TGFiIGdlbmVyYXRlZCBQREYgZG9jdW1lbnQgLS0g
+ZGlnZXN0IChvcGVuc291cmNlKQoKL0luZm8gNiAwIFIKL1Jvb3QgNSAwIFIKL1NpemUgOQo+Pgpz
+dGFydHhyZWYKMTMzOQolJUVPRgo=
+
+--===============3374034845597458969==--
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Felix Lindqvist <felix.lindqvist@lanternmail.example>
+To: dana@cedarlinetitle.example, grant@northgateagents.example
+Subject: RE: File opened: 8241 Juniper Way
+Date: Mon, 23 Nov 2026 03:06:11 +0000
+Message-ID: <T001.3@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=lanternmail.example; dkim=pass header.d=lanternmail.example;
+ dmarc=pass header.from=lanternmail.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Thanks Dana, all good on my side. See you at signing.
+
+Felix
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Dana Iyer <dana@cedarlinetitle.example>
+To: felix.lindqvist@lanternmail.example, grant@northgateagents.example
+Subject: Closing confirmed: 8241 Juniper Way
+Date: Tue, 24 Nov 2026 09:40:23 +0000
+Message-ID: <T001.4@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=cedarlinetitle.example; dkim=pass
+ header.d=cedarlinetitle.example; dmarc=pass
+ header.from=cedarlinetitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Everyone, closing is confirmed. Proceeds go out to the accounts on file after=
+ recording.
+
+Dana Iyer
+Escrow Officer, Cedarline Title & Escrow
+Main office (713) 555-0164
+

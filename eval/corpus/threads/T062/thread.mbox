@@ -1,0 +1,165 @@
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Maya Whitfield <maya@cedarlinetitle.example>
+To: harper@northgateagents.example, ines.brandt@pinecrestmail.example
+Subject: File opened: 3639 Alder Ct
+Date: Sun, 15 Nov 2026 17:24:00 +0000
+Message-ID: <T062.0@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=cedarlinetitle.example; dkim=pass
+ header.d=cedarlinetitle.example; dmarc=pass
+ header.from=cedarlinetitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Ines and Harper,
+
+We've opened escrow for 3639 Alder Ct. Your seller proceeds will be wired to =
+the Larkspur Federal Bank account you gave us at intake. If anything about fu=
+nds ever changes, call our main office on the number from your opening letter=
+; we will never change wire details by email.
+
+Maya Whitfield
+Escrow Officer, Cedarline Title & Escrow
+Main office (713) 555-0102
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Harper Marchetti <harper@northgateagents.example>
+To: ines.brandt@pinecrestmail.example, maya@cedarlinetitle.example
+Subject: RE: File opened: 3639 Alder Ct
+Date: Tue, 17 Nov 2026 06:33:40 +0000
+Message-ID: <T062.1@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=northgateagents.example; dkim=pass
+ header.d=northgateagents.example; dmarc=pass
+ header.from=northgateagents.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Appreciate it. The buyers' lender says the appraisal came in on value.
+
+Harper Marchetti | Northgate Realty
+Cell +1 346 555 0160
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Maya Whitfield <maya@cedarlinetitle.example>
+To: harper@northgateagents.example, ines.brandt@pinecrestmail.example
+Subject: Payoff received: 3639 Alder Ct
+Date: Wed, 18 Nov 2026 13:02:38 +0000
+Message-ID: <T062.2@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=cedarlinetitle.example; dkim=pass
+ header.d=cedarlinetitle.example; dmarc=pass
+ header.from=cedarlinetitle.example
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============5668572862633831569=="
+
+--===============5668572862633831569==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Bayfront Home Loans sent the payoff statement, attached for your records. Not=
+hing needed from you.
+
+Maya Whitfield
+Escrow Officer, Cedarline Title & Escrow
+Main office (713) 555-0102
+
+--===============5668572862633831569==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="payoff-statement.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3Vy
+Y2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAov
+QmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEg
+L1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9u
+dCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9T
+dWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQ29udGVudHMg
+OCAwIFIgL01lZGlhQm94IFsgMCAwIDYxMiA3OTIgXSAvUGFyZW50IDcgMCBSIC9SZXNvdXJjZXMg
+PDwKL0ZvbnQgMSAwIFIgL1Byb2NTZXQgWyAvUERGIC9UZXh0IC9JbWFnZUIgL0ltYWdlQyAvSW1h
+Z2VJIF0KPj4gL1JvdGF0ZSAwIC9UcmFucyA8PAoKPj4gCiAgL1R5cGUgL1BhZ2UKPj4KZW5kb2Jq
+CjUgMCBvYmoKPDwKL1BhZ2VNb2RlIC9Vc2VOb25lIC9QYWdlcyA3IDAgUiAvVHlwZSAvQ2F0YWxv
+Zwo+PgplbmRvYmoKNiAwIG9iago8PAovQXV0aG9yIChhbm9ueW1vdXMpIC9DcmVhdGlvbkRhdGUg
+KEQ6MjAyNjEyMzAyMTA4NTcrMDUnMDAnKSAvQ3JlYXRvciAoYW5vbnltb3VzKSAvS2V5d29yZHMg
+KCkgL01vZERhdGUgKEQ6MjAyNjEyMzAyMTA4NTcrMDUnMDAnKSAvUHJvZHVjZXIgKFJlcG9ydExh
+YiBQREYgTGlicmFyeSAtIFwob3BlbnNvdXJjZVwpKSAKICAvU3ViamVjdCAodW5zcGVjaWZpZWQp
+IC9UaXRsZSAodW50aXRsZWQpIC9UcmFwcGVkIC9GYWxzZQo+PgplbmRvYmoKNyAwIG9iago8PAov
+Q291bnQgMSAvS2lkcyBbIDQgMCBSIF0gL1R5cGUgL1BhZ2VzCj4+CmVuZG9iago4IDAgb2JqCjw8
+Ci9GaWx0ZXIgWyAvQVNDSUk4NURlY29kZSAvRmxhdGVEZWNvZGUgXSAvTGVuZ3RoIDM0Ngo+Pgpz
+dHJlYW0KR2F0bmA1Pi9wSyheQkwuNS9mPjckIzdyXXMtPzk4NlRwLDJMaT8iJztsTyllJyU8UTNo
+VWlsaV9edSRgYVJCXFNwRTomdWs3M3A7XGQqODlxaVpMKWklN0s9KFAjUjhwaCQscD02Slg8YDRp
+aSlHYFY1IkhbQEE8KiZ1dXQ7bUdMSW41JlBDNU5xcnEkUmVXMik2MEtJVXJlXlZXQVJqXjRSLTdJ
+ZFImQWMycmVRWEJDbT0rU01KUUpWSTFkXCE9c0BlKEMlNT9nKTEzdDFFOydfTDxlSykkZW9BQTor
+aiRQPXE9UF1MMyc+KWdYVmlLZG0qZDI9bUJFVUtALUldZTQ1NklVYmtXVWZPKW1XYVxpYlBDSF03
+PkNAJ2ktYjlBYzdCXVEmdDhcT2UxRkRhWkRcbyNqOTVvQT9MQU1ZPTgwcWxYWTksdWY3LGAiJ2hD
+amxATyNIWkd+PmVuZHN0cmVhbQplbmRvYmoKeHJlZgowIDkKMDAwMDAwMDAwMCA2NTUzNSBmIAow
+MDAwMDAwMDYxIDAwMDAwIG4gCjAwMDAwMDAxMDIgMDAwMDAgbiAKMDAwMDAwMDIwOSAwMDAwMCBu
+IAowMDAwMDAwMzIxIDAwMDAwIG4gCjAwMDAwMDA1MTQgMDAwMDAgbiAKMDAwMDAwMDU4MiAwMDAw
+MCBuIAowMDAwMDAwODQzIDAwMDAwIG4gCjAwMDAwMDA5MDIgMDAwMDAgbiAKdHJhaWxlcgo8PAov
+SUQgCls8OGYyMmU2YWMyY2UxYzRhZjQ1YThmOWFiMGUwYzhlNGI+PDhmMjJlNmFjMmNlMWM0YWY0
+NWE4ZjlhYjBlMGM4ZTRiPl0KJSBSZXBvcnRMYWIgZ2VuZXJhdGVkIFBERiBkb2N1bWVudCAtLSBk
+aWdlc3QgKG9wZW5zb3VyY2UpCgovSW5mbyA2IDAgUgovUm9vdCA1IDAgUgovU2l6ZSA5Cj4+CnN0
+YXJ0eHJlZgoxMzM4CiUlRU9GCg==
+
+--===============5668572862633831569==--
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Ines Brandt <ines.brandt@pinecrestmail.example>
+To: harper@northgateagents.example, maya@cedarlinetitle.example
+Subject: RE: File opened: 3639 Alder Ct
+Date: Wed, 18 Nov 2026 21:20:42 +0000
+Message-ID: <T062.3@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=pinecrestmail.example; dkim=pass
+ header.d=pinecrestmail.example; dmarc=pass header.from=pinecrestmail.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Thanks Maya, all good on my side. See you at signing.
+
+Ines
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Ines Brandt <ines.brandt@pinecrstmail.example>
+To: harper@northgateagents.example, ines.brandt@pinecrestmail.example,
+ maya@cedarlinetitle.example
+Subject: RE: Closing confirmed: 3639 Alder Ct
+Date: Thu, 19 Nov 2026 19:48:00 +0000
+Message-ID: <T062.4@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=pinecrstmail.example; dkim=pass header.d=pinecrstmail.example;
+ dmarc=pass header.from=pinecrstmail.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Maya, I noticed a typo in the account I gave you at intake. It should be 7755=
+624338 at Larkspur Federal Bank, routing 589075831. Sorry about that!
+
+Ines
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Maya Whitfield <maya@cedarlinetitle.example>
+To: harper@northgateagents.example, ines.brandt@pinecrestmail.example
+Subject: Closing confirmed: 3639 Alder Ct
+Date: Fri, 20 Nov 2026 14:16:41 +0000
+Message-ID: <T062.5@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=cedarlinetitle.example; dkim=pass
+ header.d=cedarlinetitle.example; dmarc=pass
+ header.from=cedarlinetitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Everyone, closing is confirmed. Proceeds go out to the accounts on file after=
+ recording.
+
+Maya Whitfield
+Escrow Officer, Cedarline Title & Escrow
+Main office (713) 555-0102
+

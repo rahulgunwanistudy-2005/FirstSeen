@@ -1,0 +1,71 @@
+{
+  "file_id": "T055",
+  "property_address": "784 Saltgrass St",
+  "opened_at": "2026-11-06T15:00:00+00:00",
+  "officer": "owen@harborlinetitle.example",
+  "internal_domains": [
+    "harborlinetitle.example"
+  ],
+  "known_domains": [
+    "meadowmail.example",
+    "northgateagents.example",
+    "granitearch.example"
+  ],
+  "anchors": [
+    {
+      "kind": "phone",
+      "value": "(713) 555-0100",
+      "party": "title_company",
+      "party_name": "Harborline Title"
+    },
+    {
+      "kind": "phone",
+      "value": "(281) 555-0125",
+      "party": "seller",
+      "party_name": "Grant Abernathy"
+    },
+    {
+      "kind": "account_number",
+      "value": "172200045348",
+      "party": "seller",
+      "party_name": "Grant Abernathy"
+    },
+    {
+      "kind": "routing_number",
+      "value": "521578215",
+      "party": "seller",
+      "party_name": "Grant Abernathy"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Grant Abernathy",
+      "party": "seller",
+      "party_name": "Grant Abernathy"
+    },
+    {
+      "kind": "phone",
+      "value": "(281) 555-0184",
+      "party": "lender",
+      "party_name": "Granite Arch Lending"
+    },
+    {
+      "kind": "account_number",
+      "value": "74698021",
+      "party": "lender",
+      "party_name": "Granite Arch Lending"
+    },
+    {
+      "kind": "routing_number",
+      "value": "571251249",
+      "party": "lender",
+      "party_name": "Granite Arch Lending"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Granite Arch Lending",
+      "party": "lender",
+      "party_name": "Granite Arch Lending"
+    }
+  ],
+  "verifications": []
+}

@@ -1,0 +1,65 @@
+{
+  "file_id": "26-0447",
+  "property_address": "21 Bramble Ave, Webster TX",
+  "opened_at": "2026-12-06T15:00:00+00:00",
+  "officer": "maya@cedarlinetitle.example",
+  "internal_domains": [
+    "cedarlinetitle.example"
+  ],
+  "known_domains": [
+    "pinecrestmail.example",
+    "northgateagents.example",
+    "bayfronthomeloans.example"
+  ],
+  "anchors": [
+    {
+      "kind": "phone",
+      "value": "(713) 555-0142",
+      "party": "title_company",
+      "party_name": "Cedarline Title & Escrow"
+    },
+    {
+      "kind": "phone",
+      "value": "(346) 555-0172",
+      "party": "seller",
+      "party_name": "Nora Fairbanks"
+    },
+    {
+      "kind": "account_number",
+      "value": "300417726611",
+      "party": "seller",
+      "party_name": "Nora Fairbanks"
+    },
+    {
+      "kind": "routing_number",
+      "value": "520000014",
+      "party": "seller",
+      "party_name": "Nora Fairbanks"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Nora Fairbanks",
+      "party": "seller",
+      "party_name": "Nora Fairbanks"
+    },
+    {
+      "kind": "phone",
+      "value": "(281) 555-0177",
+      "party": "lender",
+      "party_name": "Bayfront Home Loans"
+    },
+    {
+      "kind": "account_number",
+      "value": "43120988",
+      "party": "lender",
+      "party_name": "Bayfront Home Loans"
+    },
+    {
+      "kind": "routing_number",
+      "value": "540000007",
+      "party": "lender",
+      "party_name": "Bayfront Home Loans"
+    }
+  ],
+  "verifications": []
+}

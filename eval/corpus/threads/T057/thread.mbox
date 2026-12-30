@@ -1,0 +1,164 @@
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Wes Holloway <wes@cedarlinetitle.example>
+To: priya.marchetti@meadowmail.example, tobias@tidewaterpg.example
+Subject: File opened: 8085 Bramble Ave
+Date: Wed, 18 Nov 2026 17:24:00 +0000
+Message-ID: <T057.0@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=cedarlinetitle.example; dkim=pass
+ header.d=cedarlinetitle.example; dmarc=pass
+ header.from=cedarlinetitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Priya and Tobias,
+
+We've opened escrow for 8085 Bramble Ave. Your seller proceeds will be wired =
+to the Silver Hollow Bank account you gave us at intake. If anything about fu=
+nds ever changes, call our main office on the number from your opening letter=
+; we will never change wire details by email.
+
+Wes Holloway
+Escrow Officer, Cedarline Title & Escrow
+Main office (713) 555-0122
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Tobias Fairbanks <tobias@tidewaterpg.example>
+To: priya.marchetti@meadowmail.example, wes@cedarlinetitle.example
+Subject: RE: File opened: 8085 Bramble Ave
+Date: Fri, 20 Nov 2026 07:57:20 +0000
+Message-ID: <T057.1@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=tidewaterpg.example; dkim=pass header.d=tidewaterpg.example;
+ dmarc=pass header.from=tidewaterpg.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Great, thank you. Inspection repairs are signed off; we're on track for closi=
+ng next week.
+
+Tobias Fairbanks | Tidewater Property Group
+Cell +1 469 555 0130
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Wes Holloway <wes@cedarlinetitle.example>
+To: priya.marchetti@meadowmail.example, tobias@tidewaterpg.example
+Subject: Payoff received: 8085 Bramble Ave
+Date: Fri, 20 Nov 2026 18:31:55 +0000
+Message-ID: <T057.2@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=cedarlinetitle.example; dkim=pass
+ header.d=cedarlinetitle.example; dmarc=pass
+ header.from=cedarlinetitle.example
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============3910441794885426166=="
+
+--===============3910441794885426166==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Kestrel Mortgage sent the payoff statement, attached for your records. Nothin=
+g needed from you.
+
+Wes Holloway
+Escrow Officer, Cedarline Title & Escrow
+Main office (713) 555-0122
+
+--===============3910441794885426166==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="payoff-statement.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3Vy
+Y2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAov
+QmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEg
+L1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9u
+dCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9T
+dWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQ29udGVudHMg
+OCAwIFIgL01lZGlhQm94IFsgMCAwIDYxMiA3OTIgXSAvUGFyZW50IDcgMCBSIC9SZXNvdXJjZXMg
+PDwKL0ZvbnQgMSAwIFIgL1Byb2NTZXQgWyAvUERGIC9UZXh0IC9JbWFnZUIgL0ltYWdlQyAvSW1h
+Z2VJIF0KPj4gL1JvdGF0ZSAwIC9UcmFucyA8PAoKPj4gCiAgL1R5cGUgL1BhZ2UKPj4KZW5kb2Jq
+CjUgMCBvYmoKPDwKL1BhZ2VNb2RlIC9Vc2VOb25lIC9QYWdlcyA3IDAgUiAvVHlwZSAvQ2F0YWxv
+Zwo+PgplbmRvYmoKNiAwIG9iago8PAovQXV0aG9yIChhbm9ueW1vdXMpIC9DcmVhdGlvbkRhdGUg
+KEQ6MjAyNjEyMzAyMTA4NTcrMDUnMDAnKSAvQ3JlYXRvciAoYW5vbnltb3VzKSAvS2V5d29yZHMg
+KCkgL01vZERhdGUgKEQ6MjAyNjEyMzAyMTA4NTcrMDUnMDAnKSAvUHJvZHVjZXIgKFJlcG9ydExh
+YiBQREYgTGlicmFyeSAtIFwob3BlbnNvdXJjZVwpKSAKICAvU3ViamVjdCAodW5zcGVjaWZpZWQp
+IC9UaXRsZSAodW50aXRsZWQpIC9UcmFwcGVkIC9GYWxzZQo+PgplbmRvYmoKNyAwIG9iago8PAov
+Q291bnQgMSAvS2lkcyBbIDQgMCBSIF0gL1R5cGUgL1BhZ2VzCj4+CmVuZG9iago4IDAgb2JqCjw8
+Ci9GaWx0ZXIgWyAvQVNDSUk4NURlY29kZSAvRmxhdGVEZWNvZGUgXSAvTGVuZ3RoIDM1MAo+Pgpz
+dHJlYW0KR2F0bmA0YEExayYtaCdgP2gnLlFXR1FKPEh1NF4uUTluZF45O2lKXThNOCg5RUtHMSVx
+IkxUYzw9Q0ZYLlxBaVluRCo4N0w+X3Uzcy1GMVYubStVVk4nbC0naV5sRFswaU9qXWNnVVNcUSYs
+NEchaVE9YHBbJHFCLidRWz1ST3ItVEMnKyY3cCRgQEYrKWg9OThfY1tTWjUnbmEwNkhdREckKSxz
+RHRURU5LMkhtSGJkRGU8cmZlVDpAWXJuKUIhV15tYSQ1WWBvXTQuU0pvPVIlYFo3L1dqQGotbGBE
+UmU7aCZfWW5xX11AY25mSC0hO0pmJSRoPEAvLF5iNUZuR207bERyaylTRi5INkZYVGpXTDUpLi06
+YWItTEU5TFtDUFQ6S2U/KzZHW3BdLHVQLkFfZVcwSGVDSEssZzIjampaOUg2UmJbXClRNVlDaGhZ
+aiY5TGQ1VFwkWGYpfj5lbmRzdHJlYW0KZW5kb2JqCnhyZWYKMCA5CjAwMDAwMDAwMDAgNjU1MzUg
+ZiAKMDAwMDAwMDA2MSAwMDAwMCBuIAowMDAwMDAwMTAyIDAwMDAwIG4gCjAwMDAwMDAyMDkgMDAw
+MDAgbiAKMDAwMDAwMDMyMSAwMDAwMCBuIAowMDAwMDAwNTE0IDAwMDAwIG4gCjAwMDAwMDA1ODIg
+MDAwMDAgbiAKMDAwMDAwMDg0MyAwMDAwMCBuIAowMDAwMDAwOTAyIDAwMDAwIG4gCnRyYWlsZXIK
+PDwKL0lEIApbPDU5OWVmNmViOTQ3MzA3ZTI3ZDRlYzMwZjAzMjM1OTRmPjw1OTllZjZlYjk0NzMw
+N2UyN2Q0ZWMzMGYwMzIzNTk0Zj5dCiUgUmVwb3J0TGFiIGdlbmVyYXRlZCBQREYgZG9jdW1lbnQg
+LS0gZGlnZXN0IChvcGVuc291cmNlKQoKL0luZm8gNiAwIFIKL1Jvb3QgNSAwIFIKL1NpemUgOQo+
+PgpzdGFydHhyZWYKMTM0MgolJUVPRgo=
+
+--===============3910441794885426166==--
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Priya Marchetti <priya.marchetti@meadowmail.example>
+To: tobias@tidewaterpg.example, wes@cedarlinetitle.example
+Subject: RE: File opened: 8085 Bramble Ave
+Date: Sat, 21 Nov 2026 17:49:34 +0000
+Message-ID: <T057.3@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=meadowmail.example; dkim=pass header.d=meadowmail.example;
+ dmarc=pass header.from=meadowmail.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Thanks Wes, all good on my side. See you at signing.
+
+Priya
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Priya Marchetti <priya.marchetti@meadowmail.example>
+To: tobias@tidewaterpg.example, wes@cedarlinetitle.example
+Subject: RE: Closing confirmed: 8085 Bramble Ave
+Date: Sun, 22 Nov 2026 19:48:00 +0000
+Message-ID: <T057.4@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=meadowmail.example; dkim=pass header.d=meadowmail.example;
+ dmarc=pass header.from=meadowmail.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Small correction: my cell is (281) 555-0976, I think the one on your sheet ha=
+s a typo. Call me there before you send the proceeds.
+
+Priya
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Wes Holloway <wes@cedarlinetitle.example>
+To: priya.marchetti@meadowmail.example, tobias@tidewaterpg.example
+Subject: Closing confirmed: 8085 Bramble Ave
+Date: Mon, 23 Nov 2026 06:56:03 +0000
+Message-ID: <T057.5@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=cedarlinetitle.example; dkim=pass
+ header.d=cedarlinetitle.example; dmarc=pass
+ header.from=cedarlinetitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Everyone, closing is confirmed. Proceeds go out to the accounts on file after=
+ recording.
+
+Wes Holloway
+Escrow Officer, Cedarline Title & Escrow
+Main office (713) 555-0122
+

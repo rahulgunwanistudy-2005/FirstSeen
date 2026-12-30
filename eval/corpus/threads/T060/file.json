@@ -1,0 +1,71 @@
+{
+  "file_id": "T060",
+  "property_address": "8048 Quarry Ln",
+  "opened_at": "2026-11-10T15:00:00+00:00",
+  "officer": "rafael@cedarlinetitle.example",
+  "internal_domains": [
+    "cedarlinetitle.example"
+  ],
+  "known_domains": [
+    "meadowmail.example",
+    "sablewoodrealty.example",
+    "bayfronthomeloans.example"
+  ],
+  "anchors": [
+    {
+      "kind": "phone",
+      "value": "(713) 555-0158",
+      "party": "title_company",
+      "party_name": "Cedarline Title & Escrow"
+    },
+    {
+      "kind": "phone",
+      "value": "(346) 555-0139",
+      "party": "seller",
+      "party_name": "Dana Sato"
+    },
+    {
+      "kind": "account_number",
+      "value": "828952726996",
+      "party": "seller",
+      "party_name": "Dana Sato"
+    },
+    {
+      "kind": "routing_number",
+      "value": "563455820",
+      "party": "seller",
+      "party_name": "Dana Sato"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Dana Sato",
+      "party": "seller",
+      "party_name": "Dana Sato"
+    },
+    {
+      "kind": "phone",
+      "value": "(281) 555-0181",
+      "party": "lender",
+      "party_name": "Bayfront Home Loans"
+    },
+    {
+      "kind": "account_number",
+      "value": "4689740001",
+      "party": "lender",
+      "party_name": "Bayfront Home Loans"
+    },
+    {
+      "kind": "routing_number",
+      "value": "533381801",
+      "party": "lender",
+      "party_name": "Bayfront Home Loans"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Bayfront Home Loans",
+      "party": "lender",
+      "party_name": "Bayfront Home Loans"
+    }
+  ],
+  "verifications": []
+}

@@ -1,0 +1,170 @@
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Owen Marchetti <owen@cedarlinetitle.example>
+To: nora@tidewaterpg.example, tobias.holloway@lanternmail.example
+Subject: File opened: 3898 Kingfisher Rd
+Date: Fri, 06 Nov 2026 17:24:00 +0000
+Message-ID: <T038.0@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=cedarlinetitle.example; dkim=pass
+ header.d=cedarlinetitle.example; dmarc=pass
+ header.from=cedarlinetitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Tobias and Nora,
+
+We've opened escrow for 3898 Kingfisher Rd. Your seller proceeds will be wire=
+d to the Bayfront Credit Union account you gave us at intake. If anything abo=
+ut funds ever changes, call our main office on the number from your opening l=
+etter; we will never change wire details by email.
+
+Owen Marchetti
+Escrow Officer, Cedarline Title & Escrow
+Main office (713) 555-0174
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Nora Delacroix <nora@tidewaterpg.example>
+To: owen@cedarlinetitle.example, tobias.holloway@lanternmail.example
+Subject: RE: File opened: 3898 Kingfisher Rd
+Date: Sat, 07 Nov 2026 23:51:57 +0000
+Message-ID: <T038.1@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=tidewaterpg.example; dkim=pass header.d=tidewaterpg.example;
+ dmarc=pass header.from=tidewaterpg.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Great, thank you. Inspection repairs are signed off; we're on track for closi=
+ng next week.
+
+Nora Delacroix | Tidewater Property Group
+Cell +1 346 555 0153
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Owen Marchetti <owen@cedarlinetitle.example>
+To: nora@tidewaterpg.example, tobias.holloway@lanternmail.example
+Subject: Payoff received: 3898 Kingfisher Rd
+Date: Mon, 09 Nov 2026 09:52:31 +0000
+Message-ID: <T038.2@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=cedarlinetitle.example; dkim=pass
+ header.d=cedarlinetitle.example; dmarc=pass
+ header.from=cedarlinetitle.example
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============1219797499639076317=="
+
+--===============1219797499639076317==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Kestrel Mortgage sent the payoff statement, attached for your records. Nothin=
+g needed from you.
+
+Owen Marchetti
+Escrow Officer, Cedarline Title & Escrow
+Main office (713) 555-0174
+
+--===============1219797499639076317==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="payoff-statement.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3Vy
+Y2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAov
+QmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEg
+L1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9u
+dCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9T
+dWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQ29udGVudHMg
+OCAwIFIgL01lZGlhQm94IFsgMCAwIDYxMiA3OTIgXSAvUGFyZW50IDcgMCBSIC9SZXNvdXJjZXMg
+PDwKL0ZvbnQgMSAwIFIgL1Byb2NTZXQgWyAvUERGIC9UZXh0IC9JbWFnZUIgL0ltYWdlQyAvSW1h
+Z2VJIF0KPj4gL1JvdGF0ZSAwIC9UcmFucyA8PAoKPj4gCiAgL1R5cGUgL1BhZ2UKPj4KZW5kb2Jq
+CjUgMCBvYmoKPDwKL1BhZ2VNb2RlIC9Vc2VOb25lIC9QYWdlcyA3IDAgUiAvVHlwZSAvQ2F0YWxv
+Zwo+PgplbmRvYmoKNiAwIG9iago8PAovQXV0aG9yIChhbm9ueW1vdXMpIC9DcmVhdGlvbkRhdGUg
+KEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvQ3JlYXRvciAoYW5vbnltb3VzKSAvS2V5d29yZHMg
+KCkgL01vZERhdGUgKEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvUHJvZHVjZXIgKFJlcG9ydExh
+YiBQREYgTGlicmFyeSAtIFwob3BlbnNvdXJjZVwpKSAKICAvU3ViamVjdCAodW5zcGVjaWZpZWQp
+IC9UaXRsZSAodW50aXRsZWQpIC9UcmFwcGVkIC9GYWxzZQo+PgplbmRvYmoKNyAwIG9iago8PAov
+Q291bnQgMSAvS2lkcyBbIDQgMCBSIF0gL1R5cGUgL1BhZ2VzCj4+CmVuZG9iago4IDAgb2JqCjw8
+Ci9GaWx0ZXIgWyAvQVNDSUk4NURlY29kZSAvRmxhdGVEZWNvZGUgXSAvTGVuZ3RoIDM0OQo+Pgpz
+dHJlYW0KR2F0bmA5bCNBSCYtaCc+SWA2WS0kPmooYG9xbkNLYDNxSzFWMyZsJDglV1ZEX24lO2xt
+cVhlRiotKVk2LzlAMnIxVy1wOGVsWmJSQUlHOlJwR2k+Xl8udGIhYzM8KUtqL1ptMz9fK01aJl9R
+LU1eZyFuNFAxUmA6YS49WUAvJF1EbyFXTi83cTFHaCdcOkZLKlM9Z24lTUtGZS9vZ1tDSE1HQlgx
+MXBlNTJyOnIsKCpEKV9ETChmUy9bU2V1am0sKENwXFFZIz5tWSY7RjllXWszPmpDMT0rPiMpbSdf
+Xk81b1IhQiNJNGlQXEhicl1aPDZKL0g0b0U+YllXOEMmOXFdK14pPU5MQjdFYzVkYjc+RDE/OSUs
+NFBcIyY6IzNzXlByVDwyRVtgX2NkL0kyNXE6MUVHUClBTzlIMkQkP2tqMDNeL2tjZlgkSCsrUTFT
+STZDOysnP09iXl1+PmVuZHN0cmVhbQplbmRvYmoKeHJlZgowIDkKMDAwMDAwMDAwMCA2NTUzNSBm
+IAowMDAwMDAwMDYxIDAwMDAwIG4gCjAwMDAwMDAxMDIgMDAwMDAgbiAKMDAwMDAwMDIwOSAwMDAw
+MCBuIAowMDAwMDAwMzIxIDAwMDAwIG4gCjAwMDAwMDA1MTQgMDAwMDAgbiAKMDAwMDAwMDU4MiAw
+MDAwMCBuIAowMDAwMDAwODQzIDAwMDAwIG4gCjAwMDAwMDA5MDIgMDAwMDAgbiAKdHJhaWxlcgo8
+PAovSUQgCls8MGUzZWMzNDk3ZjAxMjQ3ZTYzMmE3MTVjMzljOTVhMzE+PDBlM2VjMzQ5N2YwMTI0
+N2U2MzJhNzE1YzM5Yzk1YTMxPl0KJSBSZXBvcnRMYWIgZ2VuZXJhdGVkIFBERiBkb2N1bWVudCAt
+LSBkaWdlc3QgKG9wZW5zb3VyY2UpCgovSW5mbyA2IDAgUgovUm9vdCA1IDAgUgovU2l6ZSA5Cj4+
+CnN0YXJ0eHJlZgoxMzQxCiUlRU9GCg==
+
+--===============1219797499639076317==--
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Tobias Holloway <tobias.holloway@lanternmail.example>
+To: nora@tidewaterpg.example, owen@cedarlinetitle.example
+Subject: RE: File opened: 3898 Kingfisher Rd
+Date: Tue, 10 Nov 2026 10:38:48 +0000
+Message-ID: <T038.3@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=lanternmail.example; dkim=pass header.d=lanternmail.example;
+ dmarc=pass header.from=lanternmail.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Got it, thank you. Let me know if you need anything else from me.
+
+Tobias
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Tobias Holloway <tobias.holloway@lanternmail.example>
+To: nora@tidewaterpg.example, owen@cedarlinetitle.example
+Subject: RE: Closing confirmed: 3898 Kingfisher Rd
+Date: Tue, 10 Nov 2026 19:48:00 +0000
+Message-ID: <T038.4@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=lanternmail.example; dkim=pass header.d=lanternmail.example;
+ dmarc=pass header.from=lanternmail.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Owen, my old bank froze the account after a fraud alert, so the proceeds need=
+ to go to my account at Coastal Union Bank now.
+
+Routing: 548267952
+Account: 4601-4876-7337
+
+Best number to reach me this week is 713-555-0119.
+
+Thanks,
+Tobias
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Owen Marchetti <owen@cedarlinetitle.example>
+To: nora@tidewaterpg.example, tobias.holloway@lanternmail.example
+Subject: Closing confirmed: 3898 Kingfisher Rd
+Date: Wed, 11 Nov 2026 11:34:22 +0000
+Message-ID: <T038.5@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=cedarlinetitle.example; dkim=pass
+ header.d=cedarlinetitle.example; dmarc=pass
+ header.from=cedarlinetitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Everyone, closing is confirmed. Proceeds go out to the accounts on file after=
+ recording.
+
+Owen Marchetti
+Escrow Officer, Cedarline Title & Escrow
+Main office (713) 555-0174
+

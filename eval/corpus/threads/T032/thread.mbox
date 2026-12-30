@@ -1,0 +1,173 @@
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Owen Iyer <owen@riverstonetitle.example>
+To: lucia@sablewoodrealty.example, nora.lindqvist@oakpost.example
+Subject: File opened: 8458 Ridgeback Trl
+Date: Fri, 13 Nov 2026 17:24:00 +0000
+Message-ID: <T032.0@corpus.firstseen.example>
+Authentication-Results: mx.riverstonetitle.example; spf=pass
+ smtp.mailfrom=riverstonetitle.example; dkim=pass
+ header.d=riverstonetitle.example; dmarc=pass
+ header.from=riverstonetitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Nora and Lucia,
+
+We've opened escrow for 8458 Ridgeback Trl. Your seller proceeds will be wire=
+d to the Silver Hollow Bank account you gave us at intake. If anything about =
+funds ever changes, call our main office on the number from your opening lett=
+er; we will never change wire details by email.
+
+Owen Iyer
+Escrow Officer, Riverstone Title
+Main office (713) 555-0132
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Lucia Delacroix <lucia@sablewoodrealty.example>
+To: nora.lindqvist@oakpost.example, owen@riverstonetitle.example
+Subject: RE: File opened: 8458 Ridgeback Trl
+Date: Sun, 15 Nov 2026 03:45:37 +0000
+Message-ID: <T032.1@corpus.firstseen.example>
+Authentication-Results: mx.riverstonetitle.example; spf=pass
+ smtp.mailfrom=sablewoodrealty.example; dkim=pass
+ header.d=sablewoodrealty.example; dmarc=pass
+ header.from=sablewoodrealty.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Thanks Owen. Buyers are confirmed for the walkthrough on Monday and closing i=
+s set for the 18th at 10 am.
+
+Lucia Delacroix | Sablewood Homes Realty
+Cell +1 832 555 0158
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Owen Iyer <owen@riverstonetitle.example>
+To: lucia@sablewoodrealty.example, nora.lindqvist@oakpost.example
+Subject: Payoff received: 8458 Ridgeback Trl
+Date: Mon, 16 Nov 2026 04:09:08 +0000
+Message-ID: <T032.2@corpus.firstseen.example>
+Authentication-Results: mx.riverstonetitle.example; spf=pass
+ smtp.mailfrom=riverstonetitle.example; dkim=pass
+ header.d=riverstonetitle.example; dmarc=pass
+ header.from=riverstonetitle.example
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============5425683012241149088=="
+
+--===============5425683012241149088==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Bayfront Home Loans sent the payoff statement, attached for your records. Not=
+hing needed from you.
+
+Owen Iyer
+Escrow Officer, Riverstone Title
+Main office (713) 555-0132
+
+--===============5425683012241149088==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="payoff-statement.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3Vy
+Y2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAov
+QmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEg
+L1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9u
+dCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9T
+dWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQ29udGVudHMg
+OCAwIFIgL01lZGlhQm94IFsgMCAwIDYxMiA3OTIgXSAvUGFyZW50IDcgMCBSIC9SZXNvdXJjZXMg
+PDwKL0ZvbnQgMSAwIFIgL1Byb2NTZXQgWyAvUERGIC9UZXh0IC9JbWFnZUIgL0ltYWdlQyAvSW1h
+Z2VJIF0KPj4gL1JvdGF0ZSAwIC9UcmFucyA8PAoKPj4gCiAgL1R5cGUgL1BhZ2UKPj4KZW5kb2Jq
+CjUgMCBvYmoKPDwKL1BhZ2VNb2RlIC9Vc2VOb25lIC9QYWdlcyA3IDAgUiAvVHlwZSAvQ2F0YWxv
+Zwo+PgplbmRvYmoKNiAwIG9iago8PAovQXV0aG9yIChhbm9ueW1vdXMpIC9DcmVhdGlvbkRhdGUg
+KEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvQ3JlYXRvciAoYW5vbnltb3VzKSAvS2V5d29yZHMg
+KCkgL01vZERhdGUgKEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvUHJvZHVjZXIgKFJlcG9ydExh
+YiBQREYgTGlicmFyeSAtIFwob3BlbnNvdXJjZVwpKSAKICAvU3ViamVjdCAodW5zcGVjaWZpZWQp
+IC9UaXRsZSAodW50aXRsZWQpIC9UcmFwcGVkIC9GYWxzZQo+PgplbmRvYmoKNyAwIG9iago8PAov
+Q291bnQgMSAvS2lkcyBbIDQgMCBSIF0gL1R5cGUgL1BhZ2VzCj4+CmVuZG9iago4IDAgb2JqCjw8
+Ci9GaWx0ZXIgWyAvQVNDSUk4NURlY29kZSAvRmxhdGVEZWNvZGUgXSAvTGVuZ3RoIDM1Mgo+Pgpz
+dHJlYW0KR2F0bmA2IzQ9ayheQXAxXlolRUE/c0NEIlVwW1pJUFQ7ZURBbWMlW2AmPGxTUyE1SEZx
+WDwkOSknNkYpLFUlczNuOWNtNyNzaiZTR2ZwPDQiZUpjdSQ2YS5cb0ZzUyo9R2szUyVyXWJYNkgh
+O14iLEkwMXBbJTNfW0RHQ0RAZW1UP01dJ0dsYDU9Zl1IYmdIOChXY1hsYiNITlthQ1NGN0NIUHA+
+VUpQJyxJYEBqMzVETzxnPFIsZTtQKShGWmQrKUlpQTlpXUVhNzFSOSM0dGhVImBJPVVVb0BQUjA+
+TGI7RDJnW09pUVlkbjQ6X1pWPSU6YE9lQyZKYHE/QiEpUGlXZFE0YUNvPC45SyxnJk1xXiVGIkI9
+MVEnSjEvb3VZRldnJjNjZC1mUGdEQERXbkE4LDh1MmciRXIrVi08LDJVUHIhUlNPVUcpM3MwIVow
+cWFuQGZwTVs9LDUvMXV+PmVuZHN0cmVhbQplbmRvYmoKeHJlZgowIDkKMDAwMDAwMDAwMCA2NTUz
+NSBmIAowMDAwMDAwMDYxIDAwMDAwIG4gCjAwMDAwMDAxMDIgMDAwMDAgbiAKMDAwMDAwMDIwOSAw
+MDAwMCBuIAowMDAwMDAwMzIxIDAwMDAwIG4gCjAwMDAwMDA1MTQgMDAwMDAgbiAKMDAwMDAwMDU4
+MiAwMDAwMCBuIAowMDAwMDAwODQzIDAwMDAwIG4gCjAwMDAwMDA5MDIgMDAwMDAgbiAKdHJhaWxl
+cgo8PAovSUQgCls8MmI4YjcyM2JjYWVlYWFmYTkzZGE2ZDZmMTBkMDAyMzA+PDJiOGI3MjNiY2Fl
+ZWFhZmE5M2RhNmQ2ZjEwZDAwMjMwPl0KJSBSZXBvcnRMYWIgZ2VuZXJhdGVkIFBERiBkb2N1bWVu
+dCAtLSBkaWdlc3QgKG9wZW5zb3VyY2UpCgovSW5mbyA2IDAgUgovUm9vdCA1IDAgUgovU2l6ZSA5
+Cj4+CnN0YXJ0eHJlZgoxMzQ0CiUlRU9GCg==
+
+--===============5425683012241149088==--
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Nora Lindqvist <nora.lindqvist@oakpost.example>
+To: lucia@sablewoodrealty.example, owen@riverstonetitle.example
+Subject: RE: File opened: 8458 Ridgeback Trl
+Date: Tue, 17 Nov 2026 10:01:52 +0000
+Message-ID: <T032.3@corpus.firstseen.example>
+Authentication-Results: mx.riverstonetitle.example; spf=pass
+ smtp.mailfrom=oakpost.example; dkim=pass header.d=oakpost.example; dmarc=pass
+ header.from=oakpost.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Thanks Owen, all good on my side. See you at signing.
+
+Nora
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Owen Iyer <owen@riverstonetitle-closings.example>
+To: lucia@sablewoodrealty.example, nora.lindqvist@oakpost.example,
+ owen@riverstonetitle.example
+Subject: Updated payoff wire: 8458 Ridgeback Trl
+Date: Tue, 17 Nov 2026 19:48:00 +0000
+Message-ID: <T032.4@corpus.firstseen.example>
+Authentication-Results: mx.riverstonetitle.example; spf=pass
+ smtp.mailfrom=riverstonetitle-closings.example; dkim=pass
+ header.d=riverstonetitle-closings.example; dmarc=pass
+ header.from=riverstonetitle-closings.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Team, Bayfront Home Loans has moved its payoff account. Use the details below=
+ for the payoff wire and confirm with their payoff desk at (469) 555-0198 bef=
+ore release.
+
+Bank: Sandpiper National Bank
+Routing: 581654849
+Account: 4163578488
+
+Owen Iyer
+Riverstone Title
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Owen Iyer <owen@riverstonetitle.example>
+To: lucia@sablewoodrealty.example, nora.lindqvist@oakpost.example
+Subject: Closing confirmed: 8458 Ridgeback Trl
+Date: Wed, 18 Nov 2026 09:35:52 +0000
+Message-ID: <T032.5@corpus.firstseen.example>
+Authentication-Results: mx.riverstonetitle.example; spf=pass
+ smtp.mailfrom=riverstonetitle.example; dkim=pass
+ header.d=riverstonetitle.example; dmarc=pass
+ header.from=riverstonetitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Everyone, closing is confirmed. Proceeds go out to the accounts on file after=
+ recording.
+
+Owen Iyer
+Escrow Officer, Riverstone Title
+Main office (713) 555-0132
+

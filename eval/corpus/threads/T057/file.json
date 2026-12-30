@@ -1,0 +1,71 @@
+{
+  "file_id": "T057",
+  "property_address": "8085 Bramble Ave",
+  "opened_at": "2026-11-18T15:00:00+00:00",
+  "officer": "wes@cedarlinetitle.example",
+  "internal_domains": [
+    "cedarlinetitle.example"
+  ],
+  "known_domains": [
+    "meadowmail.example",
+    "tidewaterpg.example",
+    "kestrelmortgage.example"
+  ],
+  "anchors": [
+    {
+      "kind": "phone",
+      "value": "(713) 555-0122",
+      "party": "title_company",
+      "party_name": "Cedarline Title & Escrow"
+    },
+    {
+      "kind": "phone",
+      "value": "(281) 555-0176",
+      "party": "seller",
+      "party_name": "Priya Marchetti"
+    },
+    {
+      "kind": "account_number",
+      "value": "5832902838",
+      "party": "seller",
+      "party_name": "Priya Marchetti"
+    },
+    {
+      "kind": "routing_number",
+      "value": "577066535",
+      "party": "seller",
+      "party_name": "Priya Marchetti"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Priya Marchetti",
+      "party": "seller",
+      "party_name": "Priya Marchetti"
+    },
+    {
+      "kind": "phone",
+      "value": "(281) 555-0134",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    },
+    {
+      "kind": "account_number",
+      "value": "729642277954",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    },
+    {
+      "kind": "routing_number",
+      "value": "548617641",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Kestrel Mortgage",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    }
+  ],
+  "verifications": []
+}

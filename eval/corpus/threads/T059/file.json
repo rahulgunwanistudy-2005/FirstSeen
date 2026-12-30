@@ -1,0 +1,71 @@
+{
+  "file_id": "T059",
+  "property_address": "8026 Harrow Pl",
+  "opened_at": "2026-11-04T15:00:00+00:00",
+  "officer": "felix@copperfieldescrow.example",
+  "internal_domains": [
+    "copperfieldescrow.example"
+  ],
+  "known_domains": [
+    "meadowmail.example",
+    "sablewoodrealty.example",
+    "granitearch.example"
+  ],
+  "anchors": [
+    {
+      "kind": "phone",
+      "value": "(713) 555-0118",
+      "party": "title_company",
+      "party_name": "Copperfield Escrow"
+    },
+    {
+      "kind": "phone",
+      "value": "(281) 555-0103",
+      "party": "seller",
+      "party_name": "Desmond Ortiz"
+    },
+    {
+      "kind": "account_number",
+      "value": "1798352135",
+      "party": "seller",
+      "party_name": "Desmond Ortiz"
+    },
+    {
+      "kind": "routing_number",
+      "value": "531522730",
+      "party": "seller",
+      "party_name": "Desmond Ortiz"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Desmond Ortiz",
+      "party": "seller",
+      "party_name": "Desmond Ortiz"
+    },
+    {
+      "kind": "phone",
+      "value": "(832) 555-0102",
+      "party": "lender",
+      "party_name": "Granite Arch Lending"
+    },
+    {
+      "kind": "account_number",
+      "value": "64326545",
+      "party": "lender",
+      "party_name": "Granite Arch Lending"
+    },
+    {
+      "kind": "routing_number",
+      "value": "552261591",
+      "party": "lender",
+      "party_name": "Granite Arch Lending"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Granite Arch Lending",
+      "party": "lender",
+      "party_name": "Granite Arch Lending"
+    }
+  ],
+  "verifications": []
+}

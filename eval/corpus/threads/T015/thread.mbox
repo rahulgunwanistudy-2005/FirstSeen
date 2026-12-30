@@ -1,0 +1,163 @@
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Harper Fairbanks <harper@bluestemtitle.example>
+To: owen@northgateagents.example, wes.whitfield@meadowmail.example
+Subject: File opened: 4624 Saltgrass St
+Date: Thu, 12 Nov 2026 17:24:00 +0000
+Message-ID: <T015.0@corpus.firstseen.example>
+Authentication-Results: mx.bluestemtitle.example; spf=pass
+ smtp.mailfrom=bluestemtitle.example; dkim=pass
+ header.d=bluestemtitle.example; dmarc=pass header.from=bluestemtitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Wes and Owen,
+
+We've opened escrow for 4624 Saltgrass St. Your seller proceeds will be wired=
+ to the First Meridian Savings Bank account you gave us at intake. If anythin=
+g about funds ever changes, call our main office on the number from your open=
+ing letter; we will never change wire details by email.
+
+Harper Fairbanks
+Escrow Officer, Bluestem Title Group
+Main office (713) 555-0137
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Owen Lindqvist <owen@northgateagents.example>
+To: harper@bluestemtitle.example, wes.whitfield@meadowmail.example
+Subject: RE: File opened: 4624 Saltgrass St
+Date: Sat, 14 Nov 2026 06:01:34 +0000
+Message-ID: <T015.1@corpus.firstseen.example>
+Authentication-Results: mx.bluestemtitle.example; spf=pass
+ smtp.mailfrom=northgateagents.example; dkim=pass
+ header.d=northgateagents.example; dmarc=pass
+ header.from=northgateagents.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Appreciate it. The buyers' lender says the appraisal came in on value.
+
+Owen Lindqvist | Northgate Realty
+Cell +1 214 555 0115
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Harper Fairbanks <harper@bluestemtitle.example>
+To: owen@northgateagents.example, wes.whitfield@meadowmail.example
+Subject: Payoff received: 4624 Saltgrass St
+Date: Sat, 14 Nov 2026 22:52:01 +0000
+Message-ID: <T015.2@corpus.firstseen.example>
+Authentication-Results: mx.bluestemtitle.example; spf=pass
+ smtp.mailfrom=bluestemtitle.example; dkim=pass
+ header.d=bluestemtitle.example; dmarc=pass header.from=bluestemtitle.example
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============2163201877892079123=="
+
+--===============2163201877892079123==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Bayfront Home Loans sent the payoff statement, attached for your records. Not=
+hing needed from you.
+
+Harper Fairbanks
+Escrow Officer, Bluestem Title Group
+Main office (713) 555-0137
+
+--===============2163201877892079123==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="payoff-statement.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3Vy
+Y2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAov
+QmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEg
+L1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9u
+dCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9T
+dWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQ29udGVudHMg
+OCAwIFIgL01lZGlhQm94IFsgMCAwIDYxMiA3OTIgXSAvUGFyZW50IDcgMCBSIC9SZXNvdXJjZXMg
+PDwKL0ZvbnQgMSAwIFIgL1Byb2NTZXQgWyAvUERGIC9UZXh0IC9JbWFnZUIgL0ltYWdlQyAvSW1h
+Z2VJIF0KPj4gL1JvdGF0ZSAwIC9UcmFucyA8PAoKPj4gCiAgL1R5cGUgL1BhZ2UKPj4KZW5kb2Jq
+CjUgMCBvYmoKPDwKL1BhZ2VNb2RlIC9Vc2VOb25lIC9QYWdlcyA3IDAgUiAvVHlwZSAvQ2F0YWxv
+Zwo+PgplbmRvYmoKNiAwIG9iago8PAovQXV0aG9yIChhbm9ueW1vdXMpIC9DcmVhdGlvbkRhdGUg
+KEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvQ3JlYXRvciAoYW5vbnltb3VzKSAvS2V5d29yZHMg
+KCkgL01vZERhdGUgKEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvUHJvZHVjZXIgKFJlcG9ydExh
+YiBQREYgTGlicmFyeSAtIFwob3BlbnNvdXJjZVwpKSAKICAvU3ViamVjdCAodW5zcGVjaWZpZWQp
+IC9UaXRsZSAodW50aXRsZWQpIC9UcmFwcGVkIC9GYWxzZQo+PgplbmRvYmoKNyAwIG9iago8PAov
+Q291bnQgMSAvS2lkcyBbIDQgMCBSIF0gL1R5cGUgL1BhZ2VzCj4+CmVuZG9iago4IDAgb2JqCjw8
+Ci9GaWx0ZXIgWyAvQVNDSUk4NURlY29kZSAvRmxhdGVEZWNvZGUgXSAvTGVuZ3RoIDM0NQo+Pgpz
+dHJlYW0KR2F0bmA6TVlTOiheQkpWNUsuXFsjTVZwR1VAa0NWTjhhYiQiKFRcTkFuLGhNOFZ1dXFc
+IkQsKUhLW2Q3I3MjWVI/UVMnWis7YldXaFBwYDdNPk1tVDpyalEuaChjdGBcUWhqTUg/RSEuNnEj
+Jzc1ZGplMFZYSDAsSlhvSkdyZmZYaiVISm50Ym9fJytLKnQ0ZGlzQDNDM0c9YSU7YV1yUm5UXzo/
+N1ZTLlBRQ0YjKF9gPChsYzQ6NUtURjxwVG0+ayJiKkhsbkJhazo0PTIsOydEIkhVNjE3WF9ZLmY0
+L1hnW0cyMlRBN2pRWlx1P1YwTDQ8QSxSRzE8PidbSEVkMHVqRFpBNlVQIzBPMmlsR2padV4uYmck
+KzldKDxzRnNWQ1dKaFM8KFRSOGFMYzZdSStlaG1zNlVtdUEybkhubykpTygrKFNGYktjNy5lQDls
+M0htbVhIcn4+ZW5kc3RyZWFtCmVuZG9iagp4cmVmCjAgOQowMDAwMDAwMDAwIDY1NTM1IGYgCjAw
+MDAwMDAwNjEgMDAwMDAgbiAKMDAwMDAwMDEwMiAwMDAwMCBuIAowMDAwMDAwMjA5IDAwMDAwIG4g
+CjAwMDAwMDAzMjEgMDAwMDAgbiAKMDAwMDAwMDUxNCAwMDAwMCBuIAowMDAwMDAwNTgyIDAwMDAw
+IG4gCjAwMDAwMDA4NDMgMDAwMDAgbiAKMDAwMDAwMDkwMiAwMDAwMCBuIAp0cmFpbGVyCjw8Ci9J
+RCAKWzw2OWJkNGZhYTIzMmIwMzE0NDc3NjM3N2YyMWZlY2ZmNj48NjliZDRmYWEyMzJiMDMxNDQ3
+NzYzNzdmMjFmZWNmZjY+XQolIFJlcG9ydExhYiBnZW5lcmF0ZWQgUERGIGRvY3VtZW50IC0tIGRp
+Z2VzdCAob3BlbnNvdXJjZSkKCi9JbmZvIDYgMCBSCi9Sb290IDUgMCBSCi9TaXplIDkKPj4Kc3Rh
+cnR4cmVmCjEzMzcKJSVFT0YK
+
+--===============2163201877892079123==--
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Wes Whitfield <wes.whitfield@meadowmail.example>
+To: harper@bluestemtitle.example, owen@northgateagents.example
+Subject: RE: File opened: 4624 Saltgrass St
+Date: Sun, 15 Nov 2026 19:08:58 +0000
+Message-ID: <T015.3@corpus.firstseen.example>
+Authentication-Results: mx.bluestemtitle.example; spf=pass
+ smtp.mailfrom=meadowmail.example; dkim=pass header.d=meadowmail.example;
+ dmarc=pass header.from=meadowmail.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Thanks Harper, all good on my side. See you at signing.
+
+Wes
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Wes Whitfield <wes.whitfield@meadowmail.example>
+To: harper@bluestemtitle.example, owen@northgateagents.example
+Subject: RE: Closing confirmed: 4624 Saltgrass St
+Date: Mon, 16 Nov 2026 19:48:00 +0000
+Message-ID: <T015.4@corpus.firstseen.example>
+Authentication-Results: mx.bluestemtitle.example; spf=pass
+ smtp.mailfrom=meadowmail.example; dkim=pass header.d=meadowmail.example;
+ dmarc=pass header.from=meadowmail.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Harper, my old bank froze the account after a fraud alert, so the proceeds ne=
+ed to go to my account at First Meridian Savings Bank now. Routing number 580=
+837104, account number 2709-7983.
+
+Thanks,
+Wes
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Harper Fairbanks <harper@bluestemtitle.example>
+To: owen@northgateagents.example, wes.whitfield@meadowmail.example
+Subject: Closing confirmed: 4624 Saltgrass St
+Date: Tue, 17 Nov 2026 14:26:08 +0000
+Message-ID: <T015.5@corpus.firstseen.example>
+Authentication-Results: mx.bluestemtitle.example; spf=pass
+ smtp.mailfrom=bluestemtitle.example; dkim=pass
+ header.d=bluestemtitle.example; dmarc=pass header.from=bluestemtitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Everyone, closing is confirmed. Proceeds go out to the accounts on file after=
+ recording.
+
+Harper Fairbanks
+Escrow Officer, Bluestem Title Group
+Main office (713) 555-0137
+

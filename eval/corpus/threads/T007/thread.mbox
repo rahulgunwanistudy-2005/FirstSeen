@@ -1,0 +1,143 @@
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Caleb Fairbanks <caleb@bluestemtitle.example>
+To: ada.castellanos@oakpost.example, marcus@tidewaterpg.example
+Subject: File opened: 2237 Saltgrass St
+Date: Mon, 16 Nov 2026 17:24:00 +0000
+Message-ID: <T007.0@corpus.firstseen.example>
+Authentication-Results: mx.bluestemtitle.example; spf=pass
+ smtp.mailfrom=bluestemtitle.example; dkim=pass
+ header.d=bluestemtitle.example; dmarc=pass header.from=bluestemtitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Ada and Marcus,
+
+We've opened escrow for 2237 Saltgrass St. Your seller proceeds will be wired=
+ to the Prairie Ridge Bank account you gave us at intake. If anything about f=
+unds ever changes, call our main office on the number from your opening lette=
+r; we will never change wire details by email.
+
+Caleb Fairbanks
+Escrow Officer, Bluestem Title Group
+Main office (713) 555-0176
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Marcus Delacroix <marcus@tidewaterpg.example>
+To: ada.castellanos@oakpost.example, caleb@bluestemtitle.example
+Subject: RE: File opened: 2237 Saltgrass St
+Date: Tue, 17 Nov 2026 22:48:05 +0000
+Message-ID: <T007.1@corpus.firstseen.example>
+Authentication-Results: mx.bluestemtitle.example; spf=pass
+ smtp.mailfrom=tidewaterpg.example; dkim=pass header.d=tidewaterpg.example;
+ dmarc=pass header.from=tidewaterpg.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Great, thank you. Inspection repairs are signed off; we're on track for closi=
+ng next week.
+
+Marcus Delacroix | Tidewater Property Group
+Cell +1 409 555 0106
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Caleb Fairbanks <caleb@bluestemtitle.example>
+To: ada.castellanos@oakpost.example, marcus@tidewaterpg.example
+Subject: Payoff received: 2237 Saltgrass St
+Date: Thu, 19 Nov 2026 06:30:45 +0000
+Message-ID: <T007.2@corpus.firstseen.example>
+Authentication-Results: mx.bluestemtitle.example; spf=pass
+ smtp.mailfrom=bluestemtitle.example; dkim=pass
+ header.d=bluestemtitle.example; dmarc=pass header.from=bluestemtitle.example
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============4119945753741455680=="
+
+--===============4119945753741455680==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Granite Arch Lending sent the payoff statement, attached for your records. No=
+thing needed from you.
+
+Caleb Fairbanks
+Escrow Officer, Bluestem Title Group
+Main office (713) 555-0176
+
+--===============4119945753741455680==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="payoff-statement.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3Vy
+Y2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAov
+QmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEg
+L1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9u
+dCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9T
+dWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQ29udGVudHMg
+OCAwIFIgL01lZGlhQm94IFsgMCAwIDYxMiA3OTIgXSAvUGFyZW50IDcgMCBSIC9SZXNvdXJjZXMg
+PDwKL0ZvbnQgMSAwIFIgL1Byb2NTZXQgWyAvUERGIC9UZXh0IC9JbWFnZUIgL0ltYWdlQyAvSW1h
+Z2VJIF0KPj4gL1JvdGF0ZSAwIC9UcmFucyA8PAoKPj4gCiAgL1R5cGUgL1BhZ2UKPj4KZW5kb2Jq
+CjUgMCBvYmoKPDwKL1BhZ2VNb2RlIC9Vc2VOb25lIC9QYWdlcyA3IDAgUiAvVHlwZSAvQ2F0YWxv
+Zwo+PgplbmRvYmoKNiAwIG9iago8PAovQXV0aG9yIChhbm9ueW1vdXMpIC9DcmVhdGlvbkRhdGUg
+KEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvQ3JlYXRvciAoYW5vbnltb3VzKSAvS2V5d29yZHMg
+KCkgL01vZERhdGUgKEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvUHJvZHVjZXIgKFJlcG9ydExh
+YiBQREYgTGlicmFyeSAtIFwob3BlbnNvdXJjZVwpKSAKICAvU3ViamVjdCAodW5zcGVjaWZpZWQp
+IC9UaXRsZSAodW50aXRsZWQpIC9UcmFwcGVkIC9GYWxzZQo+PgplbmRvYmoKNyAwIG9iago8PAov
+Q291bnQgMSAvS2lkcyBbIDQgMCBSIF0gL1R5cGUgL1BhZ2VzCj4+CmVuZG9iago4IDAgb2JqCjw8
+Ci9GaWx0ZXIgWyAvQVNDSUk4NURlY29kZSAvRmxhdGVEZWNvZGUgXSAvTGVuZ3RoIDM1MAo+Pgpz
+dHJlYW0KR2F0bmA2IzIqLCheQW9GSiZRYk4jTVZwL0M7ISdfPy5zL0I1VDAzV0MkYC5NPUNOOUZt
+cTklZSpkU0RmNjRXSkNhaUYsZ0dmKF1iPkxZbmZuPGFrIyQ7bD9XJWZzVFFSOTVELl1wWSZsJl5m
+UWAmMmZjV3I5WWZWWW5MQVFnWyYoRSs/Z3Q6cmgvIWY+WEA9MCpoZVFLVjZVRSFYPkpXW0UqSV9K
+Kiw5UGJPJS8oYlNTXy1FXGlwLmtJWT05aUciNCg7KC09SjRBQU1zSVs4aDA/Sm1AJ11AQjZJXls1
+OCFiMVE6JDNRMClqR21hRGJEUHUzZiFbJ11kXVhiJzU4bldecExTSyFMamJSNExjWVBoaWVhNVgn
+Tj81LStIKiknR0tUNTQlbi4uWkRLTDI5JGs/SFNGWjtjUDZyOFFvMUdpdDw+dDFhW3RtKGg8Ol1A
+SylPT2BAblNYWVJnfj5lbmRzdHJlYW0KZW5kb2JqCnhyZWYKMCA5CjAwMDAwMDAwMDAgNjU1MzUg
+ZiAKMDAwMDAwMDA2MSAwMDAwMCBuIAowMDAwMDAwMTAyIDAwMDAwIG4gCjAwMDAwMDAyMDkgMDAw
+MDAgbiAKMDAwMDAwMDMyMSAwMDAwMCBuIAowMDAwMDAwNTE0IDAwMDAwIG4gCjAwMDAwMDA1ODIg
+MDAwMDAgbiAKMDAwMDAwMDg0MyAwMDAwMCBuIAowMDAwMDAwOTAyIDAwMDAwIG4gCnRyYWlsZXIK
+PDwKL0lEIApbPDMyNWM3NTA3YTI4MjQ4YmJhMThjN2M5MWFkNWRiMDgzPjwzMjVjNzUwN2EyODI0
+OGJiYTE4YzdjOTFhZDVkYjA4Mz5dCiUgUmVwb3J0TGFiIGdlbmVyYXRlZCBQREYgZG9jdW1lbnQg
+LS0gZGlnZXN0IChvcGVuc291cmNlKQoKL0luZm8gNiAwIFIKL1Jvb3QgNSAwIFIKL1NpemUgOQo+
+PgpzdGFydHhyZWYKMTM0MgolJUVPRgo=
+
+--===============4119945753741455680==--
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Ada Castellanos <ada.castellanos@oakpost.example>
+To: caleb@bluestemtitle.example, marcus@tidewaterpg.example
+Subject: RE: File opened: 2237 Saltgrass St
+Date: Fri, 20 Nov 2026 13:09:34 +0000
+Message-ID: <T007.3@corpus.firstseen.example>
+Authentication-Results: mx.bluestemtitle.example; spf=pass
+ smtp.mailfrom=oakpost.example; dkim=pass header.d=oakpost.example; dmarc=pass
+ header.from=oakpost.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Thanks. I'll bring my ID to the signing on the 18th.
+
+Ada
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Caleb Fairbanks <caleb@bluestemtitle.example>
+To: ada.castellanos@oakpost.example, marcus@tidewaterpg.example
+Subject: Closing confirmed: 2237 Saltgrass St
+Date: Sat, 21 Nov 2026 04:20:53 +0000
+Message-ID: <T007.4@corpus.firstseen.example>
+Authentication-Results: mx.bluestemtitle.example; spf=pass
+ smtp.mailfrom=bluestemtitle.example; dkim=pass
+ header.d=bluestemtitle.example; dmarc=pass header.from=bluestemtitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Everyone, closing is confirmed. Proceeds go out to the accounts on file after=
+ recording.
+
+Caleb Fairbanks
+Escrow Officer, Bluestem Title Group
+Main office (713) 555-0176
+

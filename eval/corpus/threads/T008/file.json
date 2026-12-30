@@ -1,0 +1,71 @@
+{
+  "file_id": "T008",
+  "property_address": "3989 Cypress Hollow",
+  "opened_at": "2026-11-20T15:00:00+00:00",
+  "officer": "june@harborlinetitle.example",
+  "internal_domains": [
+    "harborlinetitle.example"
+  ],
+  "known_domains": [
+    "pinecrestmail.example",
+    "northgateagents.example",
+    "granitearch.example"
+  ],
+  "anchors": [
+    {
+      "kind": "phone",
+      "value": "(713) 555-0118",
+      "party": "title_company",
+      "party_name": "Harborline Title"
+    },
+    {
+      "kind": "phone",
+      "value": "(281) 555-0112",
+      "party": "seller",
+      "party_name": "Maya Castellanos"
+    },
+    {
+      "kind": "account_number",
+      "value": "594302369869",
+      "party": "seller",
+      "party_name": "Maya Castellanos"
+    },
+    {
+      "kind": "routing_number",
+      "value": "520827569",
+      "party": "seller",
+      "party_name": "Maya Castellanos"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Maya Castellanos",
+      "party": "seller",
+      "party_name": "Maya Castellanos"
+    },
+    {
+      "kind": "phone",
+      "value": "(409) 555-0169",
+      "party": "lender",
+      "party_name": "Granite Arch Lending"
+    },
+    {
+      "kind": "account_number",
+      "value": "347624671100",
+      "party": "lender",
+      "party_name": "Granite Arch Lending"
+    },
+    {
+      "kind": "routing_number",
+      "value": "560796809",
+      "party": "lender",
+      "party_name": "Granite Arch Lending"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Granite Arch Lending",
+      "party": "lender",
+      "party_name": "Granite Arch Lending"
+    }
+  ],
+  "verifications": []
+}

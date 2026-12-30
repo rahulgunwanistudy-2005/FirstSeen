@@ -1,0 +1,169 @@
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Marcus Brandt <marcus@larkhaventitle.example>
+To: june.ortiz@lanternmail.example, owen@northgateagents.example
+Subject: File opened: 139 Ridgeback Trl
+Date: Wed, 11 Nov 2026 17:24:00 +0000
+Message-ID: <T013.0@corpus.firstseen.example>
+Authentication-Results: mx.larkhaventitle.example; spf=pass
+ smtp.mailfrom=larkhaventitle.example; dkim=pass
+ header.d=larkhaventitle.example; dmarc=pass
+ header.from=larkhaventitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi June and Owen,
+
+We've opened escrow for 139 Ridgeback Trl. Your seller proceeds will be wired=
+ to the Coastal Union Bank account you gave us at intake. If anything about f=
+unds ever changes, call our main office on the number from your opening lette=
+r; we will never change wire details by email.
+
+Marcus Brandt
+Escrow Officer, Larkhaven Title Co.
+Main office (713) 555-0117
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Owen Kowalczyk <owen@northgateagents.example>
+To: june.ortiz@lanternmail.example, marcus@larkhaventitle.example
+Subject: RE: File opened: 139 Ridgeback Trl
+Date: Fri, 13 Nov 2026 13:21:57 +0000
+Message-ID: <T013.1@corpus.firstseen.example>
+Authentication-Results: mx.larkhaventitle.example; spf=pass
+ smtp.mailfrom=northgateagents.example; dkim=pass
+ header.d=northgateagents.example; dmarc=pass
+ header.from=northgateagents.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Thanks Marcus. Buyers are confirmed for the walkthrough on Monday and closing=
+ is set for the 18th at 10 am.
+
+Owen Kowalczyk | Northgate Realty
+Cell +1 346 555 0110
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Marcus Brandt <marcus@larkhaventitle.example>
+To: june.ortiz@lanternmail.example, owen@northgateagents.example
+Subject: Payoff received: 139 Ridgeback Trl
+Date: Sat, 14 Nov 2026 08:34:13 +0000
+Message-ID: <T013.2@corpus.firstseen.example>
+Authentication-Results: mx.larkhaventitle.example; spf=pass
+ smtp.mailfrom=larkhaventitle.example; dkim=pass
+ header.d=larkhaventitle.example; dmarc=pass
+ header.from=larkhaventitle.example
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============4447451661735990036=="
+
+--===============4447451661735990036==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Bayfront Home Loans sent the payoff statement, attached for your records. Not=
+hing needed from you.
+
+Marcus Brandt
+Escrow Officer, Larkhaven Title Co.
+Main office (713) 555-0117
+
+--===============4447451661735990036==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="payoff-statement.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3Vy
+Y2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAov
+QmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEg
+L1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9u
+dCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9T
+dWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQ29udGVudHMg
+OCAwIFIgL01lZGlhQm94IFsgMCAwIDYxMiA3OTIgXSAvUGFyZW50IDcgMCBSIC9SZXNvdXJjZXMg
+PDwKL0ZvbnQgMSAwIFIgL1Byb2NTZXQgWyAvUERGIC9UZXh0IC9JbWFnZUIgL0ltYWdlQyAvSW1h
+Z2VJIF0KPj4gL1JvdGF0ZSAwIC9UcmFucyA8PAoKPj4gCiAgL1R5cGUgL1BhZ2UKPj4KZW5kb2Jq
+CjUgMCBvYmoKPDwKL1BhZ2VNb2RlIC9Vc2VOb25lIC9QYWdlcyA3IDAgUiAvVHlwZSAvQ2F0YWxv
+Zwo+PgplbmRvYmoKNiAwIG9iago8PAovQXV0aG9yIChhbm9ueW1vdXMpIC9DcmVhdGlvbkRhdGUg
+KEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvQ3JlYXRvciAoYW5vbnltb3VzKSAvS2V5d29yZHMg
+KCkgL01vZERhdGUgKEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvUHJvZHVjZXIgKFJlcG9ydExh
+YiBQREYgTGlicmFyeSAtIFwob3BlbnNvdXJjZVwpKSAKICAvU3ViamVjdCAodW5zcGVjaWZpZWQp
+IC9UaXRsZSAodW50aXRsZWQpIC9UcmFwcGVkIC9GYWxzZQo+PgplbmRvYmoKNyAwIG9iago8PAov
+Q291bnQgMSAvS2lkcyBbIDQgMCBSIF0gL1R5cGUgL1BhZ2VzCj4+CmVuZG9iago4IDAgb2JqCjw8
+Ci9GaWx0ZXIgWyAvQVNDSUk4NURlY29kZSAvRmxhdGVEZWNvZGUgXSAvTGVuZ3RoIDM0OQo+Pgpz
+dHJlYW0KR2F0bmA0KV1hKidGIURYXlooMkRWNywlL11KYmo6KlUja21WNWRFLyM+QE1sMktFM2Bo
+ajZaL0FdVEkmZyUnKjtjVVteQDM3QiZCPkk2WD5uPGFlISQ7bEFZIzZwOzgncTlKRERwSElZbkVH
+JDhMX2VhU3EhMGZcbjApOCc1LFUmQyNPcjdDcEJUT1JpIVQlbEAicl11OTRdPW5FaWNAaTRlPj9K
+TztrMUZsVjY4QF9IRz46Z1EpciYpcmVPYE82UmpHIy9adF9TIi5hY0I1SkIwJy1XXk4zSHAqRVZQ
+YDtCMWFVYnVISWVvS1JqYkQ9XHU7R0dzKE1eSy40QHIjPT5UVFc1Ij1JcEVRVkciPSokSytDNVJx
+ZCRyXG9FWyJtUE0+X2BLI2h1byM3cmQqKStvSFpxKjxAQ2lwRDtRaSE4KF9gSVRDLXBdU0RRRF1c
+NXRSSDVHSlhoZkR+PmVuZHN0cmVhbQplbmRvYmoKeHJlZgowIDkKMDAwMDAwMDAwMCA2NTUzNSBm
+IAowMDAwMDAwMDYxIDAwMDAwIG4gCjAwMDAwMDAxMDIgMDAwMDAgbiAKMDAwMDAwMDIwOSAwMDAw
+MCBuIAowMDAwMDAwMzIxIDAwMDAwIG4gCjAwMDAwMDA1MTQgMDAwMDAgbiAKMDAwMDAwMDU4MiAw
+MDAwMCBuIAowMDAwMDAwODQzIDAwMDAwIG4gCjAwMDAwMDA5MDIgMDAwMDAgbiAKdHJhaWxlcgo8
+PAovSUQgCls8YTQyZTk5MzM1Y2EwYmYzZTdjOGY1ZGQ5YzYzZGU4YWM+PGE0MmU5OTMzNWNhMGJm
+M2U3YzhmNWRkOWM2M2RlOGFjPl0KJSBSZXBvcnRMYWIgZ2VuZXJhdGVkIFBERiBkb2N1bWVudCAt
+LSBkaWdlc3QgKG9wZW5zb3VyY2UpCgovSW5mbyA2IDAgUgovUm9vdCA1IDAgUgovU2l6ZSA5Cj4+
+CnN0YXJ0eHJlZgoxMzQxCiUlRU9GCg==
+
+--===============4447451661735990036==--
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: June Ortiz <june.ortiz@lanternmail.example>
+To: marcus@larkhaventitle.example, owen@northgateagents.example
+Subject: RE: File opened: 139 Ridgeback Trl
+Date: Sun, 15 Nov 2026 03:46:14 +0000
+Message-ID: <T013.3@corpus.firstseen.example>
+Authentication-Results: mx.larkhaventitle.example; spf=pass
+ smtp.mailfrom=lanternmail.example; dkim=pass header.d=lanternmail.example;
+ dmarc=pass header.from=lanternmail.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Got it, thank you. Let me know if you need anything else from me.
+
+June
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: June Ortiz <june.ortiz@lanternmail.example>
+To: marcus@larkhaventitle.example, owen@northgateagents.example
+Subject: RE: Closing confirmed: 139 Ridgeback Trl
+Date: Sun, 15 Nov 2026 19:48:00 +0000
+Message-ID: <T013.4@corpus.firstseen.example>
+Authentication-Results: mx.larkhaventitle.example; spf=pass
+ smtp.mailfrom=lanternmail.example; dkim=pass header.d=lanternmail.example;
+ dmarc=pass header.from=lanternmail.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Marcus, my old bank froze the account after a fraud alert, so the proceeds ne=
+ed to go to my account at Bayfront Credit Union now.
+
+Routing: 505953021
+Account: 3946-2009-04
+
+Thanks,
+June
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Marcus Brandt <marcus@larkhaventitle.example>
+To: june.ortiz@lanternmail.example, owen@northgateagents.example
+Subject: Closing confirmed: 139 Ridgeback Trl
+Date: Mon, 16 Nov 2026 11:26:09 +0000
+Message-ID: <T013.5@corpus.firstseen.example>
+Authentication-Results: mx.larkhaventitle.example; spf=pass
+ smtp.mailfrom=larkhaventitle.example; dkim=pass
+ header.d=larkhaventitle.example; dmarc=pass
+ header.from=larkhaventitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Everyone, closing is confirmed. Proceeds go out to the accounts on file after=
+ recording.
+
+Marcus Brandt
+Escrow Officer, Larkhaven Title Co.
+Main office (713) 555-0117
+

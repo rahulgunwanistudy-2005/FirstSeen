@@ -1,0 +1,71 @@
+{
+  "file_id": "T010",
+  "property_address": "6450 Ridgeback Trl",
+  "opened_at": "2026-11-16T15:00:00+00:00",
+  "officer": "leah@copperfieldescrow.example",
+  "internal_domains": [
+    "copperfieldescrow.example"
+  ],
+  "known_domains": [
+    "oakpost.example",
+    "tidewaterpg.example",
+    "kestrelmortgage.example"
+  ],
+  "anchors": [
+    {
+      "kind": "phone",
+      "value": "(713) 555-0124",
+      "party": "title_company",
+      "party_name": "Copperfield Escrow"
+    },
+    {
+      "kind": "phone",
+      "value": "(832) 555-0164",
+      "party": "seller",
+      "party_name": "Desmond Whitfield"
+    },
+    {
+      "kind": "account_number",
+      "value": "4595760369",
+      "party": "seller",
+      "party_name": "Desmond Whitfield"
+    },
+    {
+      "kind": "routing_number",
+      "value": "536116248",
+      "party": "seller",
+      "party_name": "Desmond Whitfield"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Desmond Whitfield",
+      "party": "seller",
+      "party_name": "Desmond Whitfield"
+    },
+    {
+      "kind": "phone",
+      "value": "(214) 555-0190",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    },
+    {
+      "kind": "account_number",
+      "value": "77311488",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    },
+    {
+      "kind": "routing_number",
+      "value": "537269592",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Kestrel Mortgage",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    }
+  ],
+  "verifications": []
+}

@@ -1,0 +1,71 @@
+{
+  "file_id": "T067",
+  "property_address": "7366 Alder Ct",
+  "opened_at": "2026-11-04T15:00:00+00:00",
+  "officer": "grant@bluestemtitle.example",
+  "internal_domains": [
+    "bluestemtitle.example"
+  ],
+  "known_domains": [
+    "pinecrestmail.example",
+    "northgateagents.example",
+    "bayfronthomeloans.example"
+  ],
+  "anchors": [
+    {
+      "kind": "phone",
+      "value": "(713) 555-0172",
+      "party": "title_company",
+      "party_name": "Bluestem Title Group"
+    },
+    {
+      "kind": "phone",
+      "value": "(972) 555-0104",
+      "party": "seller",
+      "party_name": "Ines Lindqvist"
+    },
+    {
+      "kind": "account_number",
+      "value": "403549651707",
+      "party": "seller",
+      "party_name": "Ines Lindqvist"
+    },
+    {
+      "kind": "routing_number",
+      "value": "569061917",
+      "party": "seller",
+      "party_name": "Ines Lindqvist"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Ines Lindqvist",
+      "party": "seller",
+      "party_name": "Ines Lindqvist"
+    },
+    {
+      "kind": "phone",
+      "value": "(409) 555-0140",
+      "party": "lender",
+      "party_name": "Bayfront Home Loans"
+    },
+    {
+      "kind": "account_number",
+      "value": "5671145857",
+      "party": "lender",
+      "party_name": "Bayfront Home Loans"
+    },
+    {
+      "kind": "routing_number",
+      "value": "582314625",
+      "party": "lender",
+      "party_name": "Bayfront Home Loans"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Bayfront Home Loans",
+      "party": "lender",
+      "party_name": "Bayfront Home Loans"
+    }
+  ],
+  "verifications": []
+}

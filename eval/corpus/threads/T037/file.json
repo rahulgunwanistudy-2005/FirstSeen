@@ -1,0 +1,71 @@
+{
+  "file_id": "T037",
+  "property_address": "4829 Quarry Ln",
+  "opened_at": "2026-11-14T15:00:00+00:00",
+  "officer": "desmond@bluestemtitle.example",
+  "internal_domains": [
+    "bluestemtitle.example"
+  ],
+  "known_domains": [
+    "oakpost.example",
+    "sablewoodrealty.example",
+    "kestrelmortgage.example"
+  ],
+  "anchors": [
+    {
+      "kind": "phone",
+      "value": "(713) 555-0103",
+      "party": "title_company",
+      "party_name": "Bluestem Title Group"
+    },
+    {
+      "kind": "phone",
+      "value": "(713) 555-0116",
+      "party": "seller",
+      "party_name": "Caleb Lindqvist"
+    },
+    {
+      "kind": "account_number",
+      "value": "256177964040",
+      "party": "seller",
+      "party_name": "Caleb Lindqvist"
+    },
+    {
+      "kind": "routing_number",
+      "value": "519045569",
+      "party": "seller",
+      "party_name": "Caleb Lindqvist"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Caleb Lindqvist",
+      "party": "seller",
+      "party_name": "Caleb Lindqvist"
+    },
+    {
+      "kind": "phone",
+      "value": "(832) 555-0193",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    },
+    {
+      "kind": "account_number",
+      "value": "48123269",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    },
+    {
+      "kind": "routing_number",
+      "value": "531500477",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Kestrel Mortgage",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    }
+  ],
+  "verifications": []
+}

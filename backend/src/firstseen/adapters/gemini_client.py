@@ -5,6 +5,7 @@ from __future__ import annotations
 import asyncio
 import logging
 import random
+import time
 from collections.abc import Awaitable, Callable
 from typing import Any
 
@@ -14,6 +15,25 @@ log = logging.getLogger(__name__)
 
 RETRYABLE_CODES = frozenset({429, 500, 502, 503, 504})
 DEFAULT_BACKOFF_S: tuple[float, ...] = (1.0, 3.0, 8.0)
+
+
+class RateLimiter:
+    """Spaces calls to stay under a requests-per-minute budget (free-tier quotas)."""
+
+    def __init__(self, rpm: int | None) -> None:
+        self._interval = 60.0 / rpm if rpm else 0.0
+        self._next = 0.0
+        self._lock = asyncio.Lock()
+
+    async def wait(self) -> None:
+        if not self._interval:
+            return
+        async with self._lock:
+            now = time.monotonic()
+            delay = self._next - now
+            self._next = max(now, self._next) + self._interval
+        if delay > 0:
+            await asyncio.sleep(delay)
 
 
 def make_client(api_key: str, *, api_version: str | None = None, timeout_ms: int = 30_000) -> Any:
@@ -40,6 +60,7 @@ async def with_retries[T](
     what: str,
     backoff_s: tuple[float, ...] = DEFAULT_BACKOFF_S,
     deadline_s: float = 45.0,
+    limiter: RateLimiter | None = None,
 ) -> T:
     """Run `call`, retrying rate limits and server errors with jittered backoff.
 
@@ -47,6 +68,8 @@ async def with_retries[T](
     """
     attempts = len(backoff_s) + 1
     for attempt in range(attempts):
+        if limiter is not None:
+            await limiter.wait()
         try:
             return await asyncio.wait_for(call(), timeout=deadline_s)
         except TimeoutError as exc:

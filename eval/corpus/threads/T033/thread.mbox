@@ -1,0 +1,172 @@
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Harper Whitfield <harper@cedarlinetitle.example>
+To: desmond.marchetti@lanternmail.example, june@northgateagents.example
+Subject: File opened: 3486 Juniper Way
+Date: Fri, 06 Nov 2026 17:24:00 +0000
+Message-ID: <T033.0@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=cedarlinetitle.example; dkim=pass
+ header.d=cedarlinetitle.example; dmarc=pass
+ header.from=cedarlinetitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Desmond and June,
+
+We've opened escrow for 3486 Juniper Way. Your seller proceeds will be wired =
+to the First Meridian Savings Bank account you gave us at intake. If anything=
+ about funds ever changes, call our main office on the number from your openi=
+ng letter; we will never change wire details by email.
+
+Harper Whitfield
+Escrow Officer, Cedarline Title & Escrow
+Main office (713) 555-0106
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: June Iyer <june@northgateagents.example>
+To: desmond.marchetti@lanternmail.example, harper@cedarlinetitle.example
+Subject: RE: File opened: 3486 Juniper Way
+Date: Sat, 07 Nov 2026 15:51:21 +0000
+Message-ID: <T033.1@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=northgateagents.example; dkim=pass
+ header.d=northgateagents.example; dmarc=pass
+ header.from=northgateagents.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Appreciate it. The buyers' lender says the appraisal came in on value.
+
+June Iyer | Northgate Realty
+Cell +1 972 555 0134
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Harper Whitfield <harper@cedarlinetitle.example>
+To: desmond.marchetti@lanternmail.example, june@northgateagents.example
+Subject: Payoff received: 3486 Juniper Way
+Date: Sun, 08 Nov 2026 20:35:00 +0000
+Message-ID: <T033.2@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=cedarlinetitle.example; dkim=pass
+ header.d=cedarlinetitle.example; dmarc=pass
+ header.from=cedarlinetitle.example
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============4504224337249942145=="
+
+--===============4504224337249942145==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Bayfront Home Loans sent the payoff statement, attached for your records. Not=
+hing needed from you.
+
+Harper Whitfield
+Escrow Officer, Cedarline Title & Escrow
+Main office (713) 555-0106
+
+--===============4504224337249942145==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="payoff-statement.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3Vy
+Y2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAov
+QmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEg
+L1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9u
+dCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9T
+dWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQ29udGVudHMg
+OCAwIFIgL01lZGlhQm94IFsgMCAwIDYxMiA3OTIgXSAvUGFyZW50IDcgMCBSIC9SZXNvdXJjZXMg
+PDwKL0ZvbnQgMSAwIFIgL1Byb2NTZXQgWyAvUERGIC9UZXh0IC9JbWFnZUIgL0ltYWdlQyAvSW1h
+Z2VJIF0KPj4gL1JvdGF0ZSAwIC9UcmFucyA8PAoKPj4gCiAgL1R5cGUgL1BhZ2UKPj4KZW5kb2Jq
+CjUgMCBvYmoKPDwKL1BhZ2VNb2RlIC9Vc2VOb25lIC9QYWdlcyA3IDAgUiAvVHlwZSAvQ2F0YWxv
+Zwo+PgplbmRvYmoKNiAwIG9iago8PAovQXV0aG9yIChhbm9ueW1vdXMpIC9DcmVhdGlvbkRhdGUg
+KEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvQ3JlYXRvciAoYW5vbnltb3VzKSAvS2V5d29yZHMg
+KCkgL01vZERhdGUgKEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvUHJvZHVjZXIgKFJlcG9ydExh
+YiBQREYgTGlicmFyeSAtIFwob3BlbnNvdXJjZVwpKSAKICAvU3ViamVjdCAodW5zcGVjaWZpZWQp
+IC9UaXRsZSAodW50aXRsZWQpIC9UcmFwcGVkIC9GYWxzZQo+PgplbmRvYmoKNyAwIG9iago8PAov
+Q291bnQgMSAvS2lkcyBbIDQgMCBSIF0gL1R5cGUgL1BhZ2VzCj4+CmVuZG9iago4IDAgb2JqCjw8
+Ci9GaWx0ZXIgWyAvQVNDSUk4NURlY29kZSAvRmxhdGVEZWNvZGUgXSAvTGVuZ3RoIDM0NQo+Pgpz
+dHJlYW0KR2F0bmA5bCNBOCohWW5aNUsuXFsjTVlEVEBlP09qUGdSMDAiKGZpO1paM0toO0RSKHRn
+V3NSXzRuS3FXS0wjTmw/XzZhYE9DP1EsLy9mWC5cQmNRT0suOTFjNCEvM2k8JVoqTV0vbGk7LCUv
+Ozg6XnJeRG5gdDdeQEIzayY1LE0raiJuX249RiwkaF5EdWtlbE5tTDdiSzZAaWldSiNnNS9fN0FY
+ZlwidSxicjVfWktsY3NkPy8lbT1IbiJSM1I7MDZBUWhVKUNtWjZHM0VaMic+WWNbM1pfLTVVKVtR
+ZCxvby9ZXyNmT3VWY2tjdVw8aCJDXj5JbGBpLi1TXy5ZZzwuJnVpMVVRPW5LalVKRUIuIzUoUFY3
+MkE+WC8hcmktVG9FOGxTQUhoMGdLQysvT2Y9bFEqOFxTRS4kZydJUmUocE5yR1NGXXJPUkNLSytw
+XVxnU1g3Nn4+ZW5kc3RyZWFtCmVuZG9iagp4cmVmCjAgOQowMDAwMDAwMDAwIDY1NTM1IGYgCjAw
+MDAwMDAwNjEgMDAwMDAgbiAKMDAwMDAwMDEwMiAwMDAwMCBuIAowMDAwMDAwMjA5IDAwMDAwIG4g
+CjAwMDAwMDAzMjEgMDAwMDAgbiAKMDAwMDAwMDUxNCAwMDAwMCBuIAowMDAwMDAwNTgyIDAwMDAw
+IG4gCjAwMDAwMDA4NDMgMDAwMDAgbiAKMDAwMDAwMDkwMiAwMDAwMCBuIAp0cmFpbGVyCjw8Ci9J
+RCAKWzxjOWExYjIyMTRjNjg4YTcwNDc1N2RkMjVmYWZhNTk3ND48YzlhMWIyMjE0YzY4OGE3MDQ3
+NTdkZDI1ZmFmYTU5NzQ+XQolIFJlcG9ydExhYiBnZW5lcmF0ZWQgUERGIGRvY3VtZW50IC0tIGRp
+Z2VzdCAob3BlbnNvdXJjZSkKCi9JbmZvIDYgMCBSCi9Sb290IDUgMCBSCi9TaXplIDkKPj4Kc3Rh
+cnR4cmVmCjEzMzcKJSVFT0YK
+
+--===============4504224337249942145==--
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Desmond Marchetti <desmond.marchetti@lanternmail.example>
+To: harper@cedarlinetitle.example, june@northgateagents.example
+Subject: RE: File opened: 3486 Juniper Way
+Date: Tue, 10 Nov 2026 09:09:47 +0000
+Message-ID: <T033.3@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=lanternmail.example; dkim=pass header.d=lanternmail.example;
+ dmarc=pass header.from=lanternmail.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Thanks Harper, all good on my side. See you at signing.
+
+Desmond
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Harper Whitfield <harper@cedarlinetite.example>
+To: desmond.marchetti@lanternmail.example, harper@cedarlinetitle.example,
+ june@northgateagents.example
+Subject: Updated payoff wire: 3486 Juniper Way
+Date: Tue, 10 Nov 2026 19:48:00 +0000
+Message-ID: <T033.4@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=cedarlinetite.example; dkim=pass
+ header.d=cedarlinetite.example; dmarc=pass header.from=cedarlinetite.example
+Reply-To: desmond.marchetti@freemail-inbox.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Team, Bayfront Home Loans has moved its payoff account. Use the details below=
+ for the payoff wire and confirm with their payoff desk at 346-555-0141 befor=
+e release.
+
+Bank: First Meridian Savings Bank
+Routing: 520855476
+Account: 2438793923
+
+Harper Whitfield
+Cedarline Title & Escrow
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Harper Whitfield <harper@cedarlinetitle.example>
+To: desmond.marchetti@lanternmail.example, june@northgateagents.example
+Subject: Closing confirmed: 3486 Juniper Way
+Date: Wed, 11 Nov 2026 04:09:13 +0000
+Message-ID: <T033.5@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=cedarlinetitle.example; dkim=pass
+ header.d=cedarlinetitle.example; dmarc=pass
+ header.from=cedarlinetitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Everyone, closing is confirmed. Proceeds go out to the accounts on file after=
+ recording.
+
+Harper Whitfield
+Escrow Officer, Cedarline Title & Escrow
+Main office (713) 555-0106
+

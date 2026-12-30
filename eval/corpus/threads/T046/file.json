@@ -1,0 +1,71 @@
+{
+  "file_id": "T046",
+  "property_address": "3881 Alder Ct",
+  "opened_at": "2026-11-11T15:00:00+00:00",
+  "officer": "priya@riverstonetitle.example",
+  "internal_domains": [
+    "riverstonetitle.example"
+  ],
+  "known_domains": [
+    "pinecrestmail.example",
+    "northgateagents.example",
+    "kestrelmortgage.example"
+  ],
+  "anchors": [
+    {
+      "kind": "phone",
+      "value": "(713) 555-0192",
+      "party": "title_company",
+      "party_name": "Riverstone Title"
+    },
+    {
+      "kind": "phone",
+      "value": "(713) 555-0171",
+      "party": "seller",
+      "party_name": "Leah Abernathy"
+    },
+    {
+      "kind": "account_number",
+      "value": "15486116",
+      "party": "seller",
+      "party_name": "Leah Abernathy"
+    },
+    {
+      "kind": "routing_number",
+      "value": "510310811",
+      "party": "seller",
+      "party_name": "Leah Abernathy"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Leah Abernathy",
+      "party": "seller",
+      "party_name": "Leah Abernathy"
+    },
+    {
+      "kind": "phone",
+      "value": "(346) 555-0161",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    },
+    {
+      "kind": "account_number",
+      "value": "36628370",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    },
+    {
+      "kind": "routing_number",
+      "value": "534512624",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Kestrel Mortgage",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    }
+  ],
+  "verifications": []
+}

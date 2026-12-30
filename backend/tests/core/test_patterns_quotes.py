@@ -36,12 +36,15 @@ def test_no_numbers_in_plain_text() -> None:
 
 def test_grounded_requires_verbatim_quote_and_value_inside() -> None:
     source = "Call our desk at (713) 555-0142.\nThanks"
-    good = ExtractedItem(kind=ContactKind.PHONE, value="713-555-0142",
-                         quote="Call our desk at (713) 555-0142.")
-    invented = ExtractedItem(kind=ContactKind.PHONE, value="(713) 555-0148",
-                             quote="Call our desk at (713) 555-0148.")
-    wrong_value = ExtractedItem(kind=ContactKind.PHONE, value="(713) 555-0148",
-                                quote="Call our desk at (713) 555-0142.")
+    good = ExtractedItem(
+        kind=ContactKind.PHONE, value="713-555-0142", quote="Call our desk at (713) 555-0142."
+    )
+    invented = ExtractedItem(
+        kind=ContactKind.PHONE, value="(713) 555-0148", quote="Call our desk at (713) 555-0148."
+    )
+    wrong_value = ExtractedItem(
+        kind=ContactKind.PHONE, value="(713) 555-0148", quote="Call our desk at (713) 555-0142."
+    )
     assert grounded(good, source)
     assert not grounded(invented, source)
     assert not grounded(wrong_value, source)
@@ -49,6 +52,9 @@ def test_grounded_requires_verbatim_quote_and_value_inside() -> None:
 
 def test_grounded_tolerates_whitespace_and_smart_quotes() -> None:
     source = "Our  “closing desk”\nnumber is 713-555-0142."
-    item = ExtractedItem(kind=ContactKind.PHONE, value="713-555-0142",
-                         quote='Our "closing desk" number is 713-555-0142.')
+    item = ExtractedItem(
+        kind=ContactKind.PHONE,
+        value="713-555-0142",
+        quote='Our "closing desk" number is 713-555-0142.',
+    )
     assert grounded(item, source)

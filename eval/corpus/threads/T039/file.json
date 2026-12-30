@@ -1,0 +1,71 @@
+{
+  "file_id": "T039",
+  "property_address": "7348 Juniper Way",
+  "opened_at": "2026-11-08T15:00:00+00:00",
+  "officer": "owen@cedarlinetitle.example",
+  "internal_domains": [
+    "cedarlinetitle.example"
+  ],
+  "known_domains": [
+    "pinecrestmail.example",
+    "sablewoodrealty.example",
+    "kestrelmortgage.example"
+  ],
+  "anchors": [
+    {
+      "kind": "phone",
+      "value": "(713) 555-0102",
+      "party": "title_company",
+      "party_name": "Cedarline Title & Escrow"
+    },
+    {
+      "kind": "phone",
+      "value": "(214) 555-0138",
+      "party": "seller",
+      "party_name": "Lucia Fairbanks"
+    },
+    {
+      "kind": "account_number",
+      "value": "290589731601",
+      "party": "seller",
+      "party_name": "Lucia Fairbanks"
+    },
+    {
+      "kind": "routing_number",
+      "value": "588555815",
+      "party": "seller",
+      "party_name": "Lucia Fairbanks"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Lucia Fairbanks",
+      "party": "seller",
+      "party_name": "Lucia Fairbanks"
+    },
+    {
+      "kind": "phone",
+      "value": "(281) 555-0143",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    },
+    {
+      "kind": "account_number",
+      "value": "07552019",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    },
+    {
+      "kind": "routing_number",
+      "value": "509710299",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Kestrel Mortgage",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    }
+  ],
+  "verifications": []
+}

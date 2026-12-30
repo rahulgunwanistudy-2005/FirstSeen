@@ -1,0 +1,71 @@
+{
+  "file_id": "T004",
+  "property_address": "6143 Willow Bend Dr",
+  "opened_at": "2026-11-10T15:00:00+00:00",
+  "officer": "nora@copperfieldescrow.example",
+  "internal_domains": [
+    "copperfieldescrow.example"
+  ],
+  "known_domains": [
+    "brightinbox.example",
+    "sablewoodrealty.example",
+    "kestrelmortgage.example"
+  ],
+  "anchors": [
+    {
+      "kind": "phone",
+      "value": "(713) 555-0103",
+      "party": "title_company",
+      "party_name": "Copperfield Escrow"
+    },
+    {
+      "kind": "phone",
+      "value": "(469) 555-0132",
+      "party": "seller",
+      "party_name": "June Castellanos"
+    },
+    {
+      "kind": "account_number",
+      "value": "7999810097",
+      "party": "seller",
+      "party_name": "June Castellanos"
+    },
+    {
+      "kind": "routing_number",
+      "value": "534186513",
+      "party": "seller",
+      "party_name": "June Castellanos"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "June Castellanos",
+      "party": "seller",
+      "party_name": "June Castellanos"
+    },
+    {
+      "kind": "phone",
+      "value": "(214) 555-0142",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    },
+    {
+      "kind": "account_number",
+      "value": "6731629981",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    },
+    {
+      "kind": "routing_number",
+      "value": "545816843",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Kestrel Mortgage",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    }
+  ],
+  "verifications": []
+}

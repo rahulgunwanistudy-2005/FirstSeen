@@ -1,0 +1,88 @@
+{
+  "file_id": "T013",
+  "property_address": "139 Ridgeback Trl",
+  "opened_at": "2026-11-11T15:00:00+00:00",
+  "officer": "marcus@larkhaventitle.example",
+  "internal_domains": [
+    "larkhaventitle.example"
+  ],
+  "known_domains": [
+    "lanternmail.example",
+    "northgateagents.example",
+    "bayfronthomeloans.example"
+  ],
+  "anchors": [
+    {
+      "kind": "phone",
+      "value": "(713) 555-0117",
+      "party": "title_company",
+      "party_name": "Larkhaven Title Co."
+    },
+    {
+      "kind": "phone",
+      "value": "(972) 555-0188",
+      "party": "seller",
+      "party_name": "June Ortiz"
+    },
+    {
+      "kind": "account_number",
+      "value": "8100182050",
+      "party": "seller",
+      "party_name": "June Ortiz"
+    },
+    {
+      "kind": "routing_number",
+      "value": "593890316",
+      "party": "seller",
+      "party_name": "June Ortiz"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "June Ortiz",
+      "party": "seller",
+      "party_name": "June Ortiz"
+    },
+    {
+      "kind": "phone",
+      "value": "(972) 555-0113",
+      "party": "lender",
+      "party_name": "Bayfront Home Loans"
+    },
+    {
+      "kind": "account_number",
+      "value": "304838084477",
+      "party": "lender",
+      "party_name": "Bayfront Home Loans"
+    },
+    {
+      "kind": "routing_number",
+      "value": "524525485",
+      "party": "lender",
+      "party_name": "Bayfront Home Loans"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Bayfront Home Loans",
+      "party": "lender",
+      "party_name": "Bayfront Home Loans"
+    }
+  ],
+  "verifications": [
+    {
+      "kind": "account_number",
+      "value": "3946200904",
+      "verified_via": "(972) 555-0188",
+      "method": "Called seller at the number on file",
+      "by": "marcus@larkhaventitle.example",
+      "at": "2026-11-16T00:36:00+00:00"
+    },
+    {
+      "kind": "routing_number",
+      "value": "505953021",
+      "verified_via": "(972) 555-0188",
+      "method": "Called seller at the number on file",
+      "by": "marcus@larkhaventitle.example",
+      "at": "2026-11-16T00:36:00+00:00"
+    }
+  ]
+}

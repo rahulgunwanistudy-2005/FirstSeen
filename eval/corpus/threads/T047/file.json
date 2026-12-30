@@ -1,0 +1,71 @@
+{
+  "file_id": "T047",
+  "property_address": "3643 Kingfisher Rd",
+  "opened_at": "2026-11-08T15:00:00+00:00",
+  "officer": "harper@larkhaventitle.example",
+  "internal_domains": [
+    "larkhaventitle.example"
+  ],
+  "known_domains": [
+    "lanternmail.example",
+    "sablewoodrealty.example",
+    "bayfronthomeloans.example"
+  ],
+  "anchors": [
+    {
+      "kind": "phone",
+      "value": "(713) 555-0199",
+      "party": "title_company",
+      "party_name": "Larkhaven Title Co."
+    },
+    {
+      "kind": "phone",
+      "value": "(346) 555-0132",
+      "party": "seller",
+      "party_name": "Priya Fairbanks"
+    },
+    {
+      "kind": "account_number",
+      "value": "62704451",
+      "party": "seller",
+      "party_name": "Priya Fairbanks"
+    },
+    {
+      "kind": "routing_number",
+      "value": "508688270",
+      "party": "seller",
+      "party_name": "Priya Fairbanks"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Priya Fairbanks",
+      "party": "seller",
+      "party_name": "Priya Fairbanks"
+    },
+    {
+      "kind": "phone",
+      "value": "(346) 555-0112",
+      "party": "lender",
+      "party_name": "Bayfront Home Loans"
+    },
+    {
+      "kind": "account_number",
+      "value": "9289481107",
+      "party": "lender",
+      "party_name": "Bayfront Home Loans"
+    },
+    {
+      "kind": "routing_number",
+      "value": "595675380",
+      "party": "lender",
+      "party_name": "Bayfront Home Loans"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Bayfront Home Loans",
+      "party": "lender",
+      "party_name": "Bayfront Home Loans"
+    }
+  ],
+  "verifications": []
+}

@@ -1,0 +1,168 @@
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Lucia Okafor <lucia@cedarlinetitle.example>
+To: june.castellanos@lanternmail.example, priya@tidewaterpg.example
+Subject: File opened: 7037 Quarry Ln
+Date: Thu, 12 Nov 2026 17:24:00 +0000
+Message-ID: <T011.0@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=cedarlinetitle.example; dkim=pass
+ header.d=cedarlinetitle.example; dmarc=pass
+ header.from=cedarlinetitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi June and Priya,
+
+We've opened escrow for 7037 Quarry Ln. Your seller proceeds will be wired to=
+ the Coastal Union Bank account you gave us at intake. If anything about fund=
+s ever changes, call our main office on the number from your opening letter; =
+we will never change wire details by email.
+
+Lucia Okafor
+Escrow Officer, Cedarline Title & Escrow
+Main office (713) 555-0116
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Priya Ortiz <priya@tidewaterpg.example>
+To: june.castellanos@lanternmail.example, lucia@cedarlinetitle.example
+Subject: RE: File opened: 7037 Quarry Ln
+Date: Fri, 13 Nov 2026 17:02:28 +0000
+Message-ID: <T011.1@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=tidewaterpg.example; dkim=pass header.d=tidewaterpg.example;
+ dmarc=pass header.from=tidewaterpg.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Thanks Lucia. Buyers are confirmed for the walkthrough on Monday and closing =
+is set for the 18th at 10 am.
+
+Priya Ortiz | Tidewater Property Group
+Cell +1 409 555 0192
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Lucia Okafor <lucia@cedarlinetitle.example>
+To: june.castellanos@lanternmail.example, priya@tidewaterpg.example
+Subject: Payoff received: 7037 Quarry Ln
+Date: Sat, 14 Nov 2026 17:54:34 +0000
+Message-ID: <T011.2@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=cedarlinetitle.example; dkim=pass
+ header.d=cedarlinetitle.example; dmarc=pass
+ header.from=cedarlinetitle.example
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============5892319439858461887=="
+
+--===============5892319439858461887==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Kestrel Mortgage sent the payoff statement, attached for your records. Nothin=
+g needed from you.
+
+Lucia Okafor
+Escrow Officer, Cedarline Title & Escrow
+Main office (713) 555-0116
+
+--===============5892319439858461887==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="payoff-statement.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3Vy
+Y2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAov
+QmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEg
+L1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9u
+dCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9T
+dWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQ29udGVudHMg
+OCAwIFIgL01lZGlhQm94IFsgMCAwIDYxMiA3OTIgXSAvUGFyZW50IDcgMCBSIC9SZXNvdXJjZXMg
+PDwKL0ZvbnQgMSAwIFIgL1Byb2NTZXQgWyAvUERGIC9UZXh0IC9JbWFnZUIgL0ltYWdlQyAvSW1h
+Z2VJIF0KPj4gL1JvdGF0ZSAwIC9UcmFucyA8PAoKPj4gCiAgL1R5cGUgL1BhZ2UKPj4KZW5kb2Jq
+CjUgMCBvYmoKPDwKL1BhZ2VNb2RlIC9Vc2VOb25lIC9QYWdlcyA3IDAgUiAvVHlwZSAvQ2F0YWxv
+Zwo+PgplbmRvYmoKNiAwIG9iago8PAovQXV0aG9yIChhbm9ueW1vdXMpIC9DcmVhdGlvbkRhdGUg
+KEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvQ3JlYXRvciAoYW5vbnltb3VzKSAvS2V5d29yZHMg
+KCkgL01vZERhdGUgKEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvUHJvZHVjZXIgKFJlcG9ydExh
+YiBQREYgTGlicmFyeSAtIFwob3BlbnNvdXJjZVwpKSAKICAvU3ViamVjdCAodW5zcGVjaWZpZWQp
+IC9UaXRsZSAodW50aXRsZWQpIC9UcmFwcGVkIC9GYWxzZQo+PgplbmRvYmoKNyAwIG9iago8PAov
+Q291bnQgMSAvS2lkcyBbIDQgMCBSIF0gL1R5cGUgL1BhZ2VzCj4+CmVuZG9iago4IDAgb2JqCjw8
+Ci9GaWx0ZXIgWyAvQVNDSUk4NURlY29kZSAvRmxhdGVEZWNvZGUgXSAvTGVuZ3RoIDM0NAo+Pgpz
+dHJlYW0KR2F0bmBaIzUxSiYtaCZVOltzSztWNyY5aUU3ZEYtVidLbW05MyVmPi9mNnRxQ3VoJTlb
+cjJVTlBwJE41amNiSD1eOlZpaTYtYk5kSihYayVeZ2csKjRidCI1R1IsRSFBN0BGaF1wakZyK1g2
+QVsiSldnMS0kYiFjRXVbUmxaPGFtVClpLjpHXTBHTlFKMUUmJ25kLWUxWSo9cTlVcVdDIi1nWmU3
+TkdSKmIwRkkhZlhRYyFtQHVRNj0mUkddVm0+KyheIz9gYTNEbG0jWS1IOEA6V2MtM0NwPHA/PGI3
+ZGRRXlF1ZE8ybzJLQVdjJCFcZ0A3RHFWZk9VYlJfWUIuW0NWNDJVNTRJJ2poWURkbk4hNTsvQnNo
+Lm9bJiRhazJeU1EkLzVaOzAuNFkxNj80bypOQ3JsbFxrWnJVajErNmNHTUleJ0cjLCY0WSYoMWch
+Nz4yVDhjfj5lbmRzdHJlYW0KZW5kb2JqCnhyZWYKMCA5CjAwMDAwMDAwMDAgNjU1MzUgZiAKMDAw
+MDAwMDA2MSAwMDAwMCBuIAowMDAwMDAwMTAyIDAwMDAwIG4gCjAwMDAwMDAyMDkgMDAwMDAgbiAK
+MDAwMDAwMDMyMSAwMDAwMCBuIAowMDAwMDAwNTE0IDAwMDAwIG4gCjAwMDAwMDA1ODIgMDAwMDAg
+biAKMDAwMDAwMDg0MyAwMDAwMCBuIAowMDAwMDAwOTAyIDAwMDAwIG4gCnRyYWlsZXIKPDwKL0lE
+IApbPGFmZjI0ZmQ5NTdmNmQ4MTBhZjFlNWI2NDc0NjdmNDdlPjxhZmYyNGZkOTU3ZjZkODEwYWYx
+ZTViNjQ3NDY3ZjQ3ZT5dCiUgUmVwb3J0TGFiIGdlbmVyYXRlZCBQREYgZG9jdW1lbnQgLS0gZGln
+ZXN0IChvcGVuc291cmNlKQoKL0luZm8gNiAwIFIKL1Jvb3QgNSAwIFIKL1NpemUgOQo+PgpzdGFy
+dHhyZWYKMTMzNgolJUVPRgo=
+
+--===============5892319439858461887==--
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: June Castellanos <june.castellanos@lanternmail.example>
+To: lucia@cedarlinetitle.example, priya@tidewaterpg.example
+Subject: RE: File opened: 7037 Quarry Ln
+Date: Mon, 16 Nov 2026 04:30:58 +0000
+Message-ID: <T011.3@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=lanternmail.example; dkim=pass header.d=lanternmail.example;
+ dmarc=pass header.from=lanternmail.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Thanks. I'll bring my ID to the signing on the 18th.
+
+June
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: June Castellanos <june.castellanos@lanternmail.example>
+To: lucia@cedarlinetitle.example, priya@tidewaterpg.example
+Subject: RE: Closing confirmed: 7037 Quarry Ln
+Date: Mon, 16 Nov 2026 19:48:00 +0000
+Message-ID: <T011.4@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=lanternmail.example; dkim=pass header.d=lanternmail.example;
+ dmarc=pass header.from=lanternmail.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Lucia, my old bank froze the account after a fraud alert, so the proceeds nee=
+d to go to my account at Coastal Union Bank now.
+
+Routing: 569773771
+Account: 8418965079
+
+Thanks,
+June
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Lucia Okafor <lucia@cedarlinetitle.example>
+To: june.castellanos@lanternmail.example, priya@tidewaterpg.example
+Subject: Closing confirmed: 7037 Quarry Ln
+Date: Tue, 17 Nov 2026 10:53:03 +0000
+Message-ID: <T011.5@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=cedarlinetitle.example; dkim=pass
+ header.d=cedarlinetitle.example; dmarc=pass
+ header.from=cedarlinetitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Everyone, closing is confirmed. Proceeds go out to the accounts on file after=
+ recording.
+
+Lucia Okafor
+Escrow Officer, Cedarline Title & Escrow
+Main office (713) 555-0116
+

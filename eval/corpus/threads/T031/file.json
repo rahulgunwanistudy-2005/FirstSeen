@@ -1,0 +1,71 @@
+{
+  "file_id": "T031",
+  "property_address": "7748 Kingfisher Rd",
+  "opened_at": "2026-11-10T15:00:00+00:00",
+  "officer": "tobias@larkhaventitle.example",
+  "internal_domains": [
+    "larkhaventitle.example"
+  ],
+  "known_domains": [
+    "lanternmail.example",
+    "sablewoodrealty.example",
+    "kestrelmortgage.example"
+  ],
+  "anchors": [
+    {
+      "kind": "phone",
+      "value": "(713) 555-0121",
+      "party": "title_company",
+      "party_name": "Larkhaven Title Co."
+    },
+    {
+      "kind": "phone",
+      "value": "(469) 555-0103",
+      "party": "seller",
+      "party_name": "Priya Whitfield"
+    },
+    {
+      "kind": "account_number",
+      "value": "1306469767",
+      "party": "seller",
+      "party_name": "Priya Whitfield"
+    },
+    {
+      "kind": "routing_number",
+      "value": "546091117",
+      "party": "seller",
+      "party_name": "Priya Whitfield"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Priya Whitfield",
+      "party": "seller",
+      "party_name": "Priya Whitfield"
+    },
+    {
+      "kind": "phone",
+      "value": "(832) 555-0159",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    },
+    {
+      "kind": "account_number",
+      "value": "42769370",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    },
+    {
+      "kind": "routing_number",
+      "value": "583282701",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Kestrel Mortgage",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    }
+  ],
+  "verifications": []
+}

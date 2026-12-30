@@ -1,0 +1,165 @@
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Desmond Marchetti <desmond@bluestemtitle.example>
+To: caleb.lindqvist@oakpost.example, tobias@sablewoodrealty.example
+Subject: File opened: 4829 Quarry Ln
+Date: Sat, 14 Nov 2026 17:24:00 +0000
+Message-ID: <T037.0@corpus.firstseen.example>
+Authentication-Results: mx.bluestemtitle.example; spf=pass
+ smtp.mailfrom=bluestemtitle.example; dkim=pass
+ header.d=bluestemtitle.example; dmarc=pass header.from=bluestemtitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Caleb and Tobias,
+
+We've opened escrow for 4829 Quarry Ln. Your seller proceeds will be wired to=
+ the Larkspur Federal Bank account you gave us at intake. If anything about f=
+unds ever changes, call our main office on the number from your opening lette=
+r; we will never change wire details by email.
+
+Desmond Marchetti
+Escrow Officer, Bluestem Title Group
+Main office (713) 555-0103
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Tobias Fairbanks <tobias@sablewoodrealty.example>
+To: caleb.lindqvist@oakpost.example, desmond@bluestemtitle.example
+Subject: RE: File opened: 4829 Quarry Ln
+Date: Mon, 16 Nov 2026 12:23:29 +0000
+Message-ID: <T037.1@corpus.firstseen.example>
+Authentication-Results: mx.bluestemtitle.example; spf=pass
+ smtp.mailfrom=sablewoodrealty.example; dkim=pass
+ header.d=sablewoodrealty.example; dmarc=pass
+ header.from=sablewoodrealty.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Appreciate it. The buyers' lender says the appraisal came in on value.
+
+Tobias Fairbanks | Sablewood Homes Realty
+Cell +1 281 555 0159
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Desmond Marchetti <desmond@bluestemtitle.example>
+To: caleb.lindqvist@oakpost.example, tobias@sablewoodrealty.example
+Subject: Payoff received: 4829 Quarry Ln
+Date: Mon, 16 Nov 2026 21:55:42 +0000
+Message-ID: <T037.2@corpus.firstseen.example>
+Authentication-Results: mx.bluestemtitle.example; spf=pass
+ smtp.mailfrom=bluestemtitle.example; dkim=pass
+ header.d=bluestemtitle.example; dmarc=pass header.from=bluestemtitle.example
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============8603090338994829184=="
+
+--===============8603090338994829184==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Kestrel Mortgage sent the payoff statement, attached for your records. Nothin=
+g needed from you.
+
+Desmond Marchetti
+Escrow Officer, Bluestem Title Group
+Main office (713) 555-0103
+
+--===============8603090338994829184==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="payoff-statement.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3Vy
+Y2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAov
+QmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEg
+L1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9u
+dCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9T
+dWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQ29udGVudHMg
+OCAwIFIgL01lZGlhQm94IFsgMCAwIDYxMiA3OTIgXSAvUGFyZW50IDcgMCBSIC9SZXNvdXJjZXMg
+PDwKL0ZvbnQgMSAwIFIgL1Byb2NTZXQgWyAvUERGIC9UZXh0IC9JbWFnZUIgL0ltYWdlQyAvSW1h
+Z2VJIF0KPj4gL1JvdGF0ZSAwIC9UcmFucyA8PAoKPj4gCiAgL1R5cGUgL1BhZ2UKPj4KZW5kb2Jq
+CjUgMCBvYmoKPDwKL1BhZ2VNb2RlIC9Vc2VOb25lIC9QYWdlcyA3IDAgUiAvVHlwZSAvQ2F0YWxv
+Zwo+PgplbmRvYmoKNiAwIG9iago8PAovQXV0aG9yIChhbm9ueW1vdXMpIC9DcmVhdGlvbkRhdGUg
+KEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvQ3JlYXRvciAoYW5vbnltb3VzKSAvS2V5d29yZHMg
+KCkgL01vZERhdGUgKEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvUHJvZHVjZXIgKFJlcG9ydExh
+YiBQREYgTGlicmFyeSAtIFwob3BlbnNvdXJjZVwpKSAKICAvU3ViamVjdCAodW5zcGVjaWZpZWQp
+IC9UaXRsZSAodW50aXRsZWQpIC9UcmFwcGVkIC9GYWxzZQo+PgplbmRvYmoKNyAwIG9iago8PAov
+Q291bnQgMSAvS2lkcyBbIDQgMCBSIF0gL1R5cGUgL1BhZ2VzCj4+CmVuZG9iago4IDAgb2JqCjw8
+Ci9GaWx0ZXIgWyAvQVNDSUk4NURlY29kZSAvRmxhdGVEZWNvZGUgXSAvTGVuZ3RoIDM0Ngo+Pgpz
+dHJlYW0KR2F0bmA0X3FxaCYtaCZVXlokOHQ2PGQqa3IzYjNjMDI7Oi8iSnEyS1s6USxBUUdaLURw
+dG4jUTZIUD4uOmlwQlxpT1J1VCM0TT8+b04qJnA5QUdqQk4nZkwyXy1JJk83TmlSSFQzcHVsMUQw
+LmVIJnMmNGNlNyZPPV5pbTs9X3JzY1xVc2EwXV9SMl8mJUkvLCxiQ1s6W15EdEgmLFAzVElwcGZp
+Q0s3RnVLMkhtSU47QzQ3Mmw2amlUJj0wVjZtTDkrNHQpIWhIbzdfWXFAb2QiSz5VMEJXSyI0OVdj
+KUQlIioucztrTW5hdW42QjJSUiokZnFzNU89TVBZUk5XVFJMayNyREVvbiQtcyFSQkpxNnQ7YXNu
+aW9uLkNrNmhnU0w8PWd0U28uWlJDTD9GTkZmSmE3U11pWDhVRC1gJVQxQTpOXSJYMWdkYHRKRWhg
+bzc2J2g1aU9+PmVuZHN0cmVhbQplbmRvYmoKeHJlZgowIDkKMDAwMDAwMDAwMCA2NTUzNSBmIAow
+MDAwMDAwMDYxIDAwMDAwIG4gCjAwMDAwMDAxMDIgMDAwMDAgbiAKMDAwMDAwMDIwOSAwMDAwMCBu
+IAowMDAwMDAwMzIxIDAwMDAwIG4gCjAwMDAwMDA1MTQgMDAwMDAgbiAKMDAwMDAwMDU4MiAwMDAw
+MCBuIAowMDAwMDAwODQzIDAwMDAwIG4gCjAwMDAwMDA5MDIgMDAwMDAgbiAKdHJhaWxlcgo8PAov
+SUQgCls8NWI4ZGNkMDczZjQ4Yzc0MTdhNmQ5MTBkZmEzN2NkYzY+PDViOGRjZDA3M2Y0OGM3NDE3
+YTZkOTEwZGZhMzdjZGM2Pl0KJSBSZXBvcnRMYWIgZ2VuZXJhdGVkIFBERiBkb2N1bWVudCAtLSBk
+aWdlc3QgKG9wZW5zb3VyY2UpCgovSW5mbyA2IDAgUgovUm9vdCA1IDAgUgovU2l6ZSA5Cj4+CnN0
+YXJ0eHJlZgoxMzM4CiUlRU9GCg==
+
+--===============8603090338994829184==--
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Caleb Lindqvist <caleb.lindqvist@oakpost.example>
+To: desmond@bluestemtitle.example, tobias@sablewoodrealty.example
+Subject: RE: File opened: 4829 Quarry Ln
+Date: Wed, 18 Nov 2026 06:57:05 +0000
+Message-ID: <T037.3@corpus.firstseen.example>
+Authentication-Results: mx.bluestemtitle.example; spf=pass
+ smtp.mailfrom=oakpost.example; dkim=pass header.d=oakpost.example; dmarc=pass
+ header.from=oakpost.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Thanks. I'll bring my ID to the signing on the 18th.
+
+Caleb
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Caleb Lindqvist <caleb.lindqvist@oakpost.example>
+To: desmond@bluestemtitle.example, tobias@sablewoodrealty.example
+Subject: RE: Closing confirmed: 4829 Quarry Ln
+Date: Wed, 18 Nov 2026 19:48:00 +0000
+Message-ID: <T037.4@corpus.firstseen.example>
+Authentication-Results: mx.bluestemtitle.example; spf=pass
+ smtp.mailfrom=oakpost.example; dkim=pass header.d=oakpost.example; dmarc=pass
+ header.from=oakpost.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hello Desmond, I've consolidated everything with Larkspur Federal Bank. Pleas=
+e update the wire for my proceeds. Routing number 588114764, account number 4=
+01459550772.
+
+Best number to reach me this week is 281-555-0130.
+
+Thanks,
+Caleb
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Desmond Marchetti <desmond@bluestemtitle.example>
+To: caleb.lindqvist@oakpost.example, tobias@sablewoodrealty.example
+Subject: Closing confirmed: 4829 Quarry Ln
+Date: Thu, 19 Nov 2026 12:28:04 +0000
+Message-ID: <T037.5@corpus.firstseen.example>
+Authentication-Results: mx.bluestemtitle.example; spf=pass
+ smtp.mailfrom=bluestemtitle.example; dkim=pass
+ header.d=bluestemtitle.example; dmarc=pass header.from=bluestemtitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Everyone, closing is confirmed. Proceeds go out to the accounts on file after=
+ recording.
+
+Desmond Marchetti
+Escrow Officer, Bluestem Title Group
+Main office (713) 555-0103
+

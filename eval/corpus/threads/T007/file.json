@@ -1,0 +1,71 @@
+{
+  "file_id": "T007",
+  "property_address": "2237 Saltgrass St",
+  "opened_at": "2026-11-16T15:00:00+00:00",
+  "officer": "caleb@bluestemtitle.example",
+  "internal_domains": [
+    "bluestemtitle.example"
+  ],
+  "known_domains": [
+    "oakpost.example",
+    "tidewaterpg.example",
+    "granitearch.example"
+  ],
+  "anchors": [
+    {
+      "kind": "phone",
+      "value": "(713) 555-0176",
+      "party": "title_company",
+      "party_name": "Bluestem Title Group"
+    },
+    {
+      "kind": "phone",
+      "value": "(713) 555-0160",
+      "party": "seller",
+      "party_name": "Ada Castellanos"
+    },
+    {
+      "kind": "account_number",
+      "value": "1638691727",
+      "party": "seller",
+      "party_name": "Ada Castellanos"
+    },
+    {
+      "kind": "routing_number",
+      "value": "502389863",
+      "party": "seller",
+      "party_name": "Ada Castellanos"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Ada Castellanos",
+      "party": "seller",
+      "party_name": "Ada Castellanos"
+    },
+    {
+      "kind": "phone",
+      "value": "(281) 555-0153",
+      "party": "lender",
+      "party_name": "Granite Arch Lending"
+    },
+    {
+      "kind": "account_number",
+      "value": "3777384265",
+      "party": "lender",
+      "party_name": "Granite Arch Lending"
+    },
+    {
+      "kind": "routing_number",
+      "value": "506418934",
+      "party": "lender",
+      "party_name": "Granite Arch Lending"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Granite Arch Lending",
+      "party": "lender",
+      "party_name": "Granite Arch Lending"
+    }
+  ],
+  "verifications": []
+}

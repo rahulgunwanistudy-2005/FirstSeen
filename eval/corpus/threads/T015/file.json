@@ -1,0 +1,88 @@
+{
+  "file_id": "T015",
+  "property_address": "4624 Saltgrass St",
+  "opened_at": "2026-11-12T15:00:00+00:00",
+  "officer": "harper@bluestemtitle.example",
+  "internal_domains": [
+    "bluestemtitle.example"
+  ],
+  "known_domains": [
+    "meadowmail.example",
+    "northgateagents.example",
+    "bayfronthomeloans.example"
+  ],
+  "anchors": [
+    {
+      "kind": "phone",
+      "value": "(713) 555-0137",
+      "party": "title_company",
+      "party_name": "Bluestem Title Group"
+    },
+    {
+      "kind": "phone",
+      "value": "(469) 555-0151",
+      "party": "seller",
+      "party_name": "Wes Whitfield"
+    },
+    {
+      "kind": "account_number",
+      "value": "02783859",
+      "party": "seller",
+      "party_name": "Wes Whitfield"
+    },
+    {
+      "kind": "routing_number",
+      "value": "583453255",
+      "party": "seller",
+      "party_name": "Wes Whitfield"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Wes Whitfield",
+      "party": "seller",
+      "party_name": "Wes Whitfield"
+    },
+    {
+      "kind": "phone",
+      "value": "(281) 555-0172",
+      "party": "lender",
+      "party_name": "Bayfront Home Loans"
+    },
+    {
+      "kind": "account_number",
+      "value": "658403012025",
+      "party": "lender",
+      "party_name": "Bayfront Home Loans"
+    },
+    {
+      "kind": "routing_number",
+      "value": "534926333",
+      "party": "lender",
+      "party_name": "Bayfront Home Loans"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Bayfront Home Loans",
+      "party": "lender",
+      "party_name": "Bayfront Home Loans"
+    }
+  ],
+  "verifications": [
+    {
+      "kind": "account_number",
+      "value": "27097983",
+      "verified_via": "(469) 555-0151",
+      "method": "Called seller at the number on file",
+      "by": "harper@bluestemtitle.example",
+      "at": "2026-11-17T00:36:00+00:00"
+    },
+    {
+      "kind": "routing_number",
+      "value": "580837104",
+      "verified_via": "(469) 555-0151",
+      "method": "Called seller at the number on file",
+      "by": "harper@bluestemtitle.example",
+      "at": "2026-11-17T00:36:00+00:00"
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Nora Delacroix <nora@bluestemtitle.example>
+To: priya@tidewaterpg.example, wes.kowalczyk@pinecrestmail.example
+Subject: File opened: 3356 Willow Bend Dr
+Date: Wed, 18 Nov 2026 17:24:00 +0000
+Message-ID: <T063.0@corpus.firstseen.example>
+Authentication-Results: mx.bluestemtitle.example; spf=pass
+ smtp.mailfrom=bluestemtitle.example; dkim=pass
+ header.d=bluestemtitle.example; dmarc=pass header.from=bluestemtitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Wes and Priya,
+
+We've opened escrow for 3356 Willow Bend Dr. Your seller proceeds will be wir=
+ed to the Larkspur Federal Bank account you gave us at intake. If anything ab=
+out funds ever changes, call our main office on the number from your opening =
+letter; we will never change wire details by email.
+
+Nora Delacroix
+Escrow Officer, Bluestem Title Group
+Main office (713) 555-0121
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Priya Brandt <priya@tidewaterpg.example>
+To: nora@bluestemtitle.example, wes.kowalczyk@pinecrestmail.example
+Subject: RE: File opened: 3356 Willow Bend Dr
+Date: Fri, 20 Nov 2026 14:04:13 +0000
+Message-ID: <T063.1@corpus.firstseen.example>
+Authentication-Results: mx.bluestemtitle.example; spf=pass
+ smtp.mailfrom=tidewaterpg.example; dkim=pass header.d=tidewaterpg.example;
+ dmarc=pass header.from=tidewaterpg.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Thanks Nora. Buyers are confirmed for the walkthrough on Monday and closing i=
+s set for the 18th at 10 am.
+
+Priya Brandt | Tidewater Property Group
+Cell +1 409 555 0130
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Nora Delacroix <nora@bluestemtitle.example>
+To: priya@tidewaterpg.example, wes.kowalczyk@pinecrestmail.example
+Subject: Payoff received: 3356 Willow Bend Dr
+Date: Sat, 21 Nov 2026 00:49:33 +0000
+Message-ID: <T063.2@corpus.firstseen.example>
+Authentication-Results: mx.bluestemtitle.example; spf=pass
+ smtp.mailfrom=bluestemtitle.example; dkim=pass
+ header.d=bluestemtitle.example; dmarc=pass header.from=bluestemtitle.example
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============6174927304419934794=="
+
+--===============6174927304419934794==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Kestrel Mortgage sent the payoff statement, attached for your records. Nothin=
+g needed from you.
+
+Nora Delacroix
+Escrow Officer, Bluestem Title Group
+Main office (713) 555-0121
+
+--===============6174927304419934794==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="payoff-statement.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3Vy
+Y2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAov
+QmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEg
+L1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9u
+dCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9T
+dWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQ29udGVudHMg
+OCAwIFIgL01lZGlhQm94IFsgMCAwIDYxMiA3OTIgXSAvUGFyZW50IDcgMCBSIC9SZXNvdXJjZXMg
+PDwKL0ZvbnQgMSAwIFIgL1Byb2NTZXQgWyAvUERGIC9UZXh0IC9JbWFnZUIgL0ltYWdlQyAvSW1h
+Z2VJIF0KPj4gL1JvdGF0ZSAwIC9UcmFucyA8PAoKPj4gCiAgL1R5cGUgL1BhZ2UKPj4KZW5kb2Jq
+CjUgMCBvYmoKPDwKL1BhZ2VNb2RlIC9Vc2VOb25lIC9QYWdlcyA3IDAgUiAvVHlwZSAvQ2F0YWxv
+Zwo+PgplbmRvYmoKNiAwIG9iago8PAovQXV0aG9yIChhbm9ueW1vdXMpIC9DcmVhdGlvbkRhdGUg
+KEQ6MjAyNjEyMzAyMTA4NTcrMDUnMDAnKSAvQ3JlYXRvciAoYW5vbnltb3VzKSAvS2V5d29yZHMg
+KCkgL01vZERhdGUgKEQ6MjAyNjEyMzAyMTA4NTcrMDUnMDAnKSAvUHJvZHVjZXIgKFJlcG9ydExh
+YiBQREYgTGlicmFyeSAtIFwob3BlbnNvdXJjZVwpKSAKICAvU3ViamVjdCAodW5zcGVjaWZpZWQp
+IC9UaXRsZSAodW50aXRsZWQpIC9UcmFwcGVkIC9GYWxzZQo+PgplbmRvYmoKNyAwIG9iago8PAov
+Q291bnQgMSAvS2lkcyBbIDQgMCBSIF0gL1R5cGUgL1BhZ2VzCj4+CmVuZG9iago4IDAgb2JqCjw8
+Ci9GaWx0ZXIgWyAvQVNDSUk4NURlY29kZSAvRmxhdGVEZWNvZGUgXSAvTGVuZ3RoIDM0OQo+Pgpz
+dHJlYW0KR2F0bmBdaFpJISdGIUYuOk49QWkkJkl0LklwMyFBNjQ2PSQ8Q2dDXmlePzdtPm8/LVxE
+YmlwKFdeRStEYUhoVENJLnBxaCFjTCYvSSNBY10iUlwyT0tML1dccmdhUylgRUZoNDNrXF1FLVIs
+QShvY1JFaD9kaygmYm0mKTEoJGpdUD1mYGFbK0UjS09vYGM0LyY0W3RQUStFMjxfMz1lPzxdOFNK
+bGZ1LUtvPiosSi1GO2hfWG02V1NgV1BSLWUhTTRmNlE4L0FxJ3UsL0ZnJW0iMUM6QSJZSDYrXSVw
+IyI9aUVbdC9rSGcsLWxuRmEsPDIiP2VzMlBxOy5AYDRmQDg1cExYcVBjbzRlSUM2NEliQlknTiYk
+SlZBaEdFPzJPRjYnck4+PlMxcWYoMkJOQicxJC0qSi5bOUxrPkx1TDcmZmQzVzguUjRpYz5QaVlj
+akxlTj9ZUCJrTnJ+PmVuZHN0cmVhbQplbmRvYmoKeHJlZgowIDkKMDAwMDAwMDAwMCA2NTUzNSBm
+IAowMDAwMDAwMDYxIDAwMDAwIG4gCjAwMDAwMDAxMDIgMDAwMDAgbiAKMDAwMDAwMDIwOSAwMDAw
+MCBuIAowMDAwMDAwMzIxIDAwMDAwIG4gCjAwMDAwMDA1MTQgMDAwMDAgbiAKMDAwMDAwMDU4MiAw
+MDAwMCBuIAowMDAwMDAwODQzIDAwMDAwIG4gCjAwMDAwMDA5MDIgMDAwMDAgbiAKdHJhaWxlcgo8
+PAovSUQgCls8YTU0MTNhZDc1YzVhYWEwNzY4YjYxMTEzZDRjZThhZWY+PGE1NDEzYWQ3NWM1YWFh
+MDc2OGI2MTExM2Q0Y2U4YWVmPl0KJSBSZXBvcnRMYWIgZ2VuZXJhdGVkIFBERiBkb2N1bWVudCAt
+LSBkaWdlc3QgKG9wZW5zb3VyY2UpCgovSW5mbyA2IDAgUgovUm9vdCA1IDAgUgovU2l6ZSA5Cj4+
+CnN0YXJ0eHJlZgoxMzQxCiUlRU9GCg==
+
+--===============6174927304419934794==--
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Wes Kowalczyk <wes.kowalczyk@pinecrestmail.example>
+To: nora@bluestemtitle.example, priya@tidewaterpg.example
+Subject: RE: File opened: 3356 Willow Bend Dr
+Date: Sun, 22 Nov 2026 06:56:40 +0000
+Message-ID: <T063.3@corpus.firstseen.example>
+Authentication-Results: mx.bluestemtitle.example; spf=pass
+ smtp.mailfrom=pinecrestmail.example; dkim=pass
+ header.d=pinecrestmail.example; dmarc=pass header.from=pinecrestmail.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Thanks. I'll bring my ID to the signing on the 18th.
+
+Wes
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Wes Kowalczyk <wes.kowalczyk@pinecretmail.example>
+To: nora@bluestemtitle.example, priya@tidewaterpg.example,
+ wes.kowalczyk@pinecrestmail.example
+Subject: RE: Closing confirmed: 3356 Willow Bend Dr
+Date: Sun, 22 Nov 2026 19:48:00 +0000
+Message-ID: <T063.4@corpus.firstseen.example>
+Authentication-Results: mx.bluestemtitle.example; spf=pass
+ smtp.mailfrom=pinecretmail.example; dkim=pass header.d=pinecretmail.example;
+ dmarc=pass header.from=pinecretmail.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Before you send my proceeds, please give me a call; I want to go over the wir=
+e with you.
+
+Wes Kowalczyk
+Cell: (713) 555-0118
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Nora Delacroix <nora@bluestemtitle.example>
+To: priya@tidewaterpg.example, wes.kowalczyk@pinecrestmail.example
+Subject: Closing confirmed: 3356 Willow Bend Dr
+Date: Mon, 23 Nov 2026 06:16:11 +0000
+Message-ID: <T063.5@corpus.firstseen.example>
+Authentication-Results: mx.bluestemtitle.example; spf=pass
+ smtp.mailfrom=bluestemtitle.example; dkim=pass
+ header.d=bluestemtitle.example; dmarc=pass header.from=bluestemtitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Everyone, closing is confirmed. Proceeds go out to the accounts on file after=
+ recording.
+
+Nora Delacroix
+Escrow Officer, Bluestem Title Group
+Main office (713) 555-0121
+

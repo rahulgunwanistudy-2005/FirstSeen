@@ -1,0 +1,71 @@
+{
+  "file_id": "T017",
+  "property_address": "2297 Ridgeback Trl",
+  "opened_at": "2026-11-19T15:00:00+00:00",
+  "officer": "ines@copperfieldescrow.example",
+  "internal_domains": [
+    "copperfieldescrow.example"
+  ],
+  "known_domains": [
+    "oakpost.example",
+    "northgateagents.example",
+    "kestrelmortgage.example"
+  ],
+  "anchors": [
+    {
+      "kind": "phone",
+      "value": "(713) 555-0197",
+      "party": "title_company",
+      "party_name": "Copperfield Escrow"
+    },
+    {
+      "kind": "phone",
+      "value": "(972) 555-0170",
+      "party": "seller",
+      "party_name": "Grant Holloway"
+    },
+    {
+      "kind": "account_number",
+      "value": "479206875853",
+      "party": "seller",
+      "party_name": "Grant Holloway"
+    },
+    {
+      "kind": "routing_number",
+      "value": "567102690",
+      "party": "seller",
+      "party_name": "Grant Holloway"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Grant Holloway",
+      "party": "seller",
+      "party_name": "Grant Holloway"
+    },
+    {
+      "kind": "phone",
+      "value": "(972) 555-0154",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    },
+    {
+      "kind": "account_number",
+      "value": "34738014",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    },
+    {
+      "kind": "routing_number",
+      "value": "500937482",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Kestrel Mortgage",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    }
+  ],
+  "verifications": []
+}

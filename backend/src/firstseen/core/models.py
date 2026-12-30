@@ -170,6 +170,16 @@ class Verification(Frozen):
     note: str = ""
 
 
+class ReviewResolution(Frozen):
+    """An officer's answer to a review item: is this new number used for payment?"""
+
+    key: str
+    payment_contact: bool
+    by: str
+    at: datetime
+    note: str = ""
+
+
 class ClosingFile(Frozen):
     file_id: str
     property_address: str
@@ -179,6 +189,7 @@ class ClosingFile(Frozen):
     known_domains: tuple[str, ...]
     anchors: tuple[AnchorContact, ...]
     verifications: tuple[Verification, ...] = ()
+    review_resolutions: tuple[ReviewResolution, ...] = ()
     wire_amount_cents: int | None = None
 
 

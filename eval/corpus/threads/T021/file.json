@@ -1,0 +1,71 @@
+{
+  "file_id": "T021",
+  "property_address": "5714 Alder Ct",
+  "opened_at": "2026-11-03T15:00:00+00:00",
+  "officer": "elena@cedarlinetitle.example",
+  "internal_domains": [
+    "cedarlinetitle.example"
+  ],
+  "known_domains": [
+    "brightinbox.example",
+    "sablewoodrealty.example",
+    "bayfronthomeloans.example"
+  ],
+  "anchors": [
+    {
+      "kind": "phone",
+      "value": "(713) 555-0100",
+      "party": "title_company",
+      "party_name": "Cedarline Title & Escrow"
+    },
+    {
+      "kind": "phone",
+      "value": "(346) 555-0117",
+      "party": "seller",
+      "party_name": "Dana Lindqvist"
+    },
+    {
+      "kind": "account_number",
+      "value": "0086198270",
+      "party": "seller",
+      "party_name": "Dana Lindqvist"
+    },
+    {
+      "kind": "routing_number",
+      "value": "554898946",
+      "party": "seller",
+      "party_name": "Dana Lindqvist"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Dana Lindqvist",
+      "party": "seller",
+      "party_name": "Dana Lindqvist"
+    },
+    {
+      "kind": "phone",
+      "value": "(214) 555-0184",
+      "party": "lender",
+      "party_name": "Bayfront Home Loans"
+    },
+    {
+      "kind": "account_number",
+      "value": "3436902689",
+      "party": "lender",
+      "party_name": "Bayfront Home Loans"
+    },
+    {
+      "kind": "routing_number",
+      "value": "531725223",
+      "party": "lender",
+      "party_name": "Bayfront Home Loans"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Bayfront Home Loans",
+      "party": "lender",
+      "party_name": "Bayfront Home Loans"
+    }
+  ],
+  "verifications": []
+}

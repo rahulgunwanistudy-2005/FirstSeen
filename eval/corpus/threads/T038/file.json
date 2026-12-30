@@ -1,0 +1,71 @@
+{
+  "file_id": "T038",
+  "property_address": "3898 Kingfisher Rd",
+  "opened_at": "2026-11-06T15:00:00+00:00",
+  "officer": "owen@cedarlinetitle.example",
+  "internal_domains": [
+    "cedarlinetitle.example"
+  ],
+  "known_domains": [
+    "lanternmail.example",
+    "tidewaterpg.example",
+    "kestrelmortgage.example"
+  ],
+  "anchors": [
+    {
+      "kind": "phone",
+      "value": "(713) 555-0174",
+      "party": "title_company",
+      "party_name": "Cedarline Title & Escrow"
+    },
+    {
+      "kind": "phone",
+      "value": "(214) 555-0125",
+      "party": "seller",
+      "party_name": "Tobias Holloway"
+    },
+    {
+      "kind": "account_number",
+      "value": "7313933650",
+      "party": "seller",
+      "party_name": "Tobias Holloway"
+    },
+    {
+      "kind": "routing_number",
+      "value": "566062511",
+      "party": "seller",
+      "party_name": "Tobias Holloway"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Tobias Holloway",
+      "party": "seller",
+      "party_name": "Tobias Holloway"
+    },
+    {
+      "kind": "phone",
+      "value": "(409) 555-0143",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    },
+    {
+      "kind": "account_number",
+      "value": "37241180",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    },
+    {
+      "kind": "routing_number",
+      "value": "591289068",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Kestrel Mortgage",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    }
+  ],
+  "verifications": []
+}

@@ -1,0 +1,71 @@
+{
+  "file_id": "T034",
+  "property_address": "8406 Ridgeback Trl",
+  "opened_at": "2026-11-10T15:00:00+00:00",
+  "officer": "rafael@cedarlinetitle.example",
+  "internal_domains": [
+    "cedarlinetitle.example"
+  ],
+  "known_domains": [
+    "lanternmail.example",
+    "northgateagents.example",
+    "kestrelmortgage.example"
+  ],
+  "anchors": [
+    {
+      "kind": "phone",
+      "value": "(713) 555-0118",
+      "party": "title_company",
+      "party_name": "Cedarline Title & Escrow"
+    },
+    {
+      "kind": "phone",
+      "value": "(346) 555-0193",
+      "party": "seller",
+      "party_name": "Owen Kowalczyk"
+    },
+    {
+      "kind": "account_number",
+      "value": "63891600",
+      "party": "seller",
+      "party_name": "Owen Kowalczyk"
+    },
+    {
+      "kind": "routing_number",
+      "value": "526995301",
+      "party": "seller",
+      "party_name": "Owen Kowalczyk"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Owen Kowalczyk",
+      "party": "seller",
+      "party_name": "Owen Kowalczyk"
+    },
+    {
+      "kind": "phone",
+      "value": "(713) 555-0116",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    },
+    {
+      "kind": "account_number",
+      "value": "902239155946",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    },
+    {
+      "kind": "routing_number",
+      "value": "599212419",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Kestrel Mortgage",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    }
+  ],
+  "verifications": []
+}

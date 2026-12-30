@@ -1,0 +1,71 @@
+{
+  "file_id": "T020",
+  "property_address": "6333 Quarry Ln",
+  "opened_at": "2026-11-09T15:00:00+00:00",
+  "officer": "wes@cedarlinetitle.example",
+  "internal_domains": [
+    "cedarlinetitle.example"
+  ],
+  "known_domains": [
+    "lanternmail.example",
+    "tidewaterpg.example",
+    "kestrelmortgage.example"
+  ],
+  "anchors": [
+    {
+      "kind": "phone",
+      "value": "(713) 555-0149",
+      "party": "title_company",
+      "party_name": "Cedarline Title & Escrow"
+    },
+    {
+      "kind": "phone",
+      "value": "(214) 555-0155",
+      "party": "seller",
+      "party_name": "Maya Fairbanks"
+    },
+    {
+      "kind": "account_number",
+      "value": "22200466",
+      "party": "seller",
+      "party_name": "Maya Fairbanks"
+    },
+    {
+      "kind": "routing_number",
+      "value": "514810391",
+      "party": "seller",
+      "party_name": "Maya Fairbanks"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Maya Fairbanks",
+      "party": "seller",
+      "party_name": "Maya Fairbanks"
+    },
+    {
+      "kind": "phone",
+      "value": "(832) 555-0158",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    },
+    {
+      "kind": "account_number",
+      "value": "3781323060",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    },
+    {
+      "kind": "routing_number",
+      "value": "580522574",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Kestrel Mortgage",
+      "party": "lender",
+      "party_name": "Kestrel Mortgage"
+    }
+  ],
+  "verifications": []
+}

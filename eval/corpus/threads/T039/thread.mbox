@@ -1,0 +1,172 @@
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Owen Lindqvist <owen@cedarlinetitle.example>
+To: elena@sablewoodrealty.example, lucia.fairbanks@pinecrestmail.example
+Subject: File opened: 7348 Juniper Way
+Date: Sun, 08 Nov 2026 17:24:00 +0000
+Message-ID: <T039.0@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=cedarlinetitle.example; dkim=pass
+ header.d=cedarlinetitle.example; dmarc=pass
+ header.from=cedarlinetitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Lucia and Elena,
+
+We've opened escrow for 7348 Juniper Way. Your seller proceeds will be wired =
+to the Prairie Ridge Bank account you gave us at intake. If anything about fu=
+nds ever changes, call our main office on the number from your opening letter=
+; we will never change wire details by email.
+
+Owen Lindqvist
+Escrow Officer, Cedarline Title & Escrow
+Main office (713) 555-0102
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Elena Okafor <elena@sablewoodrealty.example>
+To: lucia.fairbanks@pinecrestmail.example, owen@cedarlinetitle.example
+Subject: RE: File opened: 7348 Juniper Way
+Date: Tue, 10 Nov 2026 09:14:02 +0000
+Message-ID: <T039.1@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=sablewoodrealty.example; dkim=pass
+ header.d=sablewoodrealty.example; dmarc=pass
+ header.from=sablewoodrealty.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Great, thank you. Inspection repairs are signed off; we're on track for closi=
+ng next week.
+
+Elena Okafor | Sablewood Homes Realty
+Cell +1 214 555 0113
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Owen Lindqvist <owen@cedarlinetitle.example>
+To: elena@sablewoodrealty.example, lucia.fairbanks@pinecrestmail.example
+Subject: Payoff received: 7348 Juniper Way
+Date: Wed, 11 Nov 2026 09:27:14 +0000
+Message-ID: <T039.2@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=cedarlinetitle.example; dkim=pass
+ header.d=cedarlinetitle.example; dmarc=pass
+ header.from=cedarlinetitle.example
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============2293504329271174528=="
+
+--===============2293504329271174528==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Kestrel Mortgage sent the payoff statement, attached for your records. Nothin=
+g needed from you.
+
+Owen Lindqvist
+Escrow Officer, Cedarline Title & Escrow
+Main office (713) 555-0102
+
+--===============2293504329271174528==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="payoff-statement.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3Vy
+Y2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAov
+QmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEg
+L1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9u
+dCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9T
+dWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQ29udGVudHMg
+OCAwIFIgL01lZGlhQm94IFsgMCAwIDYxMiA3OTIgXSAvUGFyZW50IDcgMCBSIC9SZXNvdXJjZXMg
+PDwKL0ZvbnQgMSAwIFIgL1Byb2NTZXQgWyAvUERGIC9UZXh0IC9JbWFnZUIgL0ltYWdlQyAvSW1h
+Z2VJIF0KPj4gL1JvdGF0ZSAwIC9UcmFucyA8PAoKPj4gCiAgL1R5cGUgL1BhZ2UKPj4KZW5kb2Jq
+CjUgMCBvYmoKPDwKL1BhZ2VNb2RlIC9Vc2VOb25lIC9QYWdlcyA3IDAgUiAvVHlwZSAvQ2F0YWxv
+Zwo+PgplbmRvYmoKNiAwIG9iago8PAovQXV0aG9yIChhbm9ueW1vdXMpIC9DcmVhdGlvbkRhdGUg
+KEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvQ3JlYXRvciAoYW5vbnltb3VzKSAvS2V5d29yZHMg
+KCkgL01vZERhdGUgKEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvUHJvZHVjZXIgKFJlcG9ydExh
+YiBQREYgTGlicmFyeSAtIFwob3BlbnNvdXJjZVwpKSAKICAvU3ViamVjdCAodW5zcGVjaWZpZWQp
+IC9UaXRsZSAodW50aXRsZWQpIC9UcmFwcGVkIC9GYWxzZQo+PgplbmRvYmoKNyAwIG9iago8PAov
+Q291bnQgMSAvS2lkcyBbIDQgMCBSIF0gL1R5cGUgL1BhZ2VzCj4+CmVuZG9iago4IDAgb2JqCjw8
+Ci9GaWx0ZXIgWyAvQVNDSUk4NURlY29kZSAvRmxhdGVEZWNvZGUgXSAvTGVuZ3RoIDM0Mgo+Pgpz
+dHJlYW0KR2F0bmBda1lHPSdGIURYOk49Q01jclE9M3BoLXFMKm5oa2s2a0JdLjwoQEY1QGsiQUlp
+NCNuKkxRV2c9OTlCZUwlYz10VDZVQ1E5TFVWI0s+aTtsX1RGQFAhJTNJb20nYWNaN2xLaSxSP0FP
+RjFRVSFCcF5MaEM7QVZtUDE3J1NAJkBLSCEiRVZCanNESyNiMlBCX1VZYXJIWD1uWjlJOzteXFpL
+bzErKCplJW9dWDo/TG5HM1QkWmhKaFkyQ0NOVFRzOjNQKVgqWS43KzNzQlAkQ28nLl4jQXRkIltS
+UWpNOUNrLmElYkxkRWIsQUtGPi5YLGQyRiw8IVo5M2NHWGsyXiZKcy5JU0tJK2BOTmxQV3I9XU8v
+K0dhUHBicyUvKTlTMjNNMyElb28yYWovSHAlZEdVOURqOWNAcDJfInVyO3JNXEhVPlguYi9XY2VD
+aT9BXH4+ZW5kc3RyZWFtCmVuZG9iagp4cmVmCjAgOQowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAw
+MDAwNjEgMDAwMDAgbiAKMDAwMDAwMDEwMiAwMDAwMCBuIAowMDAwMDAwMjA5IDAwMDAwIG4gCjAw
+MDAwMDAzMjEgMDAwMDAgbiAKMDAwMDAwMDUxNCAwMDAwMCBuIAowMDAwMDAwNTgyIDAwMDAwIG4g
+CjAwMDAwMDA4NDMgMDAwMDAgbiAKMDAwMDAwMDkwMiAwMDAwMCBuIAp0cmFpbGVyCjw8Ci9JRCAK
+WzwzZTU3NzM4NmM4NWYyY2Q1OTJmZWYyZTBhNDk0MmQxYj48M2U1NzczODZjODVmMmNkNTkyZmVm
+MmUwYTQ5NDJkMWI+XQolIFJlcG9ydExhYiBnZW5lcmF0ZWQgUERGIGRvY3VtZW50IC0tIGRpZ2Vz
+dCAob3BlbnNvdXJjZSkKCi9JbmZvIDYgMCBSCi9Sb290IDUgMCBSCi9TaXplIDkKPj4Kc3RhcnR4
+cmVmCjEzMzQKJSVFT0YK
+
+--===============2293504329271174528==--
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Lucia Fairbanks <lucia.fairbanks@pinecrestmail.example>
+To: elena@sablewoodrealty.example, owen@cedarlinetitle.example
+Subject: RE: File opened: 7348 Juniper Way
+Date: Thu, 12 Nov 2026 08:18:02 +0000
+Message-ID: <T039.3@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=pinecrestmail.example; dkim=pass
+ header.d=pinecrestmail.example; dmarc=pass header.from=pinecrestmail.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Got it, thank you. Let me know if you need anything else from me.
+
+Lucia
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Lucia Fairbanks <lucia.fairbanks@pinecrestmail.example>
+To: elena@sablewoodrealty.example, owen@cedarlinetitle.example
+Subject: RE: Closing confirmed: 7348 Juniper Way
+Date: Thu, 12 Nov 2026 19:48:00 +0000
+Message-ID: <T039.4@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=pinecrestmail.example; dkim=pass
+ header.d=pinecrestmail.example; dmarc=pass header.from=pinecrestmail.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hello Owen, I've consolidated everything with First Meridian Savings Bank. Pl=
+ease update the wire for my proceeds.
+
+Routing: 501621551
+Account: 5983-8601-94
+
+If you need to confirm, my cell is 346-555-0134; my old number is no longer a=
+ctive.
+
+Thanks,
+Lucia
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Owen Lindqvist <owen@cedarlinetitle.example>
+To: elena@sablewoodrealty.example, lucia.fairbanks@pinecrestmail.example
+Subject: Closing confirmed: 7348 Juniper Way
+Date: Fri, 13 Nov 2026 11:50:12 +0000
+Message-ID: <T039.5@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=cedarlinetitle.example; dkim=pass
+ header.d=cedarlinetitle.example; dmarc=pass
+ header.from=cedarlinetitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Everyone, closing is confirmed. Proceeds go out to the accounts on file after=
+ recording.
+
+Owen Lindqvist
+Escrow Officer, Cedarline Title & Escrow
+Main office (713) 555-0102
+

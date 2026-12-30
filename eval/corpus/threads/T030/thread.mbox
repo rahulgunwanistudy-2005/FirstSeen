@@ -1,0 +1,172 @@
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Harper Kowalczyk <harper@harborlinetitle.example>
+To: leah@sablewoodrealty.example, tobias.ortiz@meadowmail.example
+Subject: File opened: 2061 Saltgrass St
+Date: Mon, 16 Nov 2026 17:24:00 +0000
+Message-ID: <T030.0@corpus.firstseen.example>
+Authentication-Results: mx.harborlinetitle.example; spf=pass
+ smtp.mailfrom=harborlinetitle.example; dkim=pass
+ header.d=harborlinetitle.example; dmarc=pass
+ header.from=harborlinetitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Tobias and Leah,
+
+We've opened escrow for 2061 Saltgrass St. Your seller proceeds will be wired=
+ to the Juniper State Bank account you gave us at intake. If anything about f=
+unds ever changes, call our main office on the number from your opening lette=
+r; we will never change wire details by email.
+
+Harper Kowalczyk
+Escrow Officer, Harborline Title
+Main office (713) 555-0131
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Leah Delacroix <leah@sablewoodrealty.example>
+To: harper@harborlinetitle.example, tobias.ortiz@meadowmail.example
+Subject: RE: File opened: 2061 Saltgrass St
+Date: Wed, 18 Nov 2026 01:30:26 +0000
+Message-ID: <T030.1@corpus.firstseen.example>
+Authentication-Results: mx.harborlinetitle.example; spf=pass
+ smtp.mailfrom=sablewoodrealty.example; dkim=pass
+ header.d=sablewoodrealty.example; dmarc=pass
+ header.from=sablewoodrealty.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Appreciate it. The buyers' lender says the appraisal came in on value.
+
+Leah Delacroix | Sablewood Homes Realty
+Cell +1 214 555 0150
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Harper Kowalczyk <harper@harborlinetitle.example>
+To: leah@sablewoodrealty.example, tobias.ortiz@meadowmail.example
+Subject: Payoff received: 2061 Saltgrass St
+Date: Thu, 19 Nov 2026 09:33:43 +0000
+Message-ID: <T030.2@corpus.firstseen.example>
+Authentication-Results: mx.harborlinetitle.example; spf=pass
+ smtp.mailfrom=harborlinetitle.example; dkim=pass
+ header.d=harborlinetitle.example; dmarc=pass
+ header.from=harborlinetitle.example
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============2518673466726280133=="
+
+--===============2518673466726280133==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Kestrel Mortgage sent the payoff statement, attached for your records. Nothin=
+g needed from you.
+
+Harper Kowalczyk
+Escrow Officer, Harborline Title
+Main office (713) 555-0131
+
+--===============2518673466726280133==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="payoff-statement.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3Vy
+Y2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAov
+QmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEg
+L1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9u
+dCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9T
+dWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQ29udGVudHMg
+OCAwIFIgL01lZGlhQm94IFsgMCAwIDYxMiA3OTIgXSAvUGFyZW50IDcgMCBSIC9SZXNvdXJjZXMg
+PDwKL0ZvbnQgMSAwIFIgL1Byb2NTZXQgWyAvUERGIC9UZXh0IC9JbWFnZUIgL0ltYWdlQyAvSW1h
+Z2VJIF0KPj4gL1JvdGF0ZSAwIC9UcmFucyA8PAoKPj4gCiAgL1R5cGUgL1BhZ2UKPj4KZW5kb2Jq
+CjUgMCBvYmoKPDwKL1BhZ2VNb2RlIC9Vc2VOb25lIC9QYWdlcyA3IDAgUiAvVHlwZSAvQ2F0YWxv
+Zwo+PgplbmRvYmoKNiAwIG9iago8PAovQXV0aG9yIChhbm9ueW1vdXMpIC9DcmVhdGlvbkRhdGUg
+KEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvQ3JlYXRvciAoYW5vbnltb3VzKSAvS2V5d29yZHMg
+KCkgL01vZERhdGUgKEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvUHJvZHVjZXIgKFJlcG9ydExh
+YiBQREYgTGlicmFyeSAtIFwob3BlbnNvdXJjZVwpKSAKICAvU3ViamVjdCAodW5zcGVjaWZpZWQp
+IC9UaXRsZSAodW50aXRsZWQpIC9UcmFwcGVkIC9GYWxzZQo+PgplbmRvYmoKNyAwIG9iago8PAov
+Q291bnQgMSAvS2lkcyBbIDQgMCBSIF0gL1R5cGUgL1BhZ2VzCj4+CmVuZG9iago4IDAgb2JqCjw8
+Ci9GaWx0ZXIgWyAvQVNDSUk4NURlY29kZSAvRmxhdGVEZWNvZGUgXSAvTGVuZ3RoIDM0Mgo+Pgpz
+dHJlYW0KR2F0bmBaIzUxSiYtaCZVOltzSztWNywlLyZEM1ktVitGbD9ZLFkpcz5bZTZyZlRAbGpE
+cjI4Jy5ST3VJYTxxS1dJITtLXF5jT1w3cl5AM2ohZm8+QlRiJkxVSFhJQyhBN0A6ZWwuJXNYJy1U
+TigjTFIjVlFALUYvM0hjU1lmZiIwaC51OCwiXTc5JkBKLiFjXWVnJVAhcU9oWWBCQFQjQylKa0NV
+USlySl8wRlhpJ1g+cWNyTClBREojXjNMblEnR1gxU1hYUDwyT1lfcTxIJzspUEVERSIlR2w1RTFm
+QzwmaypuT1RidUFDV2VqVjFYRS9YJihQWTcvZFlibFdQWSR1PmNaSC9lLDMxSnNvLkBtN185V29J
+WWhnWU8jJ1I8UW9VOzFEUDRyS21eT2I1KVUqN1JoaGYuLS9zbSRFc0ByPGYoZEhdUnNnX1QoUk8t
+I29yNn4+ZW5kc3RyZWFtCmVuZG9iagp4cmVmCjAgOQowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAw
+MDAwNjEgMDAwMDAgbiAKMDAwMDAwMDEwMiAwMDAwMCBuIAowMDAwMDAwMjA5IDAwMDAwIG4gCjAw
+MDAwMDAzMjEgMDAwMDAgbiAKMDAwMDAwMDUxNCAwMDAwMCBuIAowMDAwMDAwNTgyIDAwMDAwIG4g
+CjAwMDAwMDA4NDMgMDAwMDAgbiAKMDAwMDAwMDkwMiAwMDAwMCBuIAp0cmFpbGVyCjw8Ci9JRCAK
+Wzw5MjJkY2QwZjUwNWM3NGZhNTVkODdkMzY5YjYxMmQ4Yz48OTIyZGNkMGY1MDVjNzRmYTU1ZDg3
+ZDM2OWI2MTJkOGM+XQolIFJlcG9ydExhYiBnZW5lcmF0ZWQgUERGIGRvY3VtZW50IC0tIGRpZ2Vz
+dCAob3BlbnNvdXJjZSkKCi9JbmZvIDYgMCBSCi9Sb290IDUgMCBSCi9TaXplIDkKPj4Kc3RhcnR4
+cmVmCjEzMzQKJSVFT0YK
+
+--===============2518673466726280133==--
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Tobias Ortiz <tobias.ortiz@meadowmail.example>
+To: harper@harborlinetitle.example, leah@sablewoodrealty.example
+Subject: RE: File opened: 2061 Saltgrass St
+Date: Fri, 20 Nov 2026 12:25:29 +0000
+Message-ID: <T030.3@corpus.firstseen.example>
+Authentication-Results: mx.harborlinetitle.example; spf=pass
+ smtp.mailfrom=meadowmail.example; dkim=pass header.d=meadowmail.example;
+ dmarc=pass header.from=meadowmail.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Thanks Harper, all good on my side. See you at signing.
+
+Tobias
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Harper Kowalczyk <harper@harbor1inetitle.example>
+To: harper@harborlinetitle.example, leah@sablewoodrealty.example,
+ tobias.ortiz@meadowmail.example
+Subject: Updated payoff wire: 2061 Saltgrass St
+Date: Fri, 20 Nov 2026 19:48:00 +0000
+Message-ID: <T030.4@corpus.firstseen.example>
+Authentication-Results: mx.harborlinetitle.example; spf=pass
+ smtp.mailfrom=harbor1inetitle.example; dkim=pass
+ header.d=harbor1inetitle.example; dmarc=pass
+ header.from=harbor1inetitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Team, Kestrel Mortgage has moved its payoff account. Use the details below fo=
+r the payoff wire and confirm with their payoff desk at 214.555.0166 before r=
+elease.
+
+Bank: Sandpiper National Bank
+Routing: 528348862
+Account: 62339530
+
+Harper Kowalczyk
+Harborline Title
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Harper Kowalczyk <harper@harborlinetitle.example>
+To: leah@sablewoodrealty.example, tobias.ortiz@meadowmail.example
+Subject: Closing confirmed: 2061 Saltgrass St
+Date: Sat, 21 Nov 2026 04:17:43 +0000
+Message-ID: <T030.5@corpus.firstseen.example>
+Authentication-Results: mx.harborlinetitle.example; spf=pass
+ smtp.mailfrom=harborlinetitle.example; dkim=pass
+ header.d=harborlinetitle.example; dmarc=pass
+ header.from=harborlinetitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Everyone, closing is confirmed. Proceeds go out to the accounts on file after=
+ recording.
+
+Harper Kowalczyk
+Escrow Officer, Harborline Title
+Main office (713) 555-0131
+

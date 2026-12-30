@@ -1,0 +1,88 @@
+{
+  "file_id": "T012",
+  "property_address": "318 Harrow Pl",
+  "opened_at": "2026-11-04T15:00:00+00:00",
+  "officer": "june@bluestemtitle.example",
+  "internal_domains": [
+    "bluestemtitle.example"
+  ],
+  "known_domains": [
+    "lanternmail.example",
+    "northgateagents.example",
+    "bayfronthomeloans.example"
+  ],
+  "anchors": [
+    {
+      "kind": "phone",
+      "value": "(713) 555-0132",
+      "party": "title_company",
+      "party_name": "Bluestem Title Group"
+    },
+    {
+      "kind": "phone",
+      "value": "(281) 555-0178",
+      "party": "seller",
+      "party_name": "Harper Marchetti"
+    },
+    {
+      "kind": "account_number",
+      "value": "327941051030",
+      "party": "seller",
+      "party_name": "Harper Marchetti"
+    },
+    {
+      "kind": "routing_number",
+      "value": "552738655",
+      "party": "seller",
+      "party_name": "Harper Marchetti"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Harper Marchetti",
+      "party": "seller",
+      "party_name": "Harper Marchetti"
+    },
+    {
+      "kind": "phone",
+      "value": "(346) 555-0148",
+      "party": "lender",
+      "party_name": "Bayfront Home Loans"
+    },
+    {
+      "kind": "account_number",
+      "value": "97107886",
+      "party": "lender",
+      "party_name": "Bayfront Home Loans"
+    },
+    {
+      "kind": "routing_number",
+      "value": "528796744",
+      "party": "lender",
+      "party_name": "Bayfront Home Loans"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Bayfront Home Loans",
+      "party": "lender",
+      "party_name": "Bayfront Home Loans"
+    }
+  ],
+  "verifications": [
+    {
+      "kind": "account_number",
+      "value": "76814082",
+      "verified_via": "(281) 555-0178",
+      "method": "Called seller at the number on file",
+      "by": "june@bluestemtitle.example",
+      "at": "2026-11-09T00:36:00+00:00"
+    },
+    {
+      "kind": "routing_number",
+      "value": "545760876",
+      "verified_via": "(281) 555-0178",
+      "method": "Called seller at the number on file",
+      "by": "june@bluestemtitle.example",
+      "at": "2026-11-09T00:36:00+00:00"
+    }
+  ]
+}

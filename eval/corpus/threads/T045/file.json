@@ -1,0 +1,71 @@
+{
+  "file_id": "T045",
+  "property_address": "7285 Quarry Ln",
+  "opened_at": "2026-11-19T15:00:00+00:00",
+  "officer": "june@riverstonetitle.example",
+  "internal_domains": [
+    "riverstonetitle.example"
+  ],
+  "known_domains": [
+    "meadowmail.example",
+    "tidewaterpg.example",
+    "granitearch.example"
+  ],
+  "anchors": [
+    {
+      "kind": "phone",
+      "value": "(713) 555-0104",
+      "party": "title_company",
+      "party_name": "Riverstone Title"
+    },
+    {
+      "kind": "phone",
+      "value": "(409) 555-0117",
+      "party": "seller",
+      "party_name": "Felix Lindqvist"
+    },
+    {
+      "kind": "account_number",
+      "value": "337248171966",
+      "party": "seller",
+      "party_name": "Felix Lindqvist"
+    },
+    {
+      "kind": "routing_number",
+      "value": "522917671",
+      "party": "seller",
+      "party_name": "Felix Lindqvist"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Felix Lindqvist",
+      "party": "seller",
+      "party_name": "Felix Lindqvist"
+    },
+    {
+      "kind": "phone",
+      "value": "(281) 555-0173",
+      "party": "lender",
+      "party_name": "Granite Arch Lending"
+    },
+    {
+      "kind": "account_number",
+      "value": "01698270",
+      "party": "lender",
+      "party_name": "Granite Arch Lending"
+    },
+    {
+      "kind": "routing_number",
+      "value": "527401852",
+      "party": "lender",
+      "party_name": "Granite Arch Lending"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Granite Arch Lending",
+      "party": "lender",
+      "party_name": "Granite Arch Lending"
+    }
+  ],
+  "verifications": []
+}

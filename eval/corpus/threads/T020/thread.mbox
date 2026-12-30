@@ -1,0 +1,184 @@
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Wes Okafor <wes@cedarlinetitle.example>
+To: ada@tidewaterpg.example, maya.fairbanks@lanternmail.example
+Subject: File opened: 6333 Quarry Ln
+Date: Mon, 09 Nov 2026 17:24:00 +0000
+Message-ID: <T020.0@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=cedarlinetitle.example; dkim=pass
+ header.d=cedarlinetitle.example; dmarc=pass
+ header.from=cedarlinetitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Maya and Ada,
+
+We've opened escrow for 6333 Quarry Ln. Your seller proceeds will be wired to=
+ the Prairie Ridge Bank account you gave us at intake. If anything about fund=
+s ever changes, call our main office on the number from your opening letter; =
+we will never change wire details by email.
+
+Wes Okafor
+Escrow Officer, Cedarline Title & Escrow
+Main office (713) 555-0149
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Ada Abernathy <ada@tidewaterpg.example>
+To: maya.fairbanks@lanternmail.example, wes@cedarlinetitle.example
+Subject: RE: File opened: 6333 Quarry Ln
+Date: Wed, 11 Nov 2026 14:40:53 +0000
+Message-ID: <T020.1@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=tidewaterpg.example; dkim=pass header.d=tidewaterpg.example;
+ dmarc=pass header.from=tidewaterpg.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Great, thank you. Inspection repairs are signed off; we're on track for closi=
+ng next week.
+
+Ada Abernathy | Tidewater Property Group
+Cell +1 214 555 0101
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Wes Okafor <wes@cedarlinetitle.example>
+To: ada@tidewaterpg.example, maya.fairbanks@lanternmail.example
+Subject: Payoff received: 6333 Quarry Ln
+Date: Thu, 12 Nov 2026 12:13:05 +0000
+Message-ID: <T020.2@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=cedarlinetitle.example; dkim=pass
+ header.d=cedarlinetitle.example; dmarc=pass
+ header.from=cedarlinetitle.example
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============3337538128488330541=="
+
+--===============3337538128488330541==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Kestrel Mortgage sent the payoff statement, attached for your records. Nothin=
+g needed from you.
+
+Wes Okafor
+Escrow Officer, Cedarline Title & Escrow
+Main office (713) 555-0149
+
+--===============3337538128488330541==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="payoff-statement.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3Vy
+Y2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAov
+QmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEg
+L1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9u
+dCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9T
+dWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQ29udGVudHMg
+OCAwIFIgL01lZGlhQm94IFsgMCAwIDYxMiA3OTIgXSAvUGFyZW50IDcgMCBSIC9SZXNvdXJjZXMg
+PDwKL0ZvbnQgMSAwIFIgL1Byb2NTZXQgWyAvUERGIC9UZXh0IC9JbWFnZUIgL0ltYWdlQyAvSW1h
+Z2VJIF0KPj4gL1JvdGF0ZSAwIC9UcmFucyA8PAoKPj4gCiAgL1R5cGUgL1BhZ2UKPj4KZW5kb2Jq
+CjUgMCBvYmoKPDwKL1BhZ2VNb2RlIC9Vc2VOb25lIC9QYWdlcyA3IDAgUiAvVHlwZSAvQ2F0YWxv
+Zwo+PgplbmRvYmoKNiAwIG9iago8PAovQXV0aG9yIChhbm9ueW1vdXMpIC9DcmVhdGlvbkRhdGUg
+KEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvQ3JlYXRvciAoYW5vbnltb3VzKSAvS2V5d29yZHMg
+KCkgL01vZERhdGUgKEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvUHJvZHVjZXIgKFJlcG9ydExh
+YiBQREYgTGlicmFyeSAtIFwob3BlbnNvdXJjZVwpKSAKICAvU3ViamVjdCAodW5zcGVjaWZpZWQp
+IC9UaXRsZSAodW50aXRsZWQpIC9UcmFwcGVkIC9GYWxzZQo+PgplbmRvYmoKNyAwIG9iago8PAov
+Q291bnQgMSAvS2lkcyBbIDQgMCBSIF0gL1R5cGUgL1BhZ2VzCj4+CmVuZG9iago4IDAgb2JqCjw8
+Ci9GaWx0ZXIgWyAvQVNDSUk4NURlY29kZSAvRmxhdGVEZWNvZGUgXSAvTGVuZ3RoIDMzOQo+Pgpz
+dHJlYW0KR2F0bmA0YD5zLCYtaCZVXlokOHQ4bz1OWF8uPF1UTDZoSSFZdUZgR2lZJGxXTWh0W3Bu
+RichbldcUypOV2RPQVZfZkwkSi5FTTtKb1RxLmsuYnMvI1BYLzxCXythbzArQiw+P2NTInFVTTI5
+ZWQiS0tIOzNJLHRvRjZsbCNaPks8NjJHYkpsPStBVFkhRz41Ui1SWWlIcDBfLWEjUDc+UnE4MFJd
+Xj1LXHAlUyNFaVJIb21RcSZyNUszUUZkclNKdERYamUpbCtuP202P141SSFnZ0xkN2RvQGIuWmcz
+dFk1M0xlN0I9QXEoZ1VZWURdVnBkWWosWWQ0LmhEX20nK1hAWVlNJ3VLTSNydE0+UFwmSE4mKTRT
+Xl5DZyEsO1UuNi5hYDkuIUtxakYrV2MwWF5tPGldTk8wTiViY0xyMV8rZykrZG8kIyw9Iz90aT83
+S34+ZW5kc3RyZWFtCmVuZG9iagp4cmVmCjAgOQowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAw
+NjEgMDAwMDAgbiAKMDAwMDAwMDEwMiAwMDAwMCBuIAowMDAwMDAwMjA5IDAwMDAwIG4gCjAwMDAw
+MDAzMjEgMDAwMDAgbiAKMDAwMDAwMDUxNCAwMDAwMCBuIAowMDAwMDAwNTgyIDAwMDAwIG4gCjAw
+MDAwMDA4NDMgMDAwMDAgbiAKMDAwMDAwMDkwMiAwMDAwMCBuIAp0cmFpbGVyCjw8Ci9JRCAKWzxl
+MTU0NDA4MTY2MjE2NjAzNzUzMWU3ZjAzNmE4MzJlND48ZTE1NDQwODE2NjIxNjYwMzc1MzFlN2Yw
+MzZhODMyZTQ+XQolIFJlcG9ydExhYiBnZW5lcmF0ZWQgUERGIGRvY3VtZW50IC0tIGRpZ2VzdCAo
+b3BlbnNvdXJjZSkKCi9JbmZvIDYgMCBSCi9Sb290IDUgMCBSCi9TaXplIDkKPj4Kc3RhcnR4cmVm
+CjEzMzEKJSVFT0YK
+
+--===============3337538128488330541==--
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Maya Fairbanks <maya.fairbanks@lanternmail.example>
+To: ada@tidewaterpg.example, wes@cedarlinetitle.example
+Subject: RE: File opened: 6333 Quarry Ln
+Date: Fri, 13 Nov 2026 10:58:47 +0000
+Message-ID: <T020.3@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=lanternmail.example; dkim=pass header.d=lanternmail.example;
+ dmarc=pass header.from=lanternmail.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Thanks Wes, all good on my side. See you at signing.
+
+Maya
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Maya Fairbanks <maya.fairbanks@lanternmail.example>
+To: ada@tidewaterpg.example, wes@cedarlinetitle.example
+Subject: RE: Closing confirmed: 6333 Quarry Ln
+Date: Fri, 13 Nov 2026 19:48:00 +0000
+Message-ID: <T020.4@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=lanternmail.example; dkim=pass header.d=lanternmail.example;
+ dmarc=pass header.from=lanternmail.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Just double-checking you have my details right: Prairie Ridge Bank, routing 5=
+14810391, account 2220 0466. You can reach me on 214-555-0155.
+
+Maya
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Wes Okafor <wes@cedarlinetitle.example>
+To: ada@tidewaterpg.example, maya.fairbanks@lanternmail.example
+Subject: RE: Closing confirmed: 6333 Quarry Ln
+Date: Fri, 13 Nov 2026 22:12:00 +0000
+Message-ID: <T020.5@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=cedarlinetitle.example; dkim=pass
+ header.d=cedarlinetitle.example; dmarc=pass
+ header.from=cedarlinetitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Yes, that matches the file. Our office line is still 713.555.0149.
+
+Wes Okafor
+Escrow Officer, Cedarline Title & Escrow
+Main office (713) 555-0149
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Wes Okafor <wes@cedarlinetitle.example>
+To: ada@tidewaterpg.example, maya.fairbanks@lanternmail.example
+Subject: Closing confirmed: 6333 Quarry Ln
+Date: Sat, 14 Nov 2026 03:27:27 +0000
+Message-ID: <T020.6@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=cedarlinetitle.example; dkim=pass
+ header.d=cedarlinetitle.example; dmarc=pass
+ header.from=cedarlinetitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Everyone, closing is confirmed. Proceeds go out to the accounts on file after=
+ recording.
+
+Wes Okafor
+Escrow Officer, Cedarline Title & Escrow
+Main office (713) 555-0149
+

@@ -1,0 +1,65 @@
+{
+  "file_id": "26-0431",
+  "property_address": "9 Quarry Ln, Pearland TX",
+  "opened_at": "2026-12-03T15:00:00+00:00",
+  "officer": "maya@cedarlinetitle.example",
+  "internal_domains": [
+    "cedarlinetitle.example"
+  ],
+  "known_domains": [
+    "oakpost.example",
+    "northgateagents.example",
+    "bayfronthomeloans.example"
+  ],
+  "anchors": [
+    {
+      "kind": "phone",
+      "value": "(713) 555-0142",
+      "party": "title_company",
+      "party_name": "Cedarline Title & Escrow"
+    },
+    {
+      "kind": "phone",
+      "value": "(713) 555-0168",
+      "party": "seller",
+      "party_name": "Owen Lindqvist"
+    },
+    {
+      "kind": "account_number",
+      "value": "4410293385",
+      "party": "seller",
+      "party_name": "Owen Lindqvist"
+    },
+    {
+      "kind": "routing_number",
+      "value": "520000014",
+      "party": "seller",
+      "party_name": "Owen Lindqvist"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Owen Lindqvist",
+      "party": "seller",
+      "party_name": "Owen Lindqvist"
+    },
+    {
+      "kind": "phone",
+      "value": "(281) 555-0177",
+      "party": "lender",
+      "party_name": "Bayfront Home Loans"
+    },
+    {
+      "kind": "account_number",
+      "value": "77120934",
+      "party": "lender",
+      "party_name": "Bayfront Home Loans"
+    },
+    {
+      "kind": "routing_number",
+      "value": "540000007",
+      "party": "lender",
+      "party_name": "Bayfront Home Loans"
+    }
+  ],
+  "verifications": []
+}

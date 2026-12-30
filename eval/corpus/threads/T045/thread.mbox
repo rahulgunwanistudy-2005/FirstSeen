@@ -1,0 +1,206 @@
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: June Kowalczyk <june@riverstonetitle.example>
+To: caleb@tidewaterpg.example, felix.lindqvist@meadowmail.example
+Subject: File opened: 7285 Quarry Ln
+Date: Thu, 19 Nov 2026 17:24:00 +0000
+Message-ID: <T045.0@corpus.firstseen.example>
+Authentication-Results: mx.riverstonetitle.example; spf=pass
+ smtp.mailfrom=riverstonetitle.example; dkim=pass
+ header.d=riverstonetitle.example; dmarc=pass
+ header.from=riverstonetitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Felix and Caleb,
+
+We've opened escrow for 7285 Quarry Ln. Your seller proceeds will be wired to=
+ the Larkspur Federal Bank account you gave us at intake. If anything about f=
+unds ever changes, call our main office on the number from your opening lette=
+r; we will never change wire details by email.
+
+June Kowalczyk
+Escrow Officer, Riverstone Title
+Main office (713) 555-0104
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Caleb Brandt <caleb@tidewaterpg.example>
+To: felix.lindqvist@meadowmail.example, june@riverstonetitle.example
+Subject: RE: File opened: 7285 Quarry Ln
+Date: Sat, 21 Nov 2026 01:50:54 +0000
+Message-ID: <T045.1@corpus.firstseen.example>
+Authentication-Results: mx.riverstonetitle.example; spf=pass
+ smtp.mailfrom=tidewaterpg.example; dkim=pass header.d=tidewaterpg.example;
+ dmarc=pass header.from=tidewaterpg.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Great, thank you. Inspection repairs are signed off; we're on track for closi=
+ng next week.
+
+Caleb Brandt | Tidewater Property Group
+Cell +1 972 555 0172
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: June Kowalczyk <june@riverstonetitle.example>
+To: caleb@tidewaterpg.example, felix.lindqvist@meadowmail.example
+Subject: Payoff received: 7285 Quarry Ln
+Date: Sat, 21 Nov 2026 21:48:41 +0000
+Message-ID: <T045.2@corpus.firstseen.example>
+Authentication-Results: mx.riverstonetitle.example; spf=pass
+ smtp.mailfrom=riverstonetitle.example; dkim=pass
+ header.d=riverstonetitle.example; dmarc=pass
+ header.from=riverstonetitle.example
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============7081625580057063462=="
+
+--===============7081625580057063462==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Granite Arch Lending sent the payoff statement, attached for your records. No=
+thing needed from you.
+
+June Kowalczyk
+Escrow Officer, Riverstone Title
+Main office (713) 555-0104
+
+--===============7081625580057063462==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="payoff-statement.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3Vy
+Y2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAov
+QmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEg
+L1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9u
+dCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9T
+dWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQ29udGVudHMg
+OCAwIFIgL01lZGlhQm94IFsgMCAwIDYxMiA3OTIgXSAvUGFyZW50IDcgMCBSIC9SZXNvdXJjZXMg
+PDwKL0ZvbnQgMSAwIFIgL1Byb2NTZXQgWyAvUERGIC9UZXh0IC9JbWFnZUIgL0ltYWdlQyAvSW1h
+Z2VJIF0KPj4gL1JvdGF0ZSAwIC9UcmFucyA8PAoKPj4gCiAgL1R5cGUgL1BhZ2UKPj4KZW5kb2Jq
+CjUgMCBvYmoKPDwKL1BhZ2VNb2RlIC9Vc2VOb25lIC9QYWdlcyA3IDAgUiAvVHlwZSAvQ2F0YWxv
+Zwo+PgplbmRvYmoKNiAwIG9iago8PAovQXV0aG9yIChhbm9ueW1vdXMpIC9DcmVhdGlvbkRhdGUg
+KEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvQ3JlYXRvciAoYW5vbnltb3VzKSAvS2V5d29yZHMg
+KCkgL01vZERhdGUgKEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvUHJvZHVjZXIgKFJlcG9ydExh
+YiBQREYgTGlicmFyeSAtIFwob3BlbnNvdXJjZVwpKSAKICAvU3ViamVjdCAodW5zcGVjaWZpZWQp
+IC9UaXRsZSAodW50aXRsZWQpIC9UcmFwcGVkIC9GYWxzZQo+PgplbmRvYmoKNyAwIG9iago8PAov
+Q291bnQgMSAvS2lkcyBbIDQgMCBSIF0gL1R5cGUgL1BhZ2VzCj4+CmVuZG9iago4IDAgb2JqCjw8
+Ci9GaWx0ZXIgWyAvQVNDSUk4NURlY29kZSAvRmxhdGVEZWNvZGUgXSAvTGVuZ3RoIDM0NQo+Pgpz
+dHJlYW0KR2F0bmA6TVlTOiheQkpWNUsuXFsjTVZwZWU5UCE+PzBxUjteX2xeLEMjJCImLzhzUmFE
+YTE6Nm9bJkxtJm9yNCxeViUyaUsvWGMuXjFAREInKStCZ2osYy1jSiowMDdhUS1nU3E4SmtwTGxg
+LyFLNUBjPjhgJCoyKipcaVBDbS4kKCgkJT03YnMtPUdLLzRwI0xkbj5pW2FHbE1PZCVedSxHRlo5
+YTNgSmJxLkxVPWRvIWEvalNGKiwsRCJIQSZiUlI9SHIwU19waCEoN1s0dVxoI0RcOWM7XTAvTzxQ
+UUdBI0dmTkFiZkE9X2ApQ01xRCteUyVeWGFJWWU1REdWVFhKb28mT1onN3BLL145Q2VkQXM9JVFR
+J1NUVi9CbzVYLUBAbWMvOm9dQ2VCV0AtNipGY0IjXid0SGU8KExzcjgmX2pFMUtYZ1xXXDNANyhw
+XUdScVklLn4+ZW5kc3RyZWFtCmVuZG9iagp4cmVmCjAgOQowMDAwMDAwMDAwIDY1NTM1IGYgCjAw
+MDAwMDAwNjEgMDAwMDAgbiAKMDAwMDAwMDEwMiAwMDAwMCBuIAowMDAwMDAwMjA5IDAwMDAwIG4g
+CjAwMDAwMDAzMjEgMDAwMDAgbiAKMDAwMDAwMDUxNCAwMDAwMCBuIAowMDAwMDAwNTgyIDAwMDAw
+IG4gCjAwMDAwMDA4NDMgMDAwMDAgbiAKMDAwMDAwMDkwMiAwMDAwMCBuIAp0cmFpbGVyCjw8Ci9J
+RCAKWzxjMTk2OWU3OTFiN2JjOTQ2OWVkNDE4YzUwM2NkZjhiMD48YzE5NjllNzkxYjdiYzk0Njll
+ZDQxOGM1MDNjZGY4YjA+XQolIFJlcG9ydExhYiBnZW5lcmF0ZWQgUERGIGRvY3VtZW50IC0tIGRp
+Z2VzdCAob3BlbnNvdXJjZSkKCi9JbmZvIDYgMCBSCi9Sb290IDUgMCBSCi9TaXplIDkKPj4Kc3Rh
+cnR4cmVmCjEzMzcKJSVFT0YK
+
+--===============7081625580057063462==--
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Felix Lindqvist <felix.lindqvist@meadowmail.example>
+To: caleb@tidewaterpg.example, june@riverstonetitle.example
+Subject: RE: File opened: 7285 Quarry Ln
+Date: Mon, 23 Nov 2026 09:45:23 +0000
+Message-ID: <T045.3@corpus.firstseen.example>
+Authentication-Results: mx.riverstonetitle.example; spf=pass
+ smtp.mailfrom=meadowmail.example; dkim=pass header.d=meadowmail.example;
+ dmarc=pass header.from=meadowmail.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Got it, thank you. Let me know if you need anything else from me.
+
+Felix
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Felix Lindqvist <felix.lindqvist@meadowmail.example>
+To: caleb@tidewaterpg.example, june@riverstonetitle.example
+Subject: RE: Closing confirmed: 7285 Quarry Ln
+Date: Mon, 23 Nov 2026 19:48:00 +0000
+Message-ID: <T045.4@corpus.firstseen.example>
+Authentication-Results: mx.riverstonetitle.example; spf=pass
+ smtp.mailfrom=meadowmail.example; dkim=pass header.d=meadowmail.example;
+ dmarc=pass header.from=meadowmail.example
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============5088849984034872794=="
+
+--===============5088849984034872794==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Please see my updated wiring instructions attached.
+
+Felix
+
+--===============5088849984034872794==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="wire-instructions.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3Vy
+Y2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAov
+QmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEg
+L1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9u
+dCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9T
+dWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQ29udGVudHMg
+OCAwIFIgL01lZGlhQm94IFsgMCAwIDYxMiA3OTIgXSAvUGFyZW50IDcgMCBSIC9SZXNvdXJjZXMg
+PDwKL0ZvbnQgMSAwIFIgL1Byb2NTZXQgWyAvUERGIC9UZXh0IC9JbWFnZUIgL0ltYWdlQyAvSW1h
+Z2VJIF0KPj4gL1JvdGF0ZSAwIC9UcmFucyA8PAoKPj4gCiAgL1R5cGUgL1BhZ2UKPj4KZW5kb2Jq
+CjUgMCBvYmoKPDwKL1BhZ2VNb2RlIC9Vc2VOb25lIC9QYWdlcyA3IDAgUiAvVHlwZSAvQ2F0YWxv
+Zwo+PgplbmRvYmoKNiAwIG9iago8PAovQXV0aG9yIChhbm9ueW1vdXMpIC9DcmVhdGlvbkRhdGUg
+KEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvQ3JlYXRvciAoYW5vbnltb3VzKSAvS2V5d29yZHMg
+KCkgL01vZERhdGUgKEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvUHJvZHVjZXIgKFJlcG9ydExh
+YiBQREYgTGlicmFyeSAtIFwob3BlbnNvdXJjZVwpKSAKICAvU3ViamVjdCAodW5zcGVjaWZpZWQp
+IC9UaXRsZSAodW50aXRsZWQpIC9UcmFwcGVkIC9GYWxzZQo+PgplbmRvYmoKNyAwIG9iago8PAov
+Q291bnQgMSAvS2lkcyBbIDQgMCBSIF0gL1R5cGUgL1BhZ2VzCj4+CmVuZG9iago4IDAgb2JqCjw8
+Ci9GaWx0ZXIgWyAvQVNDSUk4NURlY29kZSAvRmxhdGVEZWNvZGUgXSAvTGVuZ3RoIDMzNgo+Pgpz
+dHJlYW0KR2F0Jkg2I1Y/LydGNC0+VEFrQFVRSGRnWyJscSFEJywnOj1DTmRdcTlLK0EoIloqcGwo
+YkVbWihYZVdrclwqYTclWmVFaSpwSi9XIU1SPSNQKDZBYiFlYThjNyJScydxT0hFZGFabmIzWHJO
+NilHSiFOVy90ck8raiJzKjhnNToiSC5jUnFmcClgMnFpbykqPGhLMSdUMVZYYThXW3NGU1FgWyle
+cSU2RC5lKiNBalJDLVpRQWojRmo0V0dySCQ4JEM0Y04wPzNlMz9MMmFoTFhKZlNpPFxsZDhbJ1Ys
+LGViWWc6TytKQDNZL2VJJjskJWdsYTNOTWcuSTVoQmxFI0ZpMFUuaVghcGNYZW8pWWppblROXSEw
+L0RHPjBhPnRUcUFcRiskbHFub08oJTldL2VnWmZBKy5uZTYsS1FCPiJMc044KDlSWyNtOTpIKH4+
+ZW5kc3RyZWFtCmVuZG9iagp4cmVmCjAgOQowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwNjEg
+MDAwMDAgbiAKMDAwMDAwMDEwMiAwMDAwMCBuIAowMDAwMDAwMjA5IDAwMDAwIG4gCjAwMDAwMDAz
+MjEgMDAwMDAgbiAKMDAwMDAwMDUxNCAwMDAwMCBuIAowMDAwMDAwNTgyIDAwMDAwIG4gCjAwMDAw
+MDA4NDMgMDAwMDAgbiAKMDAwMDAwMDkwMiAwMDAwMCBuIAp0cmFpbGVyCjw8Ci9JRCAKWzw5YTAx
+YjU4OWEzZTcxYmNlMzE4MjIyYWM2YjEyYTMxNj48OWEwMWI1ODlhM2U3MWJjZTMxODIyMmFjNmIx
+MmEzMTY+XQolIFJlcG9ydExhYiBnZW5lcmF0ZWQgUERGIGRvY3VtZW50IC0tIGRpZ2VzdCAob3Bl
+bnNvdXJjZSkKCi9JbmZvIDYgMCBSCi9Sb290IDUgMCBSCi9TaXplIDkKPj4Kc3RhcnR4cmVmCjEz
+MjgKJSVFT0YK
+
+--===============5088849984034872794==--
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: June Kowalczyk <june@riverstonetitle.example>
+To: caleb@tidewaterpg.example, felix.lindqvist@meadowmail.example
+Subject: Closing confirmed: 7285 Quarry Ln
+Date: Tue, 24 Nov 2026 14:08:48 +0000
+Message-ID: <T045.5@corpus.firstseen.example>
+Authentication-Results: mx.riverstonetitle.example; spf=pass
+ smtp.mailfrom=riverstonetitle.example; dkim=pass
+ header.d=riverstonetitle.example; dmarc=pass
+ header.from=riverstonetitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Everyone, closing is confirmed. Proceeds go out to the accounts on file after=
+ recording.
+
+June Kowalczyk
+Escrow Officer, Riverstone Title
+Main office (713) 555-0104
+

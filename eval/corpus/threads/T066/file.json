@@ -1,0 +1,71 @@
+{
+  "file_id": "T066",
+  "property_address": "4144 Cypress Hollow",
+  "opened_at": "2026-11-06T15:00:00+00:00",
+  "officer": "elena@cedarlinetitle.example",
+  "internal_domains": [
+    "cedarlinetitle.example"
+  ],
+  "known_domains": [
+    "oakpost.example",
+    "sablewoodrealty.example",
+    "granitearch.example"
+  ],
+  "anchors": [
+    {
+      "kind": "phone",
+      "value": "(713) 555-0150",
+      "party": "title_company",
+      "party_name": "Cedarline Title & Escrow"
+    },
+    {
+      "kind": "phone",
+      "value": "(713) 555-0181",
+      "party": "seller",
+      "party_name": "Grant Sato"
+    },
+    {
+      "kind": "account_number",
+      "value": "0562472404",
+      "party": "seller",
+      "party_name": "Grant Sato"
+    },
+    {
+      "kind": "routing_number",
+      "value": "555578281",
+      "party": "seller",
+      "party_name": "Grant Sato"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Grant Sato",
+      "party": "seller",
+      "party_name": "Grant Sato"
+    },
+    {
+      "kind": "phone",
+      "value": "(214) 555-0199",
+      "party": "lender",
+      "party_name": "Granite Arch Lending"
+    },
+    {
+      "kind": "account_number",
+      "value": "2599586925",
+      "party": "lender",
+      "party_name": "Granite Arch Lending"
+    },
+    {
+      "kind": "routing_number",
+      "value": "590385112",
+      "party": "lender",
+      "party_name": "Granite Arch Lending"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Granite Arch Lending",
+      "party": "lender",
+      "party_name": "Granite Arch Lending"
+    }
+  ],
+  "verifications": []
+}

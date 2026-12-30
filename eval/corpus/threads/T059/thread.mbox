@@ -1,0 +1,165 @@
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Felix Fairbanks <felix@copperfieldescrow.example>
+To: desmond.ortiz@meadowmail.example, maya@sablewoodrealty.example
+Subject: File opened: 8026 Harrow Pl
+Date: Wed, 04 Nov 2026 17:24:00 +0000
+Message-ID: <T059.0@corpus.firstseen.example>
+Authentication-Results: mx.copperfieldescrow.example; spf=pass
+ smtp.mailfrom=copperfieldescrow.example; dkim=pass
+ header.d=copperfieldescrow.example; dmarc=pass
+ header.from=copperfieldescrow.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Desmond and Maya,
+
+We've opened escrow for 8026 Harrow Pl. Your seller proceeds will be wired to=
+ the Sandpiper National Bank account you gave us at intake. If anything about=
+ funds ever changes, call our main office on the number from your opening let=
+ter; we will never change wire details by email.
+
+Felix Fairbanks
+Escrow Officer, Copperfield Escrow
+Main office (713) 555-0118
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Maya Sato <maya@sablewoodrealty.example>
+To: desmond.ortiz@meadowmail.example, felix@copperfieldescrow.example
+Subject: RE: File opened: 8026 Harrow Pl
+Date: Fri, 06 Nov 2026 06:09:34 +0000
+Message-ID: <T059.1@corpus.firstseen.example>
+Authentication-Results: mx.copperfieldescrow.example; spf=pass
+ smtp.mailfrom=sablewoodrealty.example; dkim=pass
+ header.d=sablewoodrealty.example; dmarc=pass
+ header.from=sablewoodrealty.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Thanks Felix. Buyers are confirmed for the walkthrough on Monday and closing =
+is set for the 18th at 10 am.
+
+Maya Sato | Sablewood Homes Realty
+Cell +1 214 555 0152
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Felix Fairbanks <felix@copperfieldescrow.example>
+To: desmond.ortiz@meadowmail.example, maya@sablewoodrealty.example
+Subject: Payoff received: 8026 Harrow Pl
+Date: Sat, 07 Nov 2026 00:15:38 +0000
+Message-ID: <T059.2@corpus.firstseen.example>
+Authentication-Results: mx.copperfieldescrow.example; spf=pass
+ smtp.mailfrom=copperfieldescrow.example; dkim=pass
+ header.d=copperfieldescrow.example; dmarc=pass
+ header.from=copperfieldescrow.example
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============1399558156153271239=="
+
+--===============1399558156153271239==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Granite Arch Lending sent the payoff statement, attached for your records. No=
+thing needed from you.
+
+Felix Fairbanks
+Escrow Officer, Copperfield Escrow
+Main office (713) 555-0118
+
+--===============1399558156153271239==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="payoff-statement.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3Vy
+Y2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAov
+QmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEg
+L1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9u
+dCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9T
+dWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQ29udGVudHMg
+OCAwIFIgL01lZGlhQm94IFsgMCAwIDYxMiA3OTIgXSAvUGFyZW50IDcgMCBSIC9SZXNvdXJjZXMg
+PDwKL0ZvbnQgMSAwIFIgL1Byb2NTZXQgWyAvUERGIC9UZXh0IC9JbWFnZUIgL0ltYWdlQyAvSW1h
+Z2VJIF0KPj4gL1JvdGF0ZSAwIC9UcmFucyA8PAoKPj4gCiAgL1R5cGUgL1BhZ2UKPj4KZW5kb2Jq
+CjUgMCBvYmoKPDwKL1BhZ2VNb2RlIC9Vc2VOb25lIC9QYWdlcyA3IDAgUiAvVHlwZSAvQ2F0YWxv
+Zwo+PgplbmRvYmoKNiAwIG9iago8PAovQXV0aG9yIChhbm9ueW1vdXMpIC9DcmVhdGlvbkRhdGUg
+KEQ6MjAyNjEyMzAyMTA4NTcrMDUnMDAnKSAvQ3JlYXRvciAoYW5vbnltb3VzKSAvS2V5d29yZHMg
+KCkgL01vZERhdGUgKEQ6MjAyNjEyMzAyMTA4NTcrMDUnMDAnKSAvUHJvZHVjZXIgKFJlcG9ydExh
+YiBQREYgTGlicmFyeSAtIFwob3BlbnNvdXJjZVwpKSAKICAvU3ViamVjdCAodW5zcGVjaWZpZWQp
+IC9UaXRsZSAodW50aXRsZWQpIC9UcmFwcGVkIC9GYWxzZQo+PgplbmRvYmoKNyAwIG9iago8PAov
+Q291bnQgMSAvS2lkcyBbIDQgMCBSIF0gL1R5cGUgL1BhZ2VzCj4+CmVuZG9iago4IDAgb2JqCjw8
+Ci9GaWx0ZXIgWyAvQVNDSUk4NURlY29kZSAvRmxhdGVEZWNvZGUgXSAvTGVuZ3RoIDMzOQo+Pgpz
+dHJlYW0KR2F0bmA1dGYqTCohUGovNS9mVSRLJWQicGYoRz1xbE9IaHUkXSkjW204QydwYVUibG9E
+Zj0yOmZqVTUhLGluRyleXGo5YyZHU1xLWllZMWxpXVxfNCdYQGRzbU5UXl0xLSQ6b0g4UidfQFMt
+TS4rQyEoIWlxNT1YWicuTGRPNGZfJTVebCZWcidBcGZcOkY/KCpoXE1AI0EiUTJmTCIxYjYua2Ax
+Vm0rYkBlJ1RIYFZtR05hWFFwUDwhVGRFImVzW1tzUyo7JlIjNFNJdCRJMHBMZV1rUy89SVoyWEBU
+ciEhbCIzSGsxS0BVWUZdZk5oczAoVUxZb0psNT1PVDlLLFtjUi86PXRGdGsjYWBILGcrUFdnLUty
+TWdTbFlETCIoU1xSaCMiMTRbajpoJDN0XSlYRD0pRSQyM3NNViMsazxRSkRgalRHS0x1XlYiWmgk
+Tn4+ZW5kc3RyZWFtCmVuZG9iagp4cmVmCjAgOQowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAw
+NjEgMDAwMDAgbiAKMDAwMDAwMDEwMiAwMDAwMCBuIAowMDAwMDAwMjA5IDAwMDAwIG4gCjAwMDAw
+MDAzMjEgMDAwMDAgbiAKMDAwMDAwMDUxNCAwMDAwMCBuIAowMDAwMDAwNTgyIDAwMDAwIG4gCjAw
+MDAwMDA4NDMgMDAwMDAgbiAKMDAwMDAwMDkwMiAwMDAwMCBuIAp0cmFpbGVyCjw8Ci9JRCAKWzw2
+MzI2ZDNjY2ZmNzYxZWZhYzU4NDYzZDZjY2NkZWE3ND48NjMyNmQzY2NmZjc2MWVmYWM1ODQ2M2Q2
+Y2NjZGVhNzQ+XQolIFJlcG9ydExhYiBnZW5lcmF0ZWQgUERGIGRvY3VtZW50IC0tIGRpZ2VzdCAo
+b3BlbnNvdXJjZSkKCi9JbmZvIDYgMCBSCi9Sb290IDUgMCBSCi9TaXplIDkKPj4Kc3RhcnR4cmVm
+CjEzMzEKJSVFT0YK
+
+--===============1399558156153271239==--
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Desmond Ortiz <desmond.ortiz@meadowmail.example>
+To: felix@copperfieldescrow.example, maya@sablewoodrealty.example
+Subject: RE: File opened: 8026 Harrow Pl
+Date: Sat, 07 Nov 2026 21:28:59 +0000
+Message-ID: <T059.3@corpus.firstseen.example>
+Authentication-Results: mx.copperfieldescrow.example; spf=pass
+ smtp.mailfrom=meadowmail.example; dkim=pass header.d=meadowmail.example;
+ dmarc=pass header.from=meadowmail.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Thanks Felix, all good on my side. See you at signing.
+
+Desmond
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Desmond Ortiz <desmond.ortiz@meadowmail.example>
+To: felix@copperfieldescrow.example, maya@sablewoodrealty.example
+Subject: RE: Closing confirmed: 8026 Harrow Pl
+Date: Sun, 08 Nov 2026 19:48:00 +0000
+Message-ID: <T059.4@corpus.firstseen.example>
+Authentication-Results: mx.copperfieldescrow.example; spf=pass
+ smtp.mailfrom=meadowmail.example; dkim=pass header.d=meadowmail.example;
+ dmarc=pass header.from=meadowmail.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Small correction: my cell is (281) 555-7103, I think the one on your sheet ha=
+s a typo. Call me there before you send the proceeds.
+
+Desmond
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Felix Fairbanks <felix@copperfieldescrow.example>
+To: desmond.ortiz@meadowmail.example, maya@sablewoodrealty.example
+Subject: Closing confirmed: 8026 Harrow Pl
+Date: Mon, 09 Nov 2026 07:07:21 +0000
+Message-ID: <T059.5@corpus.firstseen.example>
+Authentication-Results: mx.copperfieldescrow.example; spf=pass
+ smtp.mailfrom=copperfieldescrow.example; dkim=pass
+ header.d=copperfieldescrow.example; dmarc=pass
+ header.from=copperfieldescrow.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Everyone, closing is confirmed. Proceeds go out to the accounts on file after=
+ recording.
+
+Felix Fairbanks
+Escrow Officer, Copperfield Escrow
+Main office (713) 555-0118
+

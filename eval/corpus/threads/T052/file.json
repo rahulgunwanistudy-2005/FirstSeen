@@ -1,0 +1,71 @@
+{
+  "file_id": "T052",
+  "property_address": "6718 Kingfisher Rd",
+  "opened_at": "2026-11-05T15:00:00+00:00",
+  "officer": "felix@copperfieldescrow.example",
+  "internal_domains": [
+    "copperfieldescrow.example"
+  ],
+  "known_domains": [
+    "oakpost.example",
+    "tidewaterpg.example",
+    "granitearch.example"
+  ],
+  "anchors": [
+    {
+      "kind": "phone",
+      "value": "(713) 555-0131",
+      "party": "title_company",
+      "party_name": "Copperfield Escrow"
+    },
+    {
+      "kind": "phone",
+      "value": "(281) 555-0162",
+      "party": "seller",
+      "party_name": "Rafael Brandt"
+    },
+    {
+      "kind": "account_number",
+      "value": "8216504216",
+      "party": "seller",
+      "party_name": "Rafael Brandt"
+    },
+    {
+      "kind": "routing_number",
+      "value": "542326970",
+      "party": "seller",
+      "party_name": "Rafael Brandt"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Rafael Brandt",
+      "party": "seller",
+      "party_name": "Rafael Brandt"
+    },
+    {
+      "kind": "phone",
+      "value": "(972) 555-0105",
+      "party": "lender",
+      "party_name": "Granite Arch Lending"
+    },
+    {
+      "kind": "account_number",
+      "value": "9339148981",
+      "party": "lender",
+      "party_name": "Granite Arch Lending"
+    },
+    {
+      "kind": "routing_number",
+      "value": "512986269",
+      "party": "lender",
+      "party_name": "Granite Arch Lending"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Granite Arch Lending",
+      "party": "lender",
+      "party_name": "Granite Arch Lending"
+    }
+  ],
+  "verifications": []
+}

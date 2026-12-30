@@ -1,0 +1,165 @@
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Ada Okafor <ada@bluestemtitle.example>
+To: caleb@tidewaterpg.example, felix.whitfield@oakpost.example
+Subject: File opened: 3912 Harrow Pl
+Date: Sat, 14 Nov 2026 17:24:00 +0000
+Message-ID: <T016.0@corpus.firstseen.example>
+Authentication-Results: mx.bluestemtitle.example; spf=pass
+ smtp.mailfrom=bluestemtitle.example; dkim=pass
+ header.d=bluestemtitle.example; dmarc=pass header.from=bluestemtitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Felix and Caleb,
+
+We've opened escrow for 3912 Harrow Pl. Your seller proceeds will be wired to=
+ the Silver Hollow Bank account you gave us at intake. If anything about fund=
+s ever changes, call our main office on the number from your opening letter; =
+we will never change wire details by email.
+
+Ada Okafor
+Escrow Officer, Bluestem Title Group
+Main office (713) 555-0164
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Caleb Castellanos <caleb@tidewaterpg.example>
+To: ada@bluestemtitle.example, felix.whitfield@oakpost.example
+Subject: RE: File opened: 3912 Harrow Pl
+Date: Sun, 15 Nov 2026 20:04:20 +0000
+Message-ID: <T016.1@corpus.firstseen.example>
+Authentication-Results: mx.bluestemtitle.example; spf=pass
+ smtp.mailfrom=tidewaterpg.example; dkim=pass header.d=tidewaterpg.example;
+ dmarc=pass header.from=tidewaterpg.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Great, thank you. Inspection repairs are signed off; we're on track for closi=
+ng next week.
+
+Caleb Castellanos | Tidewater Property Group
+Cell +1 713 555 0155
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Ada Okafor <ada@bluestemtitle.example>
+To: caleb@tidewaterpg.example, felix.whitfield@oakpost.example
+Subject: Payoff received: 3912 Harrow Pl
+Date: Mon, 16 Nov 2026 22:59:55 +0000
+Message-ID: <T016.2@corpus.firstseen.example>
+Authentication-Results: mx.bluestemtitle.example; spf=pass
+ smtp.mailfrom=bluestemtitle.example; dkim=pass
+ header.d=bluestemtitle.example; dmarc=pass header.from=bluestemtitle.example
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============5704693938589207246=="
+
+--===============5704693938589207246==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Granite Arch Lending sent the payoff statement, attached for your records. No=
+thing needed from you.
+
+Ada Okafor
+Escrow Officer, Bluestem Title Group
+Main office (713) 555-0164
+
+--===============5704693938589207246==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="payoff-statement.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3Vy
+Y2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAov
+QmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEg
+L1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9u
+dCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9T
+dWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQ29udGVudHMg
+OCAwIFIgL01lZGlhQm94IFsgMCAwIDYxMiA3OTIgXSAvUGFyZW50IDcgMCBSIC9SZXNvdXJjZXMg
+PDwKL0ZvbnQgMSAwIFIgL1Byb2NTZXQgWyAvUERGIC9UZXh0IC9JbWFnZUIgL0ltYWdlQyAvSW1h
+Z2VJIF0KPj4gL1JvdGF0ZSAwIC9UcmFucyA8PAoKPj4gCiAgL1R5cGUgL1BhZ2UKPj4KZW5kb2Jq
+CjUgMCBvYmoKPDwKL1BhZ2VNb2RlIC9Vc2VOb25lIC9QYWdlcyA3IDAgUiAvVHlwZSAvQ2F0YWxv
+Zwo+PgplbmRvYmoKNiAwIG9iago8PAovQXV0aG9yIChhbm9ueW1vdXMpIC9DcmVhdGlvbkRhdGUg
+KEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvQ3JlYXRvciAoYW5vbnltb3VzKSAvS2V5d29yZHMg
+KCkgL01vZERhdGUgKEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvUHJvZHVjZXIgKFJlcG9ydExh
+YiBQREYgTGlicmFyeSAtIFwob3BlbnNvdXJjZVwpKSAKICAvU3ViamVjdCAodW5zcGVjaWZpZWQp
+IC9UaXRsZSAodW50aXRsZWQpIC9UcmFwcGVkIC9GYWxzZQo+PgplbmRvYmoKNyAwIG9iago8PAov
+Q291bnQgMSAvS2lkcyBbIDQgMCBSIF0gL1R5cGUgL1BhZ2VzCj4+CmVuZG9iago4IDAgb2JqCjw8
+Ci9GaWx0ZXIgWyAvQVNDSUk4NURlY29kZSAvRmxhdGVEZWNvZGUgXSAvTGVuZ3RoIDMzNwo+Pgpz
+dHJlYW0KR2F0bmA5aFdBWCohWXAwNS9oVHUiPnJjP14+MnQrJ3ElKmI1X05FUFFZUCV0LEdbbEZd
+aWRGLUxLdDdNT01fMXJqVz5OTmlZTlddXGNXOmpnUFVTPExeI11LI3BJa0pgRkAnRWBMTk5VUi8n
+SCEzXDM1Y2xaNic3LnJuS05ROzpybm5IajQuI0AyZjolI1dKREtbcmNhUS1GOFxWL0RoakRYLmZR
+X2NGT3U4KW45T2NDMEJrRFRFQmJybFZwXWYpL3FJNFdpYkQjZW1aSF8za11CXWwjdW1YY240ZDZM
+KGNNQiMkbUI6ZyxfbmgrQmQsZkQiTi86MSEiY1ZLXm48XnNlTU5LUzg8I05bSWFvSCFRbkc0NlhE
+KjQnJVZlYzRXby4yUDVxJyJqK1M7JUpLJzBYbTszcCkwWDJqIy5rVTBrTFlDLGs7RipqcCUjLm1+
+PmVuZHN0cmVhbQplbmRvYmoKeHJlZgowIDkKMDAwMDAwMDAwMCA2NTUzNSBmIAowMDAwMDAwMDYx
+IDAwMDAwIG4gCjAwMDAwMDAxMDIgMDAwMDAgbiAKMDAwMDAwMDIwOSAwMDAwMCBuIAowMDAwMDAw
+MzIxIDAwMDAwIG4gCjAwMDAwMDA1MTQgMDAwMDAgbiAKMDAwMDAwMDU4MiAwMDAwMCBuIAowMDAw
+MDAwODQzIDAwMDAwIG4gCjAwMDAwMDA5MDIgMDAwMDAgbiAKdHJhaWxlcgo8PAovSUQgCls8NjJi
+ODZhMTBlNzVjMjk5NGI4NjE2NzQ3MTk0Y2FhOWY+PDYyYjg2YTEwZTc1YzI5OTRiODYxNjc0NzE5
+NGNhYTlmPl0KJSBSZXBvcnRMYWIgZ2VuZXJhdGVkIFBERiBkb2N1bWVudCAtLSBkaWdlc3QgKG9w
+ZW5zb3VyY2UpCgovSW5mbyA2IDAgUgovUm9vdCA1IDAgUgovU2l6ZSA5Cj4+CnN0YXJ0eHJlZgox
+MzI5CiUlRU9GCg==
+
+--===============5704693938589207246==--
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Felix Whitfield <felix.whitfield@oakpost.example>
+To: ada@bluestemtitle.example, caleb@tidewaterpg.example
+Subject: RE: File opened: 3912 Harrow Pl
+Date: Tue, 17 Nov 2026 21:32:11 +0000
+Message-ID: <T016.3@corpus.firstseen.example>
+Authentication-Results: mx.bluestemtitle.example; spf=pass
+ smtp.mailfrom=oakpost.example; dkim=pass header.d=oakpost.example; dmarc=pass
+ header.from=oakpost.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Thanks. I'll bring my ID to the signing on the 18th.
+
+Felix
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Felix Whitfield <felix.whitfield@oakpost.example>
+To: ada@bluestemtitle.example, caleb@tidewaterpg.example
+Subject: RE: Closing confirmed: 3912 Harrow Pl
+Date: Wed, 18 Nov 2026 19:48:00 +0000
+Message-ID: <T016.4@corpus.firstseen.example>
+Authentication-Results: mx.bluestemtitle.example; spf=pass
+ smtp.mailfrom=oakpost.example; dkim=pass header.d=oakpost.example; dmarc=pass
+ header.from=oakpost.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hello Ada, I've consolidated everything with Bayfront Credit Union. Please up=
+date the wire for my proceeds.
+
+Routing: 541579249
+Account: 7556-3025-7689
+
+Thanks,
+Felix
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Ada Okafor <ada@bluestemtitle.example>
+To: caleb@tidewaterpg.example, felix.whitfield@oakpost.example
+Subject: Closing confirmed: 3912 Harrow Pl
+Date: Thu, 19 Nov 2026 03:49:20 +0000
+Message-ID: <T016.5@corpus.firstseen.example>
+Authentication-Results: mx.bluestemtitle.example; spf=pass
+ smtp.mailfrom=bluestemtitle.example; dkim=pass
+ header.d=bluestemtitle.example; dmarc=pass header.from=bluestemtitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Everyone, closing is confirmed. Proceeds go out to the accounts on file after=
+ recording.
+
+Ada Okafor
+Escrow Officer, Bluestem Title Group
+Main office (713) 555-0164
+

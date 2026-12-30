@@ -1,0 +1,71 @@
+{
+  "file_id": "T022",
+  "property_address": "9152 Alder Ct",
+  "opened_at": "2026-11-06T15:00:00+00:00",
+  "officer": "grant@harborlinetitle.example",
+  "internal_domains": [
+    "harborlinetitle.example"
+  ],
+  "known_domains": [
+    "lanternmail.example",
+    "sablewoodrealty.example",
+    "bayfronthomeloans.example"
+  ],
+  "anchors": [
+    {
+      "kind": "phone",
+      "value": "(713) 555-0185",
+      "party": "title_company",
+      "party_name": "Harborline Title"
+    },
+    {
+      "kind": "phone",
+      "value": "(832) 555-0172",
+      "party": "seller",
+      "party_name": "Owen Brandt"
+    },
+    {
+      "kind": "account_number",
+      "value": "89373251",
+      "party": "seller",
+      "party_name": "Owen Brandt"
+    },
+    {
+      "kind": "routing_number",
+      "value": "529888363",
+      "party": "seller",
+      "party_name": "Owen Brandt"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Owen Brandt",
+      "party": "seller",
+      "party_name": "Owen Brandt"
+    },
+    {
+      "kind": "phone",
+      "value": "(713) 555-0135",
+      "party": "lender",
+      "party_name": "Bayfront Home Loans"
+    },
+    {
+      "kind": "account_number",
+      "value": "86544930",
+      "party": "lender",
+      "party_name": "Bayfront Home Loans"
+    },
+    {
+      "kind": "routing_number",
+      "value": "569562128",
+      "party": "lender",
+      "party_name": "Bayfront Home Loans"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Bayfront Home Loans",
+      "party": "lender",
+      "party_name": "Bayfront Home Loans"
+    }
+  ],
+  "verifications": []
+}

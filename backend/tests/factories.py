@@ -60,20 +60,43 @@ def closing_file(verifications: tuple[Verification, ...] = ()) -> ClosingFile:
         internal_domains=(TITLE,),
         known_domains=("pinecrestmail.example", "northgateagents.example"),
         anchors=(
-            AnchorContact(kind=ContactKind.PHONE, value="(713) 555-0142",
-                          party=Party.TITLE_COMPANY, party_name="Cedarline Title"),
-            AnchorContact(kind=ContactKind.PHONE, value="(281) 555-0110",
-                          party=Party.SELLER, party_name="Grant Holloway"),
-            AnchorContact(kind=ContactKind.ACCOUNT, value="004512338870",
-                          party=Party.SELLER, party_name="Grant Holloway"),
-            AnchorContact(kind=ContactKind.ROUTING, value="531000016",
-                          party=Party.SELLER, party_name="Grant Holloway"),
+            AnchorContact(
+                kind=ContactKind.PHONE,
+                value="(713) 555-0142",
+                party=Party.TITLE_COMPANY,
+                party_name="Cedarline Title",
+            ),
+            AnchorContact(
+                kind=ContactKind.PHONE,
+                value="(281) 555-0110",
+                party=Party.SELLER,
+                party_name="Grant Holloway",
+            ),
+            AnchorContact(
+                kind=ContactKind.ACCOUNT,
+                value="004512338870",
+                party=Party.SELLER,
+                party_name="Grant Holloway",
+            ),
+            AnchorContact(
+                kind=ContactKind.ROUTING,
+                value="531000016",
+                party=Party.SELLER,
+                party_name="Grant Holloway",
+            ),
         ),
         verifications=verifications,
     )
 
 
-def verification(value: str, via: str, kind: ContactKind = ContactKind.ACCOUNT,
-                 day: int = 5) -> Verification:
-    return Verification(kind=kind, value=value, verified_via=via, method="Called seller",
-                        by="maya@cedarlinetitle.example", at=OPENED + timedelta(days=day))
+def verification(
+    value: str, via: str, kind: ContactKind = ContactKind.ACCOUNT, day: int = 5
+) -> Verification:
+    return Verification(
+        kind=kind,
+        value=value,
+        verified_via=via,
+        method="Called seller",
+        by="maya@cedarlinetitle.example",
+        at=OPENED + timedelta(days=day),
+    )

@@ -1,0 +1,82 @@
+{
+  "file_id": "26-0435",
+  "property_address": "312 Willow Bend Dr, Katy TX",
+  "opened_at": "2026-12-04T15:00:00+00:00",
+  "officer": "maya@cedarlinetitle.example",
+  "internal_domains": [
+    "cedarlinetitle.example"
+  ],
+  "known_domains": [
+    "meadowmail.example",
+    "northgateagents.example",
+    "bayfronthomeloans.example"
+  ],
+  "anchors": [
+    {
+      "kind": "phone",
+      "value": "(713) 555-0142",
+      "party": "title_company",
+      "party_name": "Cedarline Title & Escrow"
+    },
+    {
+      "kind": "phone",
+      "value": "(214) 555-0137",
+      "party": "seller",
+      "party_name": "Elena Marchetti"
+    },
+    {
+      "kind": "account_number",
+      "value": "6612004581",
+      "party": "seller",
+      "party_name": "Elena Marchetti"
+    },
+    {
+      "kind": "routing_number",
+      "value": "590000002",
+      "party": "seller",
+      "party_name": "Elena Marchetti"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Elena Marchetti",
+      "party": "seller",
+      "party_name": "Elena Marchetti"
+    },
+    {
+      "kind": "phone",
+      "value": "(281) 555-0177",
+      "party": "lender",
+      "party_name": "Bayfront Home Loans"
+    },
+    {
+      "kind": "account_number",
+      "value": "55019283",
+      "party": "lender",
+      "party_name": "Bayfront Home Loans"
+    },
+    {
+      "kind": "routing_number",
+      "value": "540000007",
+      "party": "lender",
+      "party_name": "Bayfront Home Loans"
+    }
+  ],
+  "verifications": [
+    {
+      "kind": "account_number",
+      "value": "095510949179",
+      "verified_via": "(214) 555-0137",
+      "method": "Called seller at the number on file; she confirmed the new account",
+      "by": "maya@cedarlinetitle.example",
+      "at": "2026-12-17T00:36:00+00:00"
+    },
+    {
+      "kind": "routing_number",
+      "value": "579703223",
+      "verified_via": "(214) 555-0137",
+      "method": "Called seller at the number on file; she confirmed the new account",
+      "by": "maya@cedarlinetitle.example",
+      "at": "2026-12-17T00:36:00+00:00"
+    }
+  ]
+}

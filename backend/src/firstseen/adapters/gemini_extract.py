@@ -11,7 +11,7 @@ from typing import Any
 
 from pydantic import BaseModel, ValidationError
 
-from firstseen.adapters.gemini_client import make_client, with_retries
+from firstseen.adapters.gemini_client import RateLimiter, make_client, with_retries
 from firstseen.application.ports import Extraction, ModelUnavailableError, Transcription, Usage
 from firstseen.core.models import ContactKind, ExtractedItem, Origin, Party, Purpose, Segment
 from firstseen.core.quotes import grounded
@@ -142,6 +142,7 @@ class GeminiExtractor:
         models: tuple[str, ...],
         ocr_models: tuple[str, ...] | None = None,
         timeout_s: float = 40.0,
+        rpm: int | None = None,
     ) -> None:
         if not models:
             raise ValueError("at least one extraction model is required")
@@ -151,6 +152,7 @@ class GeminiExtractor:
         # routing number; full flash models read it correctly. Scans get the stronger chain.
         self._ocr_models = ocr_models or models
         self._timeout_s = timeout_s
+        self._limiter = RateLimiter(rpm)
 
     @property
     def model(self) -> str:
@@ -191,6 +193,7 @@ class GeminiExtractor:
                     what=f"{what} [{model}]",
                     backoff_s=(1.0, 2.5),
                     deadline_s=self._timeout_s,
+                    limiter=self._limiter,
                 )
                 return response, model
             except ModelUnavailableError as exc:

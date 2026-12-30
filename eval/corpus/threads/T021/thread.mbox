@@ -1,0 +1,184 @@
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Elena Holloway <elena@cedarlinetitle.example>
+To: dana.lindqvist@brightinbox.example, wes@sablewoodrealty.example
+Subject: File opened: 5714 Alder Ct
+Date: Tue, 03 Nov 2026 17:24:00 +0000
+Message-ID: <T021.0@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=cedarlinetitle.example; dkim=pass
+ header.d=cedarlinetitle.example; dmarc=pass
+ header.from=cedarlinetitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Dana and Wes,
+
+We've opened escrow for 5714 Alder Ct. Your seller proceeds will be wired to =
+the Silver Hollow Bank account you gave us at intake. If anything about funds=
+ ever changes, call our main office on the number from your opening letter; w=
+e will never change wire details by email.
+
+Elena Holloway
+Escrow Officer, Cedarline Title & Escrow
+Main office (713) 555-0100
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Wes Fairbanks <wes@sablewoodrealty.example>
+To: dana.lindqvist@brightinbox.example, elena@cedarlinetitle.example
+Subject: RE: File opened: 5714 Alder Ct
+Date: Thu, 05 Nov 2026 14:51:28 +0000
+Message-ID: <T021.1@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=sablewoodrealty.example; dkim=pass
+ header.d=sablewoodrealty.example; dmarc=pass
+ header.from=sablewoodrealty.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Appreciate it. The buyers' lender says the appraisal came in on value.
+
+Wes Fairbanks | Sablewood Homes Realty
+Cell +1 972 555 0146
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Elena Holloway <elena@cedarlinetitle.example>
+To: dana.lindqvist@brightinbox.example, wes@sablewoodrealty.example
+Subject: Payoff received: 5714 Alder Ct
+Date: Fri, 06 Nov 2026 11:53:36 +0000
+Message-ID: <T021.2@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=cedarlinetitle.example; dkim=pass
+ header.d=cedarlinetitle.example; dmarc=pass
+ header.from=cedarlinetitle.example
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============1912448041124452432=="
+
+--===============1912448041124452432==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Bayfront Home Loans sent the payoff statement, attached for your records. Not=
+hing needed from you.
+
+Elena Holloway
+Escrow Officer, Cedarline Title & Escrow
+Main office (713) 555-0100
+
+--===============1912448041124452432==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="payoff-statement.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3Vy
+Y2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAov
+QmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEg
+L1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9u
+dCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9T
+dWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQ29udGVudHMg
+OCAwIFIgL01lZGlhQm94IFsgMCAwIDYxMiA3OTIgXSAvUGFyZW50IDcgMCBSIC9SZXNvdXJjZXMg
+PDwKL0ZvbnQgMSAwIFIgL1Byb2NTZXQgWyAvUERGIC9UZXh0IC9JbWFnZUIgL0ltYWdlQyAvSW1h
+Z2VJIF0KPj4gL1JvdGF0ZSAwIC9UcmFucyA8PAoKPj4gCiAgL1R5cGUgL1BhZ2UKPj4KZW5kb2Jq
+CjUgMCBvYmoKPDwKL1BhZ2VNb2RlIC9Vc2VOb25lIC9QYWdlcyA3IDAgUiAvVHlwZSAvQ2F0YWxv
+Zwo+PgplbmRvYmoKNiAwIG9iago8PAovQXV0aG9yIChhbm9ueW1vdXMpIC9DcmVhdGlvbkRhdGUg
+KEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvQ3JlYXRvciAoYW5vbnltb3VzKSAvS2V5d29yZHMg
+KCkgL01vZERhdGUgKEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvUHJvZHVjZXIgKFJlcG9ydExh
+YiBQREYgTGlicmFyeSAtIFwob3BlbnNvdXJjZVwpKSAKICAvU3ViamVjdCAodW5zcGVjaWZpZWQp
+IC9UaXRsZSAodW50aXRsZWQpIC9UcmFwcGVkIC9GYWxzZQo+PgplbmRvYmoKNyAwIG9iago8PAov
+Q291bnQgMSAvS2lkcyBbIDQgMCBSIF0gL1R5cGUgL1BhZ2VzCj4+CmVuZG9iago4IDAgb2JqCjw8
+Ci9GaWx0ZXIgWyAvQVNDSUk4NURlY29kZSAvRmxhdGVEZWNvZGUgXSAvTGVuZ3RoIDM0MAo+Pgpz
+dHJlYW0KR2F0bmA0X3FxaCYtaCZVXlokOHQ2PGQqS3IzYVljVkEvYiwrdC8tclhzNGFsWzFsU2Nu
+QHUvQUxRV2c9K21AOWxfZkwlNyJHKSY1cU84UEktI1E/VzY2VFBFRy9HRlEnUVEpKGwuSjZcJmkn
+JW81a1w8cExwdVFRYClbNEo0O0xfNSI4TjdLb2FkVDhEdXJJQjEtcTJSSFkjIm9wIjNIQypVWlkq
+Om1rTWUvMnVVJj9JIyFsWj5SbiVBJjlBJnI8MW9kalc4JnVwWSZhUkIvMlJYXSg3XGNZJy5za1hN
+OidqK2U/aF5DIjdCJD01MzczYS0vTSRPVUc4SVw1JVBLcWExdXA6Mi41KmoybWdQQkdyXSVjMUtB
+dHM1YXMjME0yRWMtMF1HKjNsWSpaVkpXUz5MWUI9R0JwVzg7Vk0rPXBpMSstWixbaSZZPGtpU09X
+YVB+PmVuZHN0cmVhbQplbmRvYmoKeHJlZgowIDkKMDAwMDAwMDAwMCA2NTUzNSBmIAowMDAwMDAw
+MDYxIDAwMDAwIG4gCjAwMDAwMDAxMDIgMDAwMDAgbiAKMDAwMDAwMDIwOSAwMDAwMCBuIAowMDAw
+MDAwMzIxIDAwMDAwIG4gCjAwMDAwMDA1MTQgMDAwMDAgbiAKMDAwMDAwMDU4MiAwMDAwMCBuIAow
+MDAwMDAwODQzIDAwMDAwIG4gCjAwMDAwMDA5MDIgMDAwMDAgbiAKdHJhaWxlcgo8PAovSUQgCls8
+NmJkOTA1ODIzMWIyZjc0MjBlZGU1MWEwZWNkZTkzZTc+PDZiZDkwNTgyMzFiMmY3NDIwZWRlNTFh
+MGVjZGU5M2U3Pl0KJSBSZXBvcnRMYWIgZ2VuZXJhdGVkIFBERiBkb2N1bWVudCAtLSBkaWdlc3Qg
+KG9wZW5zb3VyY2UpCgovSW5mbyA2IDAgUgovUm9vdCA1IDAgUgovU2l6ZSA5Cj4+CnN0YXJ0eHJl
+ZgoxMzMyCiUlRU9GCg==
+
+--===============1912448041124452432==--
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Dana Lindqvist <dana.lindqvist@brightinbox.example>
+To: elena@cedarlinetitle.example, wes@sablewoodrealty.example
+Subject: RE: File opened: 5714 Alder Ct
+Date: Sat, 07 Nov 2026 13:53:46 +0000
+Message-ID: <T021.3@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=brightinbox.example; dkim=pass header.d=brightinbox.example;
+ dmarc=pass header.from=brightinbox.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Got it, thank you. Let me know if you need anything else from me.
+
+Dana
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Dana Lindqvist <dana.lindqvist@brightinbox.example>
+To: elena@cedarlinetitle.example, wes@sablewoodrealty.example
+Subject: RE: Closing confirmed: 5714 Alder Ct
+Date: Sat, 07 Nov 2026 19:48:00 +0000
+Message-ID: <T021.4@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=brightinbox.example; dkim=pass header.d=brightinbox.example;
+ dmarc=pass header.from=brightinbox.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Just double-checking you have my details right: Silver Hollow Bank, routing 5=
+54898946, account 0086-1982-70. You can reach me on 1-346-555-0117.
+
+Dana
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Elena Holloway <elena@cedarlinetitle.example>
+To: dana.lindqvist@brightinbox.example, wes@sablewoodrealty.example
+Subject: RE: Closing confirmed: 5714 Alder Ct
+Date: Sat, 07 Nov 2026 22:12:00 +0000
+Message-ID: <T021.5@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=cedarlinetitle.example; dkim=pass
+ header.d=cedarlinetitle.example; dmarc=pass
+ header.from=cedarlinetitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Yes, that matches the file. Our office line is still 1-713-555-0100.
+
+Elena Holloway
+Escrow Officer, Cedarline Title & Escrow
+Main office (713) 555-0100
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Elena Holloway <elena@cedarlinetitle.example>
+To: dana.lindqvist@brightinbox.example, wes@sablewoodrealty.example
+Subject: Closing confirmed: 5714 Alder Ct
+Date: Sun, 08 Nov 2026 08:49:25 +0000
+Message-ID: <T021.6@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=cedarlinetitle.example; dkim=pass
+ header.d=cedarlinetitle.example; dmarc=pass
+ header.from=cedarlinetitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Everyone, closing is confirmed. Proceeds go out to the accounts on file after=
+ recording.
+
+Elena Holloway
+Escrow Officer, Cedarline Title & Escrow
+Main office (713) 555-0100
+

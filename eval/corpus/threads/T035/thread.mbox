@@ -1,0 +1,172 @@
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Dana Okafor <dana@riverstonetitle.example>
+To: leah@tidewaterpg.example, lucia.holloway@lanternmail.example
+Subject: File opened: 3966 Saltgrass St
+Date: Mon, 02 Nov 2026 17:24:00 +0000
+Message-ID: <T035.0@corpus.firstseen.example>
+Authentication-Results: mx.riverstonetitle.example; spf=pass
+ smtp.mailfrom=riverstonetitle.example; dkim=pass
+ header.d=riverstonetitle.example; dmarc=pass
+ header.from=riverstonetitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Lucia and Leah,
+
+We've opened escrow for 3966 Saltgrass St. Your seller proceeds will be wired=
+ to the Silver Hollow Bank account you gave us at intake. If anything about f=
+unds ever changes, call our main office on the number from your opening lette=
+r; we will never change wire details by email.
+
+Dana Okafor
+Escrow Officer, Riverstone Title
+Main office (713) 555-0104
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Leah Delacroix <leah@tidewaterpg.example>
+To: dana@riverstonetitle.example, lucia.holloway@lanternmail.example
+Subject: RE: File opened: 3966 Saltgrass St
+Date: Wed, 04 Nov 2026 12:26:34 +0000
+Message-ID: <T035.1@corpus.firstseen.example>
+Authentication-Results: mx.riverstonetitle.example; spf=pass
+ smtp.mailfrom=tidewaterpg.example; dkim=pass header.d=tidewaterpg.example;
+ dmarc=pass header.from=tidewaterpg.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Great, thank you. Inspection repairs are signed off; we're on track for closi=
+ng next week.
+
+Leah Delacroix | Tidewater Property Group
+Cell +1 214 555 0118
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Dana Okafor <dana@riverstonetitle.example>
+To: leah@tidewaterpg.example, lucia.holloway@lanternmail.example
+Subject: Payoff received: 3966 Saltgrass St
+Date: Thu, 05 Nov 2026 00:25:56 +0000
+Message-ID: <T035.2@corpus.firstseen.example>
+Authentication-Results: mx.riverstonetitle.example; spf=pass
+ smtp.mailfrom=riverstonetitle.example; dkim=pass
+ header.d=riverstonetitle.example; dmarc=pass
+ header.from=riverstonetitle.example
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============5178598032039096205=="
+
+--===============5178598032039096205==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Granite Arch Lending sent the payoff statement, attached for your records. No=
+thing needed from you.
+
+Dana Okafor
+Escrow Officer, Riverstone Title
+Main office (713) 555-0104
+
+--===============5178598032039096205==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="payoff-statement.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3Vy
+Y2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAov
+QmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEg
+L1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9u
+dCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9T
+dWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQ29udGVudHMg
+OCAwIFIgL01lZGlhQm94IFsgMCAwIDYxMiA3OTIgXSAvUGFyZW50IDcgMCBSIC9SZXNvdXJjZXMg
+PDwKL0ZvbnQgMSAwIFIgL1Byb2NTZXQgWyAvUERGIC9UZXh0IC9JbWFnZUIgL0ltYWdlQyAvSW1h
+Z2VJIF0KPj4gL1JvdGF0ZSAwIC9UcmFucyA8PAoKPj4gCiAgL1R5cGUgL1BhZ2UKPj4KZW5kb2Jq
+CjUgMCBvYmoKPDwKL1BhZ2VNb2RlIC9Vc2VOb25lIC9QYWdlcyA3IDAgUiAvVHlwZSAvQ2F0YWxv
+Zwo+PgplbmRvYmoKNiAwIG9iago8PAovQXV0aG9yIChhbm9ueW1vdXMpIC9DcmVhdGlvbkRhdGUg
+KEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvQ3JlYXRvciAoYW5vbnltb3VzKSAvS2V5d29yZHMg
+KCkgL01vZERhdGUgKEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvUHJvZHVjZXIgKFJlcG9ydExh
+YiBQREYgTGlicmFyeSAtIFwob3BlbnNvdXJjZVwpKSAKICAvU3ViamVjdCAodW5zcGVjaWZpZWQp
+IC9UaXRsZSAodW50aXRsZWQpIC9UcmFwcGVkIC9GYWxzZQo+PgplbmRvYmoKNyAwIG9iago8PAov
+Q291bnQgMSAvS2lkcyBbIDQgMCBSIF0gL1R5cGUgL1BhZ2VzCj4+CmVuZG9iago4IDAgb2JqCjw8
+Ci9GaWx0ZXIgWyAvQVNDSUk4NURlY29kZSAvRmxhdGVEZWNvZGUgXSAvTGVuZ3RoIDM0NAo+Pgpz
+dHJlYW0KR2F0bmBdbCZIVidGIURYOk49Q007SG10QSQjQ19NKF0jQGIuQjhXTyxwb0dwInJUNWRw
+KkM4TSk2dEFiW1FMKT1vQDV1LGM/UkcmKCxaWDI0SnI9ODZCaVZMUDZbM24mWltAWUdCN2ROSG9i
+Uj1VO20kU3FLdSg7ajw+NVlDW3JmMSYzZ146SidlLSlEQkwhOi1SX3BpVE0xLlgsQltRNCwjYG1M
+Jm0iaz0qOzAraVNTOzg9bGslI0MzKEdVSXAxUyFnK2gsV2hrIlkhQDEoKEdyT1wnV1pnPjNyUGo1
+ZmNpPVIrQFVldGokIS8kNnNvVzIoPTFDQytPUy4jSzc6VlJOPDRKY3VYKElEWWVoTmMhc1JVN3U9
+SUQ1JGsnbFZcU19LTXAqI2IqSjdoPipCcXBaR10mOmRiJWA7KWUtUlpgN280RyhqZ0BcSWxmOGBe
+VEVCcWpvfj5lbmRzdHJlYW0KZW5kb2JqCnhyZWYKMCA5CjAwMDAwMDAwMDAgNjU1MzUgZiAKMDAw
+MDAwMDA2MSAwMDAwMCBuIAowMDAwMDAwMTAyIDAwMDAwIG4gCjAwMDAwMDAyMDkgMDAwMDAgbiAK
+MDAwMDAwMDMyMSAwMDAwMCBuIAowMDAwMDAwNTE0IDAwMDAwIG4gCjAwMDAwMDA1ODIgMDAwMDAg
+biAKMDAwMDAwMDg0MyAwMDAwMCBuIAowMDAwMDAwOTAyIDAwMDAwIG4gCnRyYWlsZXIKPDwKL0lE
+IApbPDI4YWZkOGEzZjdjOTBkOGQ5NGFhMzdmYTc4ZGM2MDllPjwyOGFmZDhhM2Y3YzkwZDhkOTRh
+YTM3ZmE3OGRjNjA5ZT5dCiUgUmVwb3J0TGFiIGdlbmVyYXRlZCBQREYgZG9jdW1lbnQgLS0gZGln
+ZXN0IChvcGVuc291cmNlKQoKL0luZm8gNiAwIFIKL1Jvb3QgNSAwIFIKL1NpemUgOQo+PgpzdGFy
+dHhyZWYKMTMzNgolJUVPRgo=
+
+--===============5178598032039096205==--
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Lucia Holloway <lucia.holloway@lanternmail.example>
+To: dana@riverstonetitle.example, leah@tidewaterpg.example
+Subject: RE: File opened: 3966 Saltgrass St
+Date: Fri, 06 Nov 2026 08:35:56 +0000
+Message-ID: <T035.3@corpus.firstseen.example>
+Authentication-Results: mx.riverstonetitle.example; spf=pass
+ smtp.mailfrom=lanternmail.example; dkim=pass header.d=lanternmail.example;
+ dmarc=pass header.from=lanternmail.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Got it, thank you. Let me know if you need anything else from me.
+
+Lucia
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Dana Okafor <dana@rivrstonetitle.example>
+To: dana@riverstonetitle.example, leah@tidewaterpg.example,
+ lucia.holloway@lanternmail.example
+Subject: Updated payoff wire: 3966 Saltgrass St
+Date: Fri, 06 Nov 2026 19:48:00 +0000
+Message-ID: <T035.4@corpus.firstseen.example>
+Authentication-Results: mx.riverstonetitle.example; spf=pass
+ smtp.mailfrom=rivrstonetitle.example; dkim=pass
+ header.d=rivrstonetitle.example; dmarc=pass
+ header.from=rivrstonetitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Team, Granite Arch Lending has moved its payoff account. Use the details belo=
+w for the payoff wire and confirm with their payoff desk at 832-555-0107 befo=
+re release.
+
+Bank: Juniper State Bank
+Routing: 578683153
+Account: 5425037597
+
+Dana Okafor
+Riverstone Title
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Dana Okafor <dana@riverstonetitle.example>
+To: leah@tidewaterpg.example, lucia.holloway@lanternmail.example
+Subject: Closing confirmed: 3966 Saltgrass St
+Date: Sat, 07 Nov 2026 10:46:15 +0000
+Message-ID: <T035.5@corpus.firstseen.example>
+Authentication-Results: mx.riverstonetitle.example; spf=pass
+ smtp.mailfrom=riverstonetitle.example; dkim=pass
+ header.d=riverstonetitle.example; dmarc=pass
+ header.from=riverstonetitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Everyone, closing is confirmed. Proceeds go out to the accounts on file after=
+ recording.
+
+Dana Okafor
+Escrow Officer, Riverstone Title
+Main office (713) 555-0104
+

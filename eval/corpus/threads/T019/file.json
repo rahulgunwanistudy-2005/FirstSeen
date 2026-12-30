@@ -1,0 +1,71 @@
+{
+  "file_id": "T019",
+  "property_address": "5190 Saltgrass St",
+  "opened_at": "2026-11-13T15:00:00+00:00",
+  "officer": "wes@copperfieldescrow.example",
+  "internal_domains": [
+    "copperfieldescrow.example"
+  ],
+  "known_domains": [
+    "lanternmail.example",
+    "sablewoodrealty.example",
+    "granitearch.example"
+  ],
+  "anchors": [
+    {
+      "kind": "phone",
+      "value": "(713) 555-0199",
+      "party": "title_company",
+      "party_name": "Copperfield Escrow"
+    },
+    {
+      "kind": "phone",
+      "value": "(214) 555-0108",
+      "party": "seller",
+      "party_name": "Ines Lindqvist"
+    },
+    {
+      "kind": "account_number",
+      "value": "010827726761",
+      "party": "seller",
+      "party_name": "Ines Lindqvist"
+    },
+    {
+      "kind": "routing_number",
+      "value": "514005494",
+      "party": "seller",
+      "party_name": "Ines Lindqvist"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Ines Lindqvist",
+      "party": "seller",
+      "party_name": "Ines Lindqvist"
+    },
+    {
+      "kind": "phone",
+      "value": "(214) 555-0154",
+      "party": "lender",
+      "party_name": "Granite Arch Lending"
+    },
+    {
+      "kind": "account_number",
+      "value": "817411302699",
+      "party": "lender",
+      "party_name": "Granite Arch Lending"
+    },
+    {
+      "kind": "routing_number",
+      "value": "529235505",
+      "party": "lender",
+      "party_name": "Granite Arch Lending"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Granite Arch Lending",
+      "party": "lender",
+      "party_name": "Granite Arch Lending"
+    }
+  ],
+  "verifications": []
+}

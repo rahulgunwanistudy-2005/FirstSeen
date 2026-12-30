@@ -1,0 +1,205 @@
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Leah Ortiz <leah@bluestemtitle.example>
+To: dana.whitfield@meadowmail.example, june@northgateagents.example
+Subject: File opened: 7525 Harrow Pl
+Date: Fri, 20 Nov 2026 17:24:00 +0000
+Message-ID: <T049.0@corpus.firstseen.example>
+Authentication-Results: mx.bluestemtitle.example; spf=pass
+ smtp.mailfrom=bluestemtitle.example; dkim=pass
+ header.d=bluestemtitle.example; dmarc=pass header.from=bluestemtitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Dana and June,
+
+We've opened escrow for 7525 Harrow Pl. Your seller proceeds will be wired to=
+ the Silver Hollow Bank account you gave us at intake. If anything about fund=
+s ever changes, call our main office on the number from your opening letter; =
+we will never change wire details by email.
+
+Leah Ortiz
+Escrow Officer, Bluestem Title Group
+Main office (713) 555-0120
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: June Abernathy <june@northgateagents.example>
+To: dana.whitfield@meadowmail.example, leah@bluestemtitle.example
+Subject: RE: File opened: 7525 Harrow Pl
+Date: Sat, 21 Nov 2026 21:25:30 +0000
+Message-ID: <T049.1@corpus.firstseen.example>
+Authentication-Results: mx.bluestemtitle.example; spf=pass
+ smtp.mailfrom=northgateagents.example; dkim=pass
+ header.d=northgateagents.example; dmarc=pass
+ header.from=northgateagents.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Thanks Leah. Buyers are confirmed for the walkthrough on Monday and closing i=
+s set for the 18th at 10 am.
+
+June Abernathy | Northgate Realty
+Cell +1 832 555 0135
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Leah Ortiz <leah@bluestemtitle.example>
+To: dana.whitfield@meadowmail.example, june@northgateagents.example
+Subject: Payoff received: 7525 Harrow Pl
+Date: Mon, 23 Nov 2026 07:01:30 +0000
+Message-ID: <T049.2@corpus.firstseen.example>
+Authentication-Results: mx.bluestemtitle.example; spf=pass
+ smtp.mailfrom=bluestemtitle.example; dkim=pass
+ header.d=bluestemtitle.example; dmarc=pass header.from=bluestemtitle.example
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============1522272068666416792=="
+
+--===============1522272068666416792==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Bayfront Home Loans sent the payoff statement, attached for your records. Not=
+hing needed from you.
+
+Leah Ortiz
+Escrow Officer, Bluestem Title Group
+Main office (713) 555-0120
+
+--===============1522272068666416792==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="payoff-statement.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3Vy
+Y2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAov
+QmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEg
+L1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9u
+dCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9T
+dWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQ29udGVudHMg
+OCAwIFIgL01lZGlhQm94IFsgMCAwIDYxMiA3OTIgXSAvUGFyZW50IDcgMCBSIC9SZXNvdXJjZXMg
+PDwKL0ZvbnQgMSAwIFIgL1Byb2NTZXQgWyAvUERGIC9UZXh0IC9JbWFnZUIgL0ltYWdlQyAvSW1h
+Z2VJIF0KPj4gL1JvdGF0ZSAwIC9UcmFucyA8PAoKPj4gCiAgL1R5cGUgL1BhZ2UKPj4KZW5kb2Jq
+CjUgMCBvYmoKPDwKL1BhZ2VNb2RlIC9Vc2VOb25lIC9QYWdlcyA3IDAgUiAvVHlwZSAvQ2F0YWxv
+Zwo+PgplbmRvYmoKNiAwIG9iago8PAovQXV0aG9yIChhbm9ueW1vdXMpIC9DcmVhdGlvbkRhdGUg
+KEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvQ3JlYXRvciAoYW5vbnltb3VzKSAvS2V5d29yZHMg
+KCkgL01vZERhdGUgKEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvUHJvZHVjZXIgKFJlcG9ydExh
+YiBQREYgTGlicmFyeSAtIFwob3BlbnNvdXJjZVwpKSAKICAvU3ViamVjdCAodW5zcGVjaWZpZWQp
+IC9UaXRsZSAodW50aXRsZWQpIC9UcmFwcGVkIC9GYWxzZQo+PgplbmRvYmoKNyAwIG9iago8PAov
+Q291bnQgMSAvS2lkcyBbIDQgMCBSIF0gL1R5cGUgL1BhZ2VzCj4+CmVuZG9iago4IDAgb2JqCjw8
+Ci9GaWx0ZXIgWyAvQVNDSUk4NURlY29kZSAvRmxhdGVEZWNvZGUgXSAvTGVuZ3RoIDM0NAo+Pgpz
+dHJlYW0KR2F0bmA2IzIqLCheQW9GSiZRYk4jTVZwLzdfUyVfSD5tKHMpLlYjZEImZGoyOFAoL0VJ
+bTlqLW9bJkxNJnAhYVc6WXEvIV5gKmIkaGw2aThKYnQlTDpsJCM4XC1qRU9qQzBqaGwuJWRTJlkn
+P19LNHFPRlYhbFZ1SkpYSCtyJVdbNi51NWo3UmtvMGJLKnMpZFVDZXVAaEM0cDpQQzc7LUckKDU3
+VGVvWGhrRjRUKF9IQ3FWZihCPi9VQzpwUFhuZmVGNTlGRlAjZWkvc18za0U6N05TLFVqJkokLSYi
+MytiSSssIWdSNDU5J1ZKO3BvcyhRZzg8S2gjRFhRYHViNTgsYENhLjEoM1NeIkVRLk9fREtkZ2FF
+QGY3Klc0J3VyTHApIkIlZEhwL0k/KU5xZTVDW0JQOj4xWTdrJm88byEiUFhZLkElKk5MZlMsPSgw
+Q18nJztafj5lbmRzdHJlYW0KZW5kb2JqCnhyZWYKMCA5CjAwMDAwMDAwMDAgNjU1MzUgZiAKMDAw
+MDAwMDA2MSAwMDAwMCBuIAowMDAwMDAwMTAyIDAwMDAwIG4gCjAwMDAwMDAyMDkgMDAwMDAgbiAK
+MDAwMDAwMDMyMSAwMDAwMCBuIAowMDAwMDAwNTE0IDAwMDAwIG4gCjAwMDAwMDA1ODIgMDAwMDAg
+biAKMDAwMDAwMDg0MyAwMDAwMCBuIAowMDAwMDAwOTAyIDAwMDAwIG4gCnRyYWlsZXIKPDwKL0lE
+IApbPGU3ZmUyNTNlNDJiMzkwODVkZDFhZDhlNmIyNjJiOTQwPjxlN2ZlMjUzZTQyYjM5MDg1ZGQx
+YWQ4ZTZiMjYyYjk0MD5dCiUgUmVwb3J0TGFiIGdlbmVyYXRlZCBQREYgZG9jdW1lbnQgLS0gZGln
+ZXN0IChvcGVuc291cmNlKQoKL0luZm8gNiAwIFIKL1Jvb3QgNSAwIFIKL1NpemUgOQo+PgpzdGFy
+dHhyZWYKMTMzNgolJUVPRgo=
+
+--===============1522272068666416792==--
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Dana Whitfield <dana.whitfield@meadowmail.example>
+To: june@northgateagents.example, leah@bluestemtitle.example
+Subject: RE: File opened: 7525 Harrow Pl
+Date: Tue, 24 Nov 2026 08:12:20 +0000
+Message-ID: <T049.3@corpus.firstseen.example>
+Authentication-Results: mx.bluestemtitle.example; spf=pass
+ smtp.mailfrom=meadowmail.example; dkim=pass header.d=meadowmail.example;
+ dmarc=pass header.from=meadowmail.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Got it, thank you. Let me know if you need anything else from me.
+
+Dana
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Dana Whitfield <dana.whitfield@meadowmal.example>
+To: dana.whitfield@meadowmail.example, june@northgateagents.example,
+ leah@bluestemtitle.example
+Subject: RE: Closing confirmed: 7525 Harrow Pl
+Date: Tue, 24 Nov 2026 19:48:00 +0000
+Message-ID: <T049.4@corpus.firstseen.example>
+Authentication-Results: mx.bluestemtitle.example; spf=pass
+ smtp.mailfrom=meadowmal.example; dkim=pass header.d=meadowmal.example;
+ dmarc=pass header.from=meadowmal.example
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============1499804433380693786=="
+
+--===============1499804433380693786==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Use the attached for my proceeds, thanks.
+
+Dana
+
+--===============1499804433380693786==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="wire-instructions.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3Vy
+Y2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAov
+QmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEg
+L1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9u
+dCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9T
+dWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQ29udGVudHMg
+OCAwIFIgL01lZGlhQm94IFsgMCAwIDYxMiA3OTIgXSAvUGFyZW50IDcgMCBSIC9SZXNvdXJjZXMg
+PDwKL0ZvbnQgMSAwIFIgL1Byb2NTZXQgWyAvUERGIC9UZXh0IC9JbWFnZUIgL0ltYWdlQyAvSW1h
+Z2VJIF0KPj4gL1JvdGF0ZSAwIC9UcmFucyA8PAoKPj4gCiAgL1R5cGUgL1BhZ2UKPj4KZW5kb2Jq
+CjUgMCBvYmoKPDwKL1BhZ2VNb2RlIC9Vc2VOb25lIC9QYWdlcyA3IDAgUiAvVHlwZSAvQ2F0YWxv
+Zwo+PgplbmRvYmoKNiAwIG9iago8PAovQXV0aG9yIChhbm9ueW1vdXMpIC9DcmVhdGlvbkRhdGUg
+KEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvQ3JlYXRvciAoYW5vbnltb3VzKSAvS2V5d29yZHMg
+KCkgL01vZERhdGUgKEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvUHJvZHVjZXIgKFJlcG9ydExh
+YiBQREYgTGlicmFyeSAtIFwob3BlbnNvdXJjZVwpKSAKICAvU3ViamVjdCAodW5zcGVjaWZpZWQp
+IC9UaXRsZSAodW50aXRsZWQpIC9UcmFwcGVkIC9GYWxzZQo+PgplbmRvYmoKNyAwIG9iago8PAov
+Q291bnQgMSAvS2lkcyBbIDQgMCBSIF0gL1R5cGUgL1BhZ2VzCj4+CmVuZG9iago4IDAgb2JqCjw8
+Ci9GaWx0ZXIgWyAvQVNDSUk4NURlY29kZSAvRmxhdGVEZWNvZGUgXSAvTGVuZ3RoIDMzOQo+Pgpz
+dHJlYW0KR2F0JkhZdGkxaiYtaCgrOltzS3IjZktMKVZWUERvNmtGKzZgYDZbJ0ZoaiprUHQ9NlI0
+WCEqa0xHJHVGRFlUIlU6LSshMi9eZD9uIUhXaGg3ZmwiIyRCWSQ4TDNRITY3VThiQmsyYC1PZSRf
+VyIkPFEhVEBPQk0sRzFlMzJbYGxeJnFdTjJwMTtBUWdMVV1AJFFUKElsSSQvU1xZMDBeaSo1LDlT
+KyRMOUViVUNBbW9cUCIrPm4yWTFdUyNEJGxHPXFvclFjL2NCZElxQFZDbWZbJiZWKldHTk1ARkQ4
+KHNXYEVxOFouQHFKb05wWkxiL1NnPmtSZ2w4P2c9KjQocydYU1xIZ1JfPSxiWklqX2cmW15xSHFM
+M0VmSTFzLDNLNz0sMCRDbywicWM+I21dUi5APTMyKi0tSG9ITSJyPChOITFBdXI2My5EKE5wQFlw
+XX4+ZW5kc3RyZWFtCmVuZG9iagp4cmVmCjAgOQowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAw
+NjEgMDAwMDAgbiAKMDAwMDAwMDEwMiAwMDAwMCBuIAowMDAwMDAwMjA5IDAwMDAwIG4gCjAwMDAw
+MDAzMjEgMDAwMDAgbiAKMDAwMDAwMDUxNCAwMDAwMCBuIAowMDAwMDAwNTgyIDAwMDAwIG4gCjAw
+MDAwMDA4NDMgMDAwMDAgbiAKMDAwMDAwMDkwMiAwMDAwMCBuIAp0cmFpbGVyCjw8Ci9JRCAKWzw4
+NTAwM2Q3YWM1ODA0ZDdmY2Y4MTFiM2I2ODZlNmI2NT48ODUwMDNkN2FjNTgwNGQ3ZmNmODExYjNi
+Njg2ZTZiNjU+XQolIFJlcG9ydExhYiBnZW5lcmF0ZWQgUERGIGRvY3VtZW50IC0tIGRpZ2VzdCAo
+b3BlbnNvdXJjZSkKCi9JbmZvIDYgMCBSCi9Sb290IDUgMCBSCi9TaXplIDkKPj4Kc3RhcnR4cmVm
+CjEzMzEKJSVFT0YK
+
+--===============1499804433380693786==--
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Leah Ortiz <leah@bluestemtitle.example>
+To: dana.whitfield@meadowmail.example, june@northgateagents.example
+Subject: Closing confirmed: 7525 Harrow Pl
+Date: Wed, 25 Nov 2026 05:52:07 +0000
+Message-ID: <T049.5@corpus.firstseen.example>
+Authentication-Results: mx.bluestemtitle.example; spf=pass
+ smtp.mailfrom=bluestemtitle.example; dkim=pass
+ header.d=bluestemtitle.example; dmarc=pass header.from=bluestemtitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Everyone, closing is confirmed. Proceeds go out to the accounts on file after=
+ recording.
+
+Leah Ortiz
+Escrow Officer, Bluestem Title Group
+Main office (713) 555-0120
+

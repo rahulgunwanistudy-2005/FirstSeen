@@ -1,0 +1,167 @@
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Marcus Marchetti <marcus@cedarlinetitle.example>
+To: ada.lindqvist@pinecrestmail.example, rafael@tidewaterpg.example
+Subject: File opened: 4675 Ridgeback Trl
+Date: Mon, 09 Nov 2026 17:24:00 +0000
+Message-ID: <T064.0@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=cedarlinetitle.example; dkim=pass
+ header.d=cedarlinetitle.example; dmarc=pass
+ header.from=cedarlinetitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Ada and Rafael,
+
+We've opened escrow for 4675 Ridgeback Trl. Your seller proceeds will be wire=
+d to the Silver Hollow Bank account you gave us at intake. If anything about =
+funds ever changes, call our main office on the number from your opening lett=
+er; we will never change wire details by email.
+
+Marcus Marchetti
+Escrow Officer, Cedarline Title & Escrow
+Main office (713) 555-0114
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Rafael Castellanos <rafael@tidewaterpg.example>
+To: ada.lindqvist@pinecrestmail.example, marcus@cedarlinetitle.example
+Subject: RE: File opened: 4675 Ridgeback Trl
+Date: Wed, 11 Nov 2026 00:22:40 +0000
+Message-ID: <T064.1@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=tidewaterpg.example; dkim=pass header.d=tidewaterpg.example;
+ dmarc=pass header.from=tidewaterpg.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Great, thank you. Inspection repairs are signed off; we're on track for closi=
+ng next week.
+
+Rafael Castellanos | Tidewater Property Group
+Cell +1 713 555 0143
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Marcus Marchetti <marcus@cedarlinetitle.example>
+To: ada.lindqvist@pinecrestmail.example, rafael@tidewaterpg.example
+Subject: Payoff received: 4675 Ridgeback Trl
+Date: Thu, 12 Nov 2026 00:55:21 +0000
+Message-ID: <T064.2@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=cedarlinetitle.example; dkim=pass
+ header.d=cedarlinetitle.example; dmarc=pass
+ header.from=cedarlinetitle.example
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============3754739636383787810=="
+
+--===============3754739636383787810==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Bayfront Home Loans sent the payoff statement, attached for your records. Not=
+hing needed from you.
+
+Marcus Marchetti
+Escrow Officer, Cedarline Title & Escrow
+Main office (713) 555-0114
+
+--===============3754739636383787810==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="payoff-statement.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3Vy
+Y2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAov
+QmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEg
+L1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9u
+dCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9T
+dWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQ29udGVudHMg
+OCAwIFIgL01lZGlhQm94IFsgMCAwIDYxMiA3OTIgXSAvUGFyZW50IDcgMCBSIC9SZXNvdXJjZXMg
+PDwKL0ZvbnQgMSAwIFIgL1Byb2NTZXQgWyAvUERGIC9UZXh0IC9JbWFnZUIgL0ltYWdlQyAvSW1h
+Z2VJIF0KPj4gL1JvdGF0ZSAwIC9UcmFucyA8PAoKPj4gCiAgL1R5cGUgL1BhZ2UKPj4KZW5kb2Jq
+CjUgMCBvYmoKPDwKL1BhZ2VNb2RlIC9Vc2VOb25lIC9QYWdlcyA3IDAgUiAvVHlwZSAvQ2F0YWxv
+Zwo+PgplbmRvYmoKNiAwIG9iago8PAovQXV0aG9yIChhbm9ueW1vdXMpIC9DcmVhdGlvbkRhdGUg
+KEQ6MjAyNjEyMzAyMTA4NTcrMDUnMDAnKSAvQ3JlYXRvciAoYW5vbnltb3VzKSAvS2V5d29yZHMg
+KCkgL01vZERhdGUgKEQ6MjAyNjEyMzAyMTA4NTcrMDUnMDAnKSAvUHJvZHVjZXIgKFJlcG9ydExh
+YiBQREYgTGlicmFyeSAtIFwob3BlbnNvdXJjZVwpKSAKICAvU3ViamVjdCAodW5zcGVjaWZpZWQp
+IC9UaXRsZSAodW50aXRsZWQpIC9UcmFwcGVkIC9GYWxzZQo+PgplbmRvYmoKNyAwIG9iago8PAov
+Q291bnQgMSAvS2lkcyBbIDQgMCBSIF0gL1R5cGUgL1BhZ2VzCj4+CmVuZG9iago4IDAgb2JqCjw8
+Ci9GaWx0ZXIgWyAvQVNDSUk4NURlY29kZSAvRmxhdGVEZWNvZGUgXSAvTGVuZ3RoIDM1MAo+Pgpz
+dHJlYW0KR2F0bmA0KV1hKidGIURYXlooMkRWNywibm9AVF07RmVCOFFZLFkpcyomJXQhWVRxMStx
+IkxUcjw+aShiPE9QJEZpVWJHWyJRIis9cGY4RHMkLz89IktMLkw8bSNGQXJhTWhWWWUjUlAxLTow
+YXUmIy11NDI+cWhNJEc7OXJqQTVUWD1AJT0laCMnSWk1SWM1ZyowIWRvRktLQTI5X09IJ2c+VUck
+JERpbV0zOFkvPydbRS8iWkVAIT1HU29BQFhnYCRpV3VabExjVVMncVU3XFBmRSRpRFJPW2dlbnBz
+Py5qNlowVCxEdStRNDFTbisjPGlyYi01QWJwRW9xWV50Q0pNJV9nQjlnWDhhTE5gY2ZUZ20uT2hK
+TEV1TDUrO24pUVNNdSRgbyZKZClTTVdeYzRnbGgidWUiQl9IQmpJWEQ5PF9fWCpqOFg0aW8mQjQx
+cV4mdHBdNjg+WFBYfj5lbmRzdHJlYW0KZW5kb2JqCnhyZWYKMCA5CjAwMDAwMDAwMDAgNjU1MzUg
+ZiAKMDAwMDAwMDA2MSAwMDAwMCBuIAowMDAwMDAwMTAyIDAwMDAwIG4gCjAwMDAwMDAyMDkgMDAw
+MDAgbiAKMDAwMDAwMDMyMSAwMDAwMCBuIAowMDAwMDAwNTE0IDAwMDAwIG4gCjAwMDAwMDA1ODIg
+MDAwMDAgbiAKMDAwMDAwMDg0MyAwMDAwMCBuIAowMDAwMDAwOTAyIDAwMDAwIG4gCnRyYWlsZXIK
+PDwKL0lEIApbPDcyNjVjOTQ3Mjk5OGVhN2RhMGFiMTM3MzM0NGYzMjFmPjw3MjY1Yzk0NzI5OThl
+YTdkYTBhYjEzNzMzNDRmMzIxZj5dCiUgUmVwb3J0TGFiIGdlbmVyYXRlZCBQREYgZG9jdW1lbnQg
+LS0gZGlnZXN0IChvcGVuc291cmNlKQoKL0luZm8gNiAwIFIKL1Jvb3QgNSAwIFIKL1NpemUgOQo+
+PgpzdGFydHhyZWYKMTM0MgolJUVPRgo=
+
+--===============3754739636383787810==--
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Ada Lindqvist <ada.lindqvist@pinecrestmail.example>
+To: marcus@cedarlinetitle.example, rafael@tidewaterpg.example
+Subject: RE: File opened: 4675 Ridgeback Trl
+Date: Fri, 13 Nov 2026 09:24:24 +0000
+Message-ID: <T064.3@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=pinecrestmail.example; dkim=pass
+ header.d=pinecrestmail.example; dmarc=pass header.from=pinecrestmail.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Thanks Marcus, all good on my side. See you at signing.
+
+Ada
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Ada Lindqvist <ada.lindqvist@pinecrestrnail.example>
+To: ada.lindqvist@pinecrestmail.example, marcus@cedarlinetitle.example,
+ rafael@tidewaterpg.example
+Subject: RE: Closing confirmed: 4675 Ridgeback Trl
+Date: Fri, 13 Nov 2026 19:48:00 +0000
+Message-ID: <T064.4@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=pinecrestrnail.example; dkim=pass
+ header.d=pinecrestrnail.example; dmarc=pass
+ header.from=pinecrestrnail.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Can you call me before the proceeds go out? I have a question about where the=
+y're going.
+
+Ada Lindqvist
+Cell: +1 281 555 0164
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Marcus Marchetti <marcus@cedarlinetitle.example>
+To: ada.lindqvist@pinecrestmail.example, rafael@tidewaterpg.example
+Subject: Closing confirmed: 4675 Ridgeback Trl
+Date: Sat, 14 Nov 2026 06:01:26 +0000
+Message-ID: <T064.5@corpus.firstseen.example>
+Authentication-Results: mx.cedarlinetitle.example; spf=pass
+ smtp.mailfrom=cedarlinetitle.example; dkim=pass
+ header.d=cedarlinetitle.example; dmarc=pass
+ header.from=cedarlinetitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Everyone, closing is confirmed. Proceeds go out to the accounts on file after=
+ recording.
+
+Marcus Marchetti
+Escrow Officer, Cedarline Title & Escrow
+Main office (713) 555-0114
+

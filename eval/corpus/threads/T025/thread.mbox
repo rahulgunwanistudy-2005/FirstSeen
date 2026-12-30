@@ -1,0 +1,184 @@
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Grant Okafor <grant@larkhaventitle.example>
+To: ada@northgateagents.example, rafael.holloway@brightinbox.example
+Subject: File opened: 5644 Juniper Way
+Date: Sat, 07 Nov 2026 17:24:00 +0000
+Message-ID: <T025.0@corpus.firstseen.example>
+Authentication-Results: mx.larkhaventitle.example; spf=pass
+ smtp.mailfrom=larkhaventitle.example; dkim=pass
+ header.d=larkhaventitle.example; dmarc=pass
+ header.from=larkhaventitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Rafael and Ada,
+
+We've opened escrow for 5644 Juniper Way. Your seller proceeds will be wired =
+to the Coastal Union Bank account you gave us at intake. If anything about fu=
+nds ever changes, call our main office on the number from your opening letter=
+; we will never change wire details by email.
+
+Grant Okafor
+Escrow Officer, Larkhaven Title Co.
+Main office (713) 555-0100
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Ada Ortiz <ada@northgateagents.example>
+To: grant@larkhaventitle.example, rafael.holloway@brightinbox.example
+Subject: RE: File opened: 5644 Juniper Way
+Date: Mon, 09 Nov 2026 07:07:52 +0000
+Message-ID: <T025.1@corpus.firstseen.example>
+Authentication-Results: mx.larkhaventitle.example; spf=pass
+ smtp.mailfrom=northgateagents.example; dkim=pass
+ header.d=northgateagents.example; dmarc=pass
+ header.from=northgateagents.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Appreciate it. The buyers' lender says the appraisal came in on value.
+
+Ada Ortiz | Northgate Realty
+Cell +1 346 555 0199
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Grant Okafor <grant@larkhaventitle.example>
+To: ada@northgateagents.example, rafael.holloway@brightinbox.example
+Subject: Payoff received: 5644 Juniper Way
+Date: Tue, 10 Nov 2026 10:15:55 +0000
+Message-ID: <T025.2@corpus.firstseen.example>
+Authentication-Results: mx.larkhaventitle.example; spf=pass
+ smtp.mailfrom=larkhaventitle.example; dkim=pass
+ header.d=larkhaventitle.example; dmarc=pass
+ header.from=larkhaventitle.example
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============8646607070923599162=="
+
+--===============8646607070923599162==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Granite Arch Lending sent the payoff statement, attached for your records. No=
+thing needed from you.
+
+Grant Okafor
+Escrow Officer, Larkhaven Title Co.
+Main office (713) 555-0100
+
+--===============8646607070923599162==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="payoff-statement.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3Vy
+Y2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAov
+QmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEg
+L1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9u
+dCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9T
+dWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQ29udGVudHMg
+OCAwIFIgL01lZGlhQm94IFsgMCAwIDYxMiA3OTIgXSAvUGFyZW50IDcgMCBSIC9SZXNvdXJjZXMg
+PDwKL0ZvbnQgMSAwIFIgL1Byb2NTZXQgWyAvUERGIC9UZXh0IC9JbWFnZUIgL0ltYWdlQyAvSW1h
+Z2VJIF0KPj4gL1JvdGF0ZSAwIC9UcmFucyA8PAoKPj4gCiAgL1R5cGUgL1BhZ2UKPj4KZW5kb2Jq
+CjUgMCBvYmoKPDwKL1BhZ2VNb2RlIC9Vc2VOb25lIC9QYWdlcyA3IDAgUiAvVHlwZSAvQ2F0YWxv
+Zwo+PgplbmRvYmoKNiAwIG9iago8PAovQXV0aG9yIChhbm9ueW1vdXMpIC9DcmVhdGlvbkRhdGUg
+KEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvQ3JlYXRvciAoYW5vbnltb3VzKSAvS2V5d29yZHMg
+KCkgL01vZERhdGUgKEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvUHJvZHVjZXIgKFJlcG9ydExh
+YiBQREYgTGlicmFyeSAtIFwob3BlbnNvdXJjZVwpKSAKICAvU3ViamVjdCAodW5zcGVjaWZpZWQp
+IC9UaXRsZSAodW50aXRsZWQpIC9UcmFwcGVkIC9GYWxzZQo+PgplbmRvYmoKNyAwIG9iago8PAov
+Q291bnQgMSAvS2lkcyBbIDQgMCBSIF0gL1R5cGUgL1BhZ2VzCj4+CmVuZG9iago4IDAgb2JqCjw8
+Ci9GaWx0ZXIgWyAvQVNDSUk4NURlY29kZSAvRmxhdGVEZWNvZGUgXSAvTGVuZ3RoIDMzNQo+Pgpz
+dHJlYW0KR2F0bmBda1lHPSdGIURYOk49Q01kKzIpQGBWKFgyPnEicUo2a0JdLjwoQ2lWQFE9Xj5u
+Q3EjYTZIRzgtJjBxRFElXEdCSiYxJGUtblo/I2c6akImSSNfZCJZZkU2YjBUaUFBJzpUc0s2TS0v
+Mk4nO3VdPCYsSCQtPEVMY05iMUgyWS9ZSVFkbWBzMlAla1x1ZVYnRT8mREorP1dCPFJqOCMxRCpm
+MyZJYzdTclBHQkVCPCJFTj1TQWQvZjtLIW1xZikxZERMJ2haXVgkRkRcME1YTjMuX21pdGdBSTlm
+Sl4uQkdTVVVgbiIyZmlEcD0vYSo7LDxpT185QSxPVSdoVCg5RFxhVysqOytqJT1gSDVHTjlwP044
+alFJMT9rUTslVicuM0xjcTluVCJpQ0VIYT82QjpIJ1ZJWzo9a1BSTGUvQGh1PnFaanAuWDd1fj5l
+bmRzdHJlYW0KZW5kb2JqCnhyZWYKMCA5CjAwMDAwMDAwMDAgNjU1MzUgZiAKMDAwMDAwMDA2MSAw
+MDAwMCBuIAowMDAwMDAwMTAyIDAwMDAwIG4gCjAwMDAwMDAyMDkgMDAwMDAgbiAKMDAwMDAwMDMy
+MSAwMDAwMCBuIAowMDAwMDAwNTE0IDAwMDAwIG4gCjAwMDAwMDA1ODIgMDAwMDAgbiAKMDAwMDAw
+MDg0MyAwMDAwMCBuIAowMDAwMDAwOTAyIDAwMDAwIG4gCnRyYWlsZXIKPDwKL0lEIApbPGMwYWMy
+NTE4OGUzNmVlNGVlNjBkNjQ5ZjU1NTg2NDhhPjxjMGFjMjUxODhlMzZlZTRlZTYwZDY0OWY1NTU4
+NjQ4YT5dCiUgUmVwb3J0TGFiIGdlbmVyYXRlZCBQREYgZG9jdW1lbnQgLS0gZGlnZXN0IChvcGVu
+c291cmNlKQoKL0luZm8gNiAwIFIKL1Jvb3QgNSAwIFIKL1NpemUgOQo+PgpzdGFydHhyZWYKMTMy
+NwolJUVPRgo=
+
+--===============8646607070923599162==--
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Rafael Holloway <rafael.holloway@brightinbox.example>
+To: ada@northgateagents.example, grant@larkhaventitle.example
+Subject: RE: File opened: 5644 Juniper Way
+Date: Wed, 11 Nov 2026 10:37:54 +0000
+Message-ID: <T025.3@corpus.firstseen.example>
+Authentication-Results: mx.larkhaventitle.example; spf=pass
+ smtp.mailfrom=brightinbox.example; dkim=pass header.d=brightinbox.example;
+ dmarc=pass header.from=brightinbox.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Thanks Grant, all good on my side. See you at signing.
+
+Rafael
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Grant Okafor <grant@larkhaventitle.example>
+To: ada@northgateagents.example, rafael.holloway@brightinbox.example
+Subject: New direct line: 5644 Juniper Way
+Date: Wed, 11 Nov 2026 19:48:00 +0000
+Message-ID: <T025.4@corpus.firstseen.example>
+Authentication-Results: mx.larkhaventitle.example; spf=pass
+ smtp.mailfrom=larkhaventitle.example; dkim=pass
+ header.d=larkhaventitle.example; dmarc=pass
+ header.from=larkhaventitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Heads up, I've moved desks. My new direct line is (469) 555-0107. For anythin=
+g about wires, still call the main office.
+
+Grant Okafor
+Escrow Officer, Larkhaven Title Co.
+Main office (713) 555-0100
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Rafael Holloway <rafael.holloway@brightinbox.example>
+To: ada@northgateagents.example, grant@larkhaventitle.example
+Subject: RE: New direct line: 5644 Juniper Way
+Date: Thu, 12 Nov 2026 00:36:00 +0000
+Message-ID: <T025.5@corpus.firstseen.example>
+Authentication-Results: mx.larkhaventitle.example; spf=pass
+ smtp.mailfrom=brightinbox.example; dkim=pass header.d=brightinbox.example;
+ dmarc=pass header.from=brightinbox.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Noted, I'll use 469.555.0107 for scheduling questions.
+
+Rafael
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Grant Okafor <grant@larkhaventitle.example>
+To: ada@northgateagents.example, rafael.holloway@brightinbox.example
+Subject: Closing confirmed: 5644 Juniper Way
+Date: Thu, 12 Nov 2026 05:26:47 +0000
+Message-ID: <T025.6@corpus.firstseen.example>
+Authentication-Results: mx.larkhaventitle.example; spf=pass
+ smtp.mailfrom=larkhaventitle.example; dkim=pass
+ header.d=larkhaventitle.example; dmarc=pass
+ header.from=larkhaventitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Everyone, closing is confirmed. Proceeds go out to the accounts on file after=
+ recording.
+
+Grant Okafor
+Escrow Officer, Larkhaven Title Co.
+Main office (713) 555-0100
+

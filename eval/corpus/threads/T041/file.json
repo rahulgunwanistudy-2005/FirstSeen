@@ -1,0 +1,71 @@
+{
+  "file_id": "T041",
+  "property_address": "9125 Willow Bend Dr",
+  "opened_at": "2026-11-03T15:00:00+00:00",
+  "officer": "wes@harborlinetitle.example",
+  "internal_domains": [
+    "harborlinetitle.example"
+  ],
+  "known_domains": [
+    "pinecrestmail.example",
+    "northgateagents.example",
+    "granitearch.example"
+  ],
+  "anchors": [
+    {
+      "kind": "phone",
+      "value": "(713) 555-0107",
+      "party": "title_company",
+      "party_name": "Harborline Title"
+    },
+    {
+      "kind": "phone",
+      "value": "(469) 555-0174",
+      "party": "seller",
+      "party_name": "Lucia Marchetti"
+    },
+    {
+      "kind": "account_number",
+      "value": "5809234318",
+      "party": "seller",
+      "party_name": "Lucia Marchetti"
+    },
+    {
+      "kind": "routing_number",
+      "value": "564280065",
+      "party": "seller",
+      "party_name": "Lucia Marchetti"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Lucia Marchetti",
+      "party": "seller",
+      "party_name": "Lucia Marchetti"
+    },
+    {
+      "kind": "phone",
+      "value": "(713) 555-0130",
+      "party": "lender",
+      "party_name": "Granite Arch Lending"
+    },
+    {
+      "kind": "account_number",
+      "value": "86657953",
+      "party": "lender",
+      "party_name": "Granite Arch Lending"
+    },
+    {
+      "kind": "routing_number",
+      "value": "585272065",
+      "party": "lender",
+      "party_name": "Granite Arch Lending"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Granite Arch Lending",
+      "party": "lender",
+      "party_name": "Granite Arch Lending"
+    }
+  ],
+  "verifications": []
+}

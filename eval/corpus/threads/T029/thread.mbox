@@ -1,0 +1,169 @@
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Elena Marchetti <elena@copperfieldescrow.example>
+To: grant.ortiz@meadowmail.example, marcus@tidewaterpg.example
+Subject: File opened: 4339 Ridgeback Trl
+Date: Thu, 12 Nov 2026 17:24:00 +0000
+Message-ID: <T029.0@corpus.firstseen.example>
+Authentication-Results: mx.copperfieldescrow.example; spf=pass
+ smtp.mailfrom=copperfieldescrow.example; dkim=pass
+ header.d=copperfieldescrow.example; dmarc=pass
+ header.from=copperfieldescrow.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Grant and Marcus,
+
+We've opened escrow for 4339 Ridgeback Trl. Your seller proceeds will be wire=
+d to the First Meridian Savings Bank account you gave us at intake. If anythi=
+ng about funds ever changes, call our main office on the number from your ope=
+ning letter; we will never change wire details by email.
+
+Elena Marchetti
+Escrow Officer, Copperfield Escrow
+Main office (713) 555-0172
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Marcus Castellanos <marcus@tidewaterpg.example>
+To: elena@copperfieldescrow.example, grant.ortiz@meadowmail.example
+Subject: RE: File opened: 4339 Ridgeback Trl
+Date: Sat, 14 Nov 2026 07:23:26 +0000
+Message-ID: <T029.1@corpus.firstseen.example>
+Authentication-Results: mx.copperfieldescrow.example; spf=pass
+ smtp.mailfrom=tidewaterpg.example; dkim=pass header.d=tidewaterpg.example;
+ dmarc=pass header.from=tidewaterpg.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Appreciate it. The buyers' lender says the appraisal came in on value.
+
+Marcus Castellanos | Tidewater Property Group
+Cell +1 972 555 0128
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Elena Marchetti <elena@copperfieldescrow.example>
+To: grant.ortiz@meadowmail.example, marcus@tidewaterpg.example
+Subject: Payoff received: 4339 Ridgeback Trl
+Date: Sun, 15 Nov 2026 03:17:58 +0000
+Message-ID: <T029.2@corpus.firstseen.example>
+Authentication-Results: mx.copperfieldescrow.example; spf=pass
+ smtp.mailfrom=copperfieldescrow.example; dkim=pass
+ header.d=copperfieldescrow.example; dmarc=pass
+ header.from=copperfieldescrow.example
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============1517891234258472244=="
+
+--===============1517891234258472244==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Bayfront Home Loans sent the payoff statement, attached for your records. Not=
+hing needed from you.
+
+Elena Marchetti
+Escrow Officer, Copperfield Escrow
+Main office (713) 555-0172
+
+--===============1517891234258472244==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="payoff-statement.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3Vy
+Y2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAov
+QmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEg
+L1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9u
+dCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9T
+dWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQ29udGVudHMg
+OCAwIFIgL01lZGlhQm94IFsgMCAwIDYxMiA3OTIgXSAvUGFyZW50IDcgMCBSIC9SZXNvdXJjZXMg
+PDwKL0ZvbnQgMSAwIFIgL1Byb2NTZXQgWyAvUERGIC9UZXh0IC9JbWFnZUIgL0ltYWdlQyAvSW1h
+Z2VJIF0KPj4gL1JvdGF0ZSAwIC9UcmFucyA8PAoKPj4gCiAgL1R5cGUgL1BhZ2UKPj4KZW5kb2Jq
+CjUgMCBvYmoKPDwKL1BhZ2VNb2RlIC9Vc2VOb25lIC9QYWdlcyA3IDAgUiAvVHlwZSAvQ2F0YWxv
+Zwo+PgplbmRvYmoKNiAwIG9iago8PAovQXV0aG9yIChhbm9ueW1vdXMpIC9DcmVhdGlvbkRhdGUg
+KEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvQ3JlYXRvciAoYW5vbnltb3VzKSAvS2V5d29yZHMg
+KCkgL01vZERhdGUgKEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvUHJvZHVjZXIgKFJlcG9ydExh
+YiBQREYgTGlicmFyeSAtIFwob3BlbnNvdXJjZVwpKSAKICAvU3ViamVjdCAodW5zcGVjaWZpZWQp
+IC9UaXRsZSAodW50aXRsZWQpIC9UcmFwcGVkIC9GYWxzZQo+PgplbmRvYmoKNyAwIG9iago8PAov
+Q291bnQgMSAvS2lkcyBbIDQgMCBSIF0gL1R5cGUgL1BhZ2VzCj4+CmVuZG9iago4IDAgb2JqCjw8
+Ci9GaWx0ZXIgWyAvQVNDSUk4NURlY29kZSAvRmxhdGVEZWNvZGUgXSAvTGVuZ3RoIDM0Nwo+Pgpz
+dHJlYW0KR2F0bmA6TVlTOiheQkpWNUsuXFsjTVZwLylTSVJKQHMhMyYiKFRcTldqMChaVWgnI1Jc
+IkQsKUhLYD0nJm9yNC1eSEIuPkpOIlEoXjFAW18hcXVqIVRiJyhQRSMxZEBPYy4xPFZcZU9XNnB1
+LiwqXmtxSkNcbVIhJ1xKNEBqQTVUWD1AJT0kaCMnSSk1PCs7NFIjZlR0a3Q5VjNSSSJeKVspN04x
+KCJQaz5uK2dRMDo+cjk3LmRRcDZKYV5YKENUPiklYW1vRj9eWk06Qih0Jil0LlFFWE1aLiR0NUEp
+akBgNlouPT5EdStRNDFTbistUGA8J0s1QWJwRW9xWV50Q0hDKTJJMC9QTjAtbEpbWlQ2JSdQMSRX
+bWgyazxTbUklSGJRdVxmMWM4Z2BiNWY2TW5aOFpvYzhmYWFOWGpTaTxGcjxlbF0pbEwvZWclblFB
+bjE/NVFuLDkhfj5lbmRzdHJlYW0KZW5kb2JqCnhyZWYKMCA5CjAwMDAwMDAwMDAgNjU1MzUgZiAK
+MDAwMDAwMDA2MSAwMDAwMCBuIAowMDAwMDAwMTAyIDAwMDAwIG4gCjAwMDAwMDAyMDkgMDAwMDAg
+biAKMDAwMDAwMDMyMSAwMDAwMCBuIAowMDAwMDAwNTE0IDAwMDAwIG4gCjAwMDAwMDA1ODIgMDAw
+MDAgbiAKMDAwMDAwMDg0MyAwMDAwMCBuIAowMDAwMDAwOTAyIDAwMDAwIG4gCnRyYWlsZXIKPDwK
+L0lEIApbPDU3NGNmOTYyZWY0NDEwODkwZjY1YzMwNDYxYmJlMmJlPjw1NzRjZjk2MmVmNDQxMDg5
+MGY2NWMzMDQ2MWJiZTJiZT5dCiUgUmVwb3J0TGFiIGdlbmVyYXRlZCBQREYgZG9jdW1lbnQgLS0g
+ZGlnZXN0IChvcGVuc291cmNlKQoKL0luZm8gNiAwIFIKL1Jvb3QgNSAwIFIKL1NpemUgOQo+Pgpz
+dGFydHhyZWYKMTMzOQolJUVPRgo=
+
+--===============1517891234258472244==--
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Grant Ortiz <grant.ortiz@meadowmail.example>
+To: elena@copperfieldescrow.example, marcus@tidewaterpg.example
+Subject: RE: File opened: 4339 Ridgeback Trl
+Date: Mon, 16 Nov 2026 07:59:35 +0000
+Message-ID: <T029.3@corpus.firstseen.example>
+Authentication-Results: mx.copperfieldescrow.example; spf=pass
+ smtp.mailfrom=meadowmail.example; dkim=pass header.d=meadowmail.example;
+ dmarc=pass header.from=meadowmail.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Thanks. I'll bring my ID to the signing on the 18th.
+
+Grant
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Grant Ortiz <grant.ortiz@mea-dowmail.example>
+To: elena@copperfieldescrow.example, grant.ortiz@meadowmail.example,
+ marcus@tidewaterpg.example
+Subject: RE: Closing confirmed: 4339 Ridgeback Trl
+Date: Mon, 16 Nov 2026 19:48:00 +0000
+Message-ID: <T029.4@corpus.firstseen.example>
+Authentication-Results: mx.copperfieldescrow.example; spf=pass
+ smtp.mailfrom=mea-dowmail.example; dkim=pass header.d=mea-dowmail.example;
+ dmarc=pass header.from=mea-dowmail.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Elena, quick change on my end: I moved my accounts to First Meridian Savin=
+gs Bank last week, so please send my proceeds there instead. Routing number 5=
+00915378, account number 7784-9820-4158.
+
+If you need to confirm, my cell is (281) 555-0124; my old number is no longer=
+ active.
+
+Thanks,
+Grant
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Elena Marchetti <elena@copperfieldescrow.example>
+To: grant.ortiz@meadowmail.example, marcus@tidewaterpg.example
+Subject: Closing confirmed: 4339 Ridgeback Trl
+Date: Tue, 17 Nov 2026 14:16:55 +0000
+Message-ID: <T029.5@corpus.firstseen.example>
+Authentication-Results: mx.copperfieldescrow.example; spf=pass
+ smtp.mailfrom=copperfieldescrow.example; dkim=pass
+ header.d=copperfieldescrow.example; dmarc=pass
+ header.from=copperfieldescrow.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Everyone, closing is confirmed. Proceeds go out to the accounts on file after=
+ recording.
+
+Elena Marchetti
+Escrow Officer, Copperfield Escrow
+Main office (713) 555-0172
+

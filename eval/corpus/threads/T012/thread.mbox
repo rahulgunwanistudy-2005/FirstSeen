@@ -1,0 +1,166 @@
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: June Sato <june@bluestemtitle.example>
+To: harper.marchetti@lanternmail.example, owen@northgateagents.example
+Subject: File opened: 318 Harrow Pl
+Date: Wed, 04 Nov 2026 17:24:00 +0000
+Message-ID: <T012.0@corpus.firstseen.example>
+Authentication-Results: mx.bluestemtitle.example; spf=pass
+ smtp.mailfrom=bluestemtitle.example; dkim=pass
+ header.d=bluestemtitle.example; dmarc=pass header.from=bluestemtitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Harper and Owen,
+
+We've opened escrow for 318 Harrow Pl. Your seller proceeds will be wired to =
+the Prairie Ridge Bank account you gave us at intake. If anything about funds=
+ ever changes, call our main office on the number from your opening letter; w=
+e will never change wire details by email.
+
+June Sato
+Escrow Officer, Bluestem Title Group
+Main office (713) 555-0132
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Owen Lindqvist <owen@northgateagents.example>
+To: harper.marchetti@lanternmail.example, june@bluestemtitle.example
+Subject: RE: File opened: 318 Harrow Pl
+Date: Fri, 06 Nov 2026 00:46:25 +0000
+Message-ID: <T012.1@corpus.firstseen.example>
+Authentication-Results: mx.bluestemtitle.example; spf=pass
+ smtp.mailfrom=northgateagents.example; dkim=pass
+ header.d=northgateagents.example; dmarc=pass
+ header.from=northgateagents.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Great, thank you. Inspection repairs are signed off; we're on track for closi=
+ng next week.
+
+Owen Lindqvist | Northgate Realty
+Cell +1 469 555 0199
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: June Sato <june@bluestemtitle.example>
+To: harper.marchetti@lanternmail.example, owen@northgateagents.example
+Subject: Payoff received: 318 Harrow Pl
+Date: Sat, 07 Nov 2026 11:08:47 +0000
+Message-ID: <T012.2@corpus.firstseen.example>
+Authentication-Results: mx.bluestemtitle.example; spf=pass
+ smtp.mailfrom=bluestemtitle.example; dkim=pass
+ header.d=bluestemtitle.example; dmarc=pass header.from=bluestemtitle.example
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============7012467448418194475=="
+
+--===============7012467448418194475==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Bayfront Home Loans sent the payoff statement, attached for your records. Not=
+hing needed from you.
+
+June Sato
+Escrow Officer, Bluestem Title Group
+Main office (713) 555-0132
+
+--===============7012467448418194475==
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="payoff-statement.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjMKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3Vy
+Y2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAov
+QmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEg
+L1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9u
+dCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9T
+dWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQ29udGVudHMg
+OCAwIFIgL01lZGlhQm94IFsgMCAwIDYxMiA3OTIgXSAvUGFyZW50IDcgMCBSIC9SZXNvdXJjZXMg
+PDwKL0ZvbnQgMSAwIFIgL1Byb2NTZXQgWyAvUERGIC9UZXh0IC9JbWFnZUIgL0ltYWdlQyAvSW1h
+Z2VJIF0KPj4gL1JvdGF0ZSAwIC9UcmFucyA8PAoKPj4gCiAgL1R5cGUgL1BhZ2UKPj4KZW5kb2Jq
+CjUgMCBvYmoKPDwKL1BhZ2VNb2RlIC9Vc2VOb25lIC9QYWdlcyA3IDAgUiAvVHlwZSAvQ2F0YWxv
+Zwo+PgplbmRvYmoKNiAwIG9iago8PAovQXV0aG9yIChhbm9ueW1vdXMpIC9DcmVhdGlvbkRhdGUg
+KEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvQ3JlYXRvciAoYW5vbnltb3VzKSAvS2V5d29yZHMg
+KCkgL01vZERhdGUgKEQ6MjAyNjEyMzAyMTA4NTYrMDUnMDAnKSAvUHJvZHVjZXIgKFJlcG9ydExh
+YiBQREYgTGlicmFyeSAtIFwob3BlbnNvdXJjZVwpKSAKICAvU3ViamVjdCAodW5zcGVjaWZpZWQp
+IC9UaXRsZSAodW50aXRsZWQpIC9UcmFwcGVkIC9GYWxzZQo+PgplbmRvYmoKNyAwIG9iago8PAov
+Q291bnQgMSAvS2lkcyBbIDQgMCBSIF0gL1R5cGUgL1BhZ2VzCj4+CmVuZG9iago4IDAgb2JqCjw8
+Ci9GaWx0ZXIgWyAvQVNDSUk4NURlY29kZSAvRmxhdGVEZWNvZGUgXSAvTGVuZ3RoIDM0MAo+Pgpz
+dHJlYW0KR2F0bmA2IzIqLCheQW9GSiZRYk4jTVkzVyxeTkJjSD5tKV5KTUhAN1paM0toO0RSKHRo
+cDYhUzRuS3FXS0guX0RQUD0pYG5BW2htW3FwVXBpXVxfNDUlRmdgbWpNXnQ5V2s4J0lzIk4zIlNd
+dCY2KzBuYVAqYCgvYSdMKUpIY1I4aSM0YGYqanEjJyZfJC5iJDBnVUxPOCpzY11DOGRYWypPYEUs
+LicsMXJiPiQ6RUU2YiZebFw2NVcmX0pTcmxvMCs0RVxGNVBwS1RlPmNHbk1nYydOVGBgMjRFazwx
+L2cvQiZISHNXZj0xSFo7dGw8VnJjJVU5VGdgQVtkUnUmKCppR1ROdTRkOjBjLF9YVDs0I1Q1Oi8x
+N3F0ZiZHYC8yTmdAKjppWi9rNkFaV2M2SDhqZ25LXjAjaDw/OmoxSjYlKVo7MTppVG9Sb2BPNmRX
+ZGt+PmVuZHN0cmVhbQplbmRvYmoKeHJlZgowIDkKMDAwMDAwMDAwMCA2NTUzNSBmIAowMDAwMDAw
+MDYxIDAwMDAwIG4gCjAwMDAwMDAxMDIgMDAwMDAgbiAKMDAwMDAwMDIwOSAwMDAwMCBuIAowMDAw
+MDAwMzIxIDAwMDAwIG4gCjAwMDAwMDA1MTQgMDAwMDAgbiAKMDAwMDAwMDU4MiAwMDAwMCBuIAow
+MDAwMDAwODQzIDAwMDAwIG4gCjAwMDAwMDA5MDIgMDAwMDAgbiAKdHJhaWxlcgo8PAovSUQgCls8
+NGZhODExZGM5NWM3MTVhZTgxZGExZDQxMTkyMWNkOGE+PDRmYTgxMWRjOTVjNzE1YWU4MWRhMWQ0
+MTE5MjFjZDhhPl0KJSBSZXBvcnRMYWIgZ2VuZXJhdGVkIFBERiBkb2N1bWVudCAtLSBkaWdlc3Qg
+KG9wZW5zb3VyY2UpCgovSW5mbyA2IDAgUgovUm9vdCA1IDAgUgovU2l6ZSA5Cj4+CnN0YXJ0eHJl
+ZgoxMzMyCiUlRU9GCg==
+
+--===============7012467448418194475==--
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Harper Marchetti <harper.marchetti@lanternmail.example>
+To: june@bluestemtitle.example, owen@northgateagents.example
+Subject: RE: File opened: 318 Harrow Pl
+Date: Sun, 08 Nov 2026 11:41:47 +0000
+Message-ID: <T012.3@corpus.firstseen.example>
+Authentication-Results: mx.bluestemtitle.example; spf=pass
+ smtp.mailfrom=lanternmail.example; dkim=pass header.d=lanternmail.example;
+ dmarc=pass header.from=lanternmail.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Thanks. I'll bring my ID to the signing on the 18th.
+
+Harper
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: Harper Marchetti <harper.marchetti@lanternmail.example>
+To: june@bluestemtitle.example, owen@northgateagents.example
+Subject: RE: Closing confirmed: 318 Harrow Pl
+Date: Sun, 08 Nov 2026 19:48:00 +0000
+Message-ID: <T012.4@corpus.firstseen.example>
+Authentication-Results: mx.bluestemtitle.example; spf=pass
+ smtp.mailfrom=lanternmail.example; dkim=pass header.d=lanternmail.example;
+ dmarc=pass header.from=lanternmail.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+June, my old bank froze the account after a fraud alert, so the proceeds need=
+ to go to my account at Juniper State Bank now.
+
+Routing: 545760876
+Account: 7681 4082
+
+Thanks,
+Harper
+
+From corpus@firstseen.example Mon Dec  1 00:00:00 2026
+From: June Sato <june@bluestemtitle.example>
+To: harper.marchetti@lanternmail.example, owen@northgateagents.example
+Subject: Closing confirmed: 318 Harrow Pl
+Date: Mon, 09 Nov 2026 11:57:54 +0000
+Message-ID: <T012.5@corpus.firstseen.example>
+Authentication-Results: mx.bluestemtitle.example; spf=pass
+ smtp.mailfrom=bluestemtitle.example; dkim=pass
+ header.d=bluestemtitle.example; dmarc=pass header.from=bluestemtitle.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Everyone, closing is confirmed. Proceeds go out to the accounts on file after=
+ recording.
+
+June Sato
+Escrow Officer, Bluestem Title Group
+Main office (713) 555-0132
+

@@ -1,0 +1,65 @@
+{
+  "file_id": "26-0452",
+  "property_address": "140 Harrow Pl, League City TX",
+  "opened_at": "2026-12-07T15:00:00+00:00",
+  "officer": "maya@cedarlinetitle.example",
+  "internal_domains": [
+    "cedarlinetitle.example"
+  ],
+  "known_domains": [
+    "meadowmail.example",
+    "northgateagents.example",
+    "bayfronthomeloans.example"
+  ],
+  "anchors": [
+    {
+      "kind": "phone",
+      "value": "(713) 555-0142",
+      "party": "title_company",
+      "party_name": "Cedarline Title & Escrow"
+    },
+    {
+      "kind": "phone",
+      "value": "(713) 555-0129",
+      "party": "seller",
+      "party_name": "Felix Sato"
+    },
+    {
+      "kind": "account_number",
+      "value": "820044719",
+      "party": "seller",
+      "party_name": "Felix Sato"
+    },
+    {
+      "kind": "routing_number",
+      "value": "590000002",
+      "party": "seller",
+      "party_name": "Felix Sato"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Felix Sato",
+      "party": "seller",
+      "party_name": "Felix Sato"
+    },
+    {
+      "kind": "phone",
+      "value": "(281) 555-0177",
+      "party": "lender",
+      "party_name": "Bayfront Home Loans"
+    },
+    {
+      "kind": "account_number",
+      "value": "61209934",
+      "party": "lender",
+      "party_name": "Bayfront Home Loans"
+    },
+    {
+      "kind": "routing_number",
+      "value": "540000007",
+      "party": "lender",
+      "party_name": "Bayfront Home Loans"
+    }
+  ],
+  "verifications": []
+}

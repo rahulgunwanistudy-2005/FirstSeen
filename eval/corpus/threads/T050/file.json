@@ -1,0 +1,71 @@
+{
+  "file_id": "T050",
+  "property_address": "9181 Kingfisher Rd",
+  "opened_at": "2026-11-17T15:00:00+00:00",
+  "officer": "tobias@bluestemtitle.example",
+  "internal_domains": [
+    "bluestemtitle.example"
+  ],
+  "known_domains": [
+    "meadowmail.example",
+    "sablewoodrealty.example",
+    "granitearch.example"
+  ],
+  "anchors": [
+    {
+      "kind": "phone",
+      "value": "(713) 555-0154",
+      "party": "title_company",
+      "party_name": "Bluestem Title Group"
+    },
+    {
+      "kind": "phone",
+      "value": "(346) 555-0182",
+      "party": "seller",
+      "party_name": "Leah Lindqvist"
+    },
+    {
+      "kind": "account_number",
+      "value": "2584141875",
+      "party": "seller",
+      "party_name": "Leah Lindqvist"
+    },
+    {
+      "kind": "routing_number",
+      "value": "520089530",
+      "party": "seller",
+      "party_name": "Leah Lindqvist"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Leah Lindqvist",
+      "party": "seller",
+      "party_name": "Leah Lindqvist"
+    },
+    {
+      "kind": "phone",
+      "value": "(972) 555-0108",
+      "party": "lender",
+      "party_name": "Granite Arch Lending"
+    },
+    {
+      "kind": "account_number",
+      "value": "57360911",
+      "party": "lender",
+      "party_name": "Granite Arch Lending"
+    },
+    {
+      "kind": "routing_number",
+      "value": "590771904",
+      "party": "lender",
+      "party_name": "Granite Arch Lending"
+    },
+    {
+      "kind": "beneficiary_name",
+      "value": "Granite Arch Lending",
+      "party": "lender",
+      "party_name": "Granite Arch Lending"
+    }
+  ],
+  "verifications": []
+}

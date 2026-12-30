@@ -39,7 +39,10 @@ def test_gt_quoted_lines_are_separated() -> None:
 def test_auth_results_failures() -> None:
     auth = parse_auth_results(["mx; spf=softfail smtp.mailfrom=x; dkim=fail; dmarc=fail"])
     assert (auth.spf, auth.dkim, auth.dmarc) == (
-        AuthVerdict.SOFTFAIL, AuthVerdict.FAIL, AuthVerdict.FAIL)
+        AuthVerdict.SOFTFAIL,
+        AuthVerdict.FAIL,
+        AuthVerdict.FAIL,
+    )
 
 
 def test_html_only_body() -> None:
@@ -63,13 +66,17 @@ def test_mbox_and_idempotent_order() -> None:
 
 
 def test_pasted_thread_splits_on_header_blocks() -> None:
-    text = ("From: Grant <grant@pinecrestmail.example>\nSent: Mon, 07 Dec 2026 10:00:00 +0000\n"
-            "Subject: RE: wire\n\nNew cell 832-555-0199\n\n"
-            "From: Maya <maya@cedarlinetitle.example>\nSent: Sun, 06 Dec 2026 10:00:00 +0000\n"
-            "Subject: wire\n\nCall 713-555-0142\n")
+    text = (
+        "From: Grant <grant@pinecrestmail.example>\nSent: Mon, 07 Dec 2026 10:00:00 +0000\n"
+        "Subject: RE: wire\n\nNew cell 832-555-0199\n\n"
+        "From: Maya <maya@cedarlinetitle.example>\nSent: Sun, 06 Dec 2026 10:00:00 +0000\n"
+        "Subject: wire\n\nCall 713-555-0142\n"
+    )
     messages = thread_order(parse_pasted(text))
     assert [m.sender_address for m in messages] == [
-        "maya@cedarlinetitle.example", "grant@pinecrestmail.example"]
+        "maya@cedarlinetitle.example",
+        "grant@pinecrestmail.example",
+    ]
 
 
 def test_lookalike_domains() -> None:
@@ -81,12 +88,20 @@ def test_lookalike_domains() -> None:
 
 
 def test_inspect_thread_signals() -> None:
-    spoof = message("Use the attached.", sender="Maya <maya@cedar1inetitle.example>",
-                    auth="mx; spf=fail; dkim=none; dmarc=fail",
-                    reply_to="maya.ortiz@freemail.example")
+    spoof = message(
+        "Use the attached.",
+        sender="Maya <maya@cedar1inetitle.example>",
+        auth="mx; spf=fail; dkim=none; dmarc=fail",
+        reply_to="maya.ortiz@freemail.example",
+    )
     signals = {f.signal for f in inspect_thread(closing_file(), [spoof])}
-    assert {Signal.LOOKALIKE_DOMAIN, Signal.SPF_FAIL, Signal.DMARC_FAIL,
-            Signal.REPLY_TO_MISMATCH, Signal.NEW_SENDING_DOMAIN} <= signals
+    assert {
+        Signal.LOOKALIKE_DOMAIN,
+        Signal.SPF_FAIL,
+        Signal.DMARC_FAIL,
+        Signal.REPLY_TO_MISMATCH,
+        Signal.NEW_SENDING_DOMAIN,
+    } <= signals
 
 
 def test_hijack_from_genuine_account_has_no_header_signal() -> None:
