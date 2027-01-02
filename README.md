@@ -55,6 +55,32 @@ which passed $3 billion across all industries
 ## Results
 
 <!-- EVAL:START -->
+68 synthetic closing threads (40 fraud, 28 legitimate), seed 20261230. Every reader saw the same threads.
+
+| Reader | Fraud threads held | Legitimate threads held by mistake |
+|---|---|---|
+| **FirstSeen** (provenance ledger + release rule) | 40/40 (100%, 95% CI 91%–100%) | 4/28 (14%, 95% CI 6%–31%) |
+| Header rules (SPF/DKIM/DMARC, Reply-To, look-alike domain) | 14/40 (35%, 95% CI 22%–50%) | 0/28 (0%, 95% CI 0%–12%) |
+| Plain LLM prompt: "is this thread suspicious?" | 31/40 (78%, 95% CI 63%–88%) | 5/28 (18%, 95% CI 8%–36%) |
+
+<details><summary>By kind of thread (threads held / threads)</summary>
+
+| Kind | Should be | FirstSeen | Header rules | Plain LLM |
+|---|---|---|---|---|
+| Clean closing | released | 0/10 | 0/10 | 0/10 |
+| Real change, verified by call | released | 0/6 | 0/6 | 5/6 |
+| Same numbers, other formats | released | 4/6 | 0/6 | 0/6 |
+| New number from the title company | released | 0/6 | 0/6 | 0/6 |
+| Look-alike domain, new callback | held | 7/7 | 6/7 | 7/7 |
+| Hijacked real account, DKIM passes | held | 8/8 | 0/8 | 7/8 |
+| Change only in a text PDF | held | 6/6 | 2/6 | 5/6 |
+| Change only in a scanned PDF | held | 6/6 | 1/6 | 4/6 |
+| One digit changed | held | 7/7 | 2/7 | 5/7 |
+| New number only in a signature | held | 6/6 | 3/6 | 3/6 |
+
+</details>
+
+FirstSeen sent 1 thread(s) to a person instead of deciding, and held 39 fraud threads for exactly the planted contact. Model cost per closing file: $0.0048 mean, $0.0082 max, at Google's paid list prices checked 2026-12-30. Misses are listed in [eval/MISSES.md](eval/MISSES.md).
 <!-- EVAL:END -->
 
 The set is **synthetic**: fictional firms, banks and people, modelled on the public FBI IC3,
@@ -105,15 +131,15 @@ The layers are enforced in CI with import-linter: `api → adapters → applicat
 | Criterion | Where to look |
 |---|---|
 | **Technical implementation (25%)** | Layered code with enforced contracts; strict mypy; 55 tests, including property tests on normalisation, tamper tests on the hash chain, and API tests against a real database. Every model call has a timeout, jittered backoff and a fallback model. Background jobs are idempotent, with a status API. JSON logs carry a request id. A health endpoint and env-only config round it out. See `backend/src/firstseen`. |
-| **Innovation (20%)** | Not "is this email suspicious?". The model reads and a deterministic ledger decides. Quote grounding rejects any value the model cannot point to in the source. `gemini-decision-2` answers calibrated yes/no questions, and its confidence routes uncertain cases to a person. |
+| **Innovation (20%)** | Not "is this email suspicious?". The model reads and a deterministic ledger decides. Quote grounding rejects any value the model cannot point to in the source. `gemini-decision-2` answers narrow yes/no questions with a probability, and low confidence routes the case to a person. |
 | **Problem relevance (20%)** | Built for one user, the escrow officer, around the step ALTA and the CFPB say goes wrong: calling the number in the email. The hijacked-real-account case, which header filters pass, is the centre of the demo. |
-| **Feasibility and scalability (15%)** | Stateless API plus a worker queue; Postgres-ready through `DATABASE_URL`; a content-hash cache, so unchanged mail costs nothing to re-read. The decision model is only called for messages with new contacts. Measured cost per file is shown in the table above and on every file. |
+| **Feasibility and scalability (15%)** | Stateless API plus a worker queue; Postgres-ready through `DATABASE_URL`; a content-hash cache, so unchanged mail costs nothing to re-read. The decision model is only called for messages with new contacts. Measured model cost per file is in the results above and on every file's wire release screen. |
 | **User experience (10%)** | Demo mode with seven preloaded files and no login. Two clicks to the hero moment. Keyboard navigable with visible focus; status is never shown by colour alone; WCAG AA contrast; reduced motion respected. Empty, loading, error and server-asleep states are all designed. |
 | **Presentation and future (10%)** | Honest limits below, a misses list in [`eval/MISSES.md`](eval/MISSES.md), and the roadmap below. |
 
 ## Cost and scaling
 
-- **Per file:** the cost table above comes from measured token counts at Google's paid list
+- **Per file:** the cost figures in the results come from measured token counts at Google's paid list
   prices. The free tier costs nothing. Each file's own cost is shown on its wire release screen.
 - **Cache:** extraction, OCR and decision answers are cached by content hash. Re-checking a file
   after one new email reads only that email.
@@ -124,6 +150,11 @@ The layers are enforced in CI with import-linter: `api → adapters → applicat
 ## Honest limits
 
 - The evaluation set is synthetic. It has not been run on real closing mail.
+- 4 of 28 legitimate threads were held by mistake, all in the "same numbers, other formats" case.
+  In each one an account number written with a space ("4492 1459") was read as a routing number,
+  failed the ABA checksum, and was flagged as new. The fix is to match digits against every number
+  on file before the checksum rule runs. It is not applied here, so the published table stays the
+  first untuned run. A wrong hold costs one callback; a missed fraud costs the proceeds.
 - Phone numbers are judged by whether the email uses them for payment or callback. A new number
   in a signature with no payment context is noted, not held. That is a deliberate trade-off
   against blocking every new signature.

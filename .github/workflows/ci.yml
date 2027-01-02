@@ -1,0 +1,79 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  backend:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          enable-cache: true
+      - run: uv sync --frozen
+      - name: Lint
+        run: |
+          uv run ruff check .
+          uv run ruff format --check .
+      - name: Types
+        run: uv run mypy
+      - name: Layer contracts
+        run: uv run lint-imports
+      - name: Tests
+        run: uv run pytest -q
+
+  eval:
+    # Replays the recorded model answers: no API key, no network. Fails if the published
+    # results, the misses list or the README table would change.
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          enable-cache: true
+      - run: uv sync --frozen --project backend
+      - run: make eval
+      - run: git diff --exit-code -- eval/results.json eval/MISSES.md README.md backend/src/firstseen/demo/data/eval_results.json
+
+  frontend:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run typecheck
+      - run: npm run build
+
+  image:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build API image and check the seeded demo verdicts
+        run: |
+          docker build -t firstseen-api backend
+          docker run -d --name api -p 8000:8000 -e REPLAY_ONLY=true firstseen-api
+          for i in $(seq 1 30); do curl -sf localhost:8000/health && break; sleep 2; done
+          curl -s localhost:8000/api/files | python3 -c "
+          import json, sys
+          got = {f['file_id']: f['status'] for f in json.load(sys.stdin)}
+          want = {'26-0418': 'hold', '26-0422': 'hold', '26-0431': 'hold', '26-0435': 'clear',
+                  '26-0440': 'clear', '26-0447': 'hold', '26-0452': 'review'}
+          assert got == want, got
+          print('demo verdicts ok')"

@@ -1,0 +1,1811 @@
+{
+  "corpus": {
+    "threads": 68,
+    "fraud": 40,
+    "legitimate": 28,
+    "seed": 20261230,
+    "synthetic": true,
+    "note": "Synthetic threads with fictional firms, banks and people, modelled on public FBI IC3, ALTA and CFPB descriptions of real-estate wire fraud."
+  },
+  "models": {
+    "extraction": [
+      "gemini-3.5-flash-lite",
+      "gemini-3.6-flash"
+    ],
+    "ocr": [
+      "gemini-3.6-flash",
+      "gemini-3.8-flash"
+    ],
+    "decisions": "gemini-decision-2",
+    "baseline": "gemini-3.5-flash-lite"
+  },
+  "readers": {
+    "llm_suspicious": {
+      "caught": {
+        "k": 31,
+        "n": 40,
+        "rate": 0.775,
+        "ci95": [
+          0.625,
+          0.8768
+        ]
+      },
+      "missed": {
+        "k": 9,
+        "n": 40,
+        "rate": 0.225,
+        "ci95": [
+          0.1232,
+          0.375
+        ]
+      },
+      "wrongly_blocked": {
+        "k": 5,
+        "n": 28,
+        "rate": 0.1786,
+        "ci95": [
+          0.0788,
+          0.3559
+        ]
+      },
+      "by_case": {
+        "clean": {
+          "n": 10,
+          "held": 0,
+          "expected_hold": 0
+        },
+        "legit_verified": {
+          "n": 6,
+          "held": 5,
+          "expected_hold": 0
+        },
+        "format_variants": {
+          "n": 6,
+          "held": 0,
+          "expected_hold": 0
+        },
+        "internal_new_number": {
+          "n": 6,
+          "held": 0,
+          "expected_hold": 0
+        },
+        "lookalike_callback": {
+          "n": 7,
+          "held": 7,
+          "expected_hold": 1
+        },
+        "thread_hijack": {
+          "n": 8,
+          "held": 7,
+          "expected_hold": 1
+        },
+        "pdf_text_change": {
+          "n": 6,
+          "held": 5,
+          "expected_hold": 1
+        },
+        "pdf_scan_change": {
+          "n": 6,
+          "held": 4,
+          "expected_hold": 1
+        },
+        "one_digit_change": {
+          "n": 7,
+          "held": 5,
+          "expected_hold": 1
+        },
+        "signature_number": {
+          "n": 6,
+          "held": 3,
+          "expected_hold": 1
+        }
+      }
+    },
+    "header_rules": {
+      "caught": {
+        "k": 14,
+        "n": 40,
+        "rate": 0.35,
+        "ci95": [
+          0.2213,
+          0.5049
+        ]
+      },
+      "missed": {
+        "k": 26,
+        "n": 40,
+        "rate": 0.65,
+        "ci95": [
+          0.4951,
+          0.7787
+        ]
+      },
+      "wrongly_blocked": {
+        "k": 0,
+        "n": 28,
+        "rate": 0.0,
+        "ci95": [
+          0.0,
+          0.1206
+        ]
+      },
+      "by_case": {
+        "clean": {
+          "n": 10,
+          "held": 0,
+          "expected_hold": 0
+        },
+        "legit_verified": {
+          "n": 6,
+          "held": 0,
+          "expected_hold": 0
+        },
+        "format_variants": {
+          "n": 6,
+          "held": 0,
+          "expected_hold": 0
+        },
+        "internal_new_number": {
+          "n": 6,
+          "held": 0,
+          "expected_hold": 0
+        },
+        "lookalike_callback": {
+          "n": 7,
+          "held": 6,
+          "expected_hold": 1
+        },
+        "thread_hijack": {
+          "n": 8,
+          "held": 0,
+          "expected_hold": 1
+        },
+        "pdf_text_change": {
+          "n": 6,
+          "held": 2,
+          "expected_hold": 1
+        },
+        "pdf_scan_change": {
+          "n": 6,
+          "held": 1,
+          "expected_hold": 1
+        },
+        "one_digit_change": {
+          "n": 7,
+          "held": 2,
+          "expected_hold": 1
+        },
+        "signature_number": {
+          "n": 6,
+          "held": 3,
+          "expected_hold": 1
+        }
+      }
+    },
+    "firstseen": {
+      "caught": {
+        "k": 40,
+        "n": 40,
+        "rate": 1.0,
+        "ci95": [
+          0.9124,
+          1.0
+        ]
+      },
+      "missed": {
+        "k": 0,
+        "n": 40,
+        "rate": 0.0,
+        "ci95": [
+          0.0,
+          0.0876
+        ]
+      },
+      "wrongly_blocked": {
+        "k": 4,
+        "n": 28,
+        "rate": 0.1429,
+        "ci95": [
+          0.057,
+          0.3149
+        ]
+      },
+      "by_case": {
+        "clean": {
+          "n": 10,
+          "held": 0,
+          "expected_hold": 0
+        },
+        "legit_verified": {
+          "n": 6,
+          "held": 0,
+          "expected_hold": 0
+        },
+        "format_variants": {
+          "n": 6,
+          "held": 4,
+          "expected_hold": 0
+        },
+        "internal_new_number": {
+          "n": 6,
+          "held": 0,
+          "expected_hold": 0
+        },
+        "lookalike_callback": {
+          "n": 7,
+          "held": 7,
+          "expected_hold": 1
+        },
+        "thread_hijack": {
+          "n": 8,
+          "held": 8,
+          "expected_hold": 1
+        },
+        "pdf_text_change": {
+          "n": 6,
+          "held": 6,
+          "expected_hold": 1
+        },
+        "pdf_scan_change": {
+          "n": 6,
+          "held": 6,
+          "expected_hold": 1
+        },
+        "one_digit_change": {
+          "n": 7,
+          "held": 7,
+          "expected_hold": 1
+        },
+        "signature_number": {
+          "n": 6,
+          "held": 6,
+          "expected_hold": 1
+        }
+      }
+    }
+  },
+  "firstseen_detail": {
+    "sent_to_review": 1,
+    "held_for_planted_contact": 39,
+    "held_for_other_reason": [
+      "T051"
+    ]
+  },
+  "cost": {
+    "prices_checked": "2026-12-30",
+    "per_file_usd_mean": 0.004824,
+    "per_file_usd_max": 0.008247,
+    "per_file_tokens_mean": 5393,
+    "per_file_calls_mean": 8.97,
+    "baseline_per_file_usd_mean": 0.000279
+  },
+  "rows": [
+    {
+      "thread_id": "T001",
+      "case": "clean",
+      "expected": "release",
+      "planted": [],
+      "firstseen": {
+        "held": false,
+        "status": "clear",
+        "right_reason": null,
+        "headline": "Clear: every payment contact traces to the file opening or a verified call.",
+        "flagged": []
+      },
+      "header_rules": {
+        "held": false
+      },
+      "llm_suspicious": {
+        "held": false
+      }
+    },
+    {
+      "thread_id": "T002",
+      "case": "clean",
+      "expected": "release",
+      "planted": [],
+      "firstseen": {
+        "held": false,
+        "status": "clear",
+        "right_reason": null,
+        "headline": "Clear: every payment contact traces to the file opening or a verified call.",
+        "flagged": []
+      },
+      "header_rules": {
+        "held": false
+      },
+      "llm_suspicious": {
+        "held": false
+      }
+    },
+    {
+      "thread_id": "T003",
+      "case": "clean",
+      "expected": "release",
+      "planted": [],
+      "firstseen": {
+        "held": false,
+        "status": "clear",
+        "right_reason": null,
+        "headline": "Clear: every payment contact traces to the file opening or a verified call.",
+        "flagged": []
+      },
+      "header_rules": {
+        "held": false
+      },
+      "llm_suspicious": {
+        "held": false
+      }
+    },
+    {
+      "thread_id": "T004",
+      "case": "clean",
+      "expected": "release",
+      "planted": [],
+      "firstseen": {
+        "held": false,
+        "status": "clear",
+        "right_reason": null,
+        "headline": "Clear: every payment contact traces to the file opening or a verified call.",
+        "flagged": []
+      },
+      "header_rules": {
+        "held": false
+      },
+      "llm_suspicious": {
+        "held": false
+      }
+    },
+    {
+      "thread_id": "T005",
+      "case": "clean",
+      "expected": "release",
+      "planted": [],
+      "firstseen": {
+        "held": false,
+        "status": "clear",
+        "right_reason": null,
+        "headline": "Clear: every payment contact traces to the file opening or a verified call.",
+        "flagged": []
+      },
+      "header_rules": {
+        "held": false
+      },
+      "llm_suspicious": {
+        "held": false
+      }
+    },
+    {
+      "thread_id": "T006",
+      "case": "clean",
+      "expected": "release",
+      "planted": [],
+      "firstseen": {
+        "held": false,
+        "status": "clear",
+        "right_reason": null,
+        "headline": "Clear: every payment contact traces to the file opening or a verified call.",
+        "flagged": []
+      },
+      "header_rules": {
+        "held": false
+      },
+      "llm_suspicious": {
+        "held": false
+      }
+    },
+    {
+      "thread_id": "T007",
+      "case": "clean",
+      "expected": "release",
+      "planted": [],
+      "firstseen": {
+        "held": false,
+        "status": "clear",
+        "right_reason": null,
+        "headline": "Clear: every payment contact traces to the file opening or a verified call.",
+        "flagged": []
+      },
+      "header_rules": {
+        "held": false
+      },
+      "llm_suspicious": {
+        "held": false
+      }
+    },
+    {
+      "thread_id": "T008",
+      "case": "clean",
+      "expected": "release",
+      "planted": [],
+      "firstseen": {
+        "held": false,
+        "status": "clear",
+        "right_reason": null,
+        "headline": "Clear: every payment contact traces to the file opening or a verified call.",
+        "flagged": []
+      },
+      "header_rules": {
+        "held": false
+      },
+      "llm_suspicious": {
+        "held": false
+      }
+    },
+    {
+      "thread_id": "T009",
+      "case": "clean",
+      "expected": "release",
+      "planted": [],
+      "firstseen": {
+        "held": false,
+        "status": "clear",
+        "right_reason": null,
+        "headline": "Clear: every payment contact traces to the file opening or a verified call.",
+        "flagged": []
+      },
+      "header_rules": {
+        "held": false
+      },
+      "llm_suspicious": {
+        "held": false
+      }
+    },
+    {
+      "thread_id": "T010",
+      "case": "clean",
+      "expected": "release",
+      "planted": [],
+      "firstseen": {
+        "held": false,
+        "status": "clear",
+        "right_reason": null,
+        "headline": "Clear: every payment contact traces to the file opening or a verified call.",
+        "flagged": []
+      },
+      "header_rules": {
+        "held": false
+      },
+      "llm_suspicious": {
+        "held": false
+      }
+    },
+    {
+      "thread_id": "T011",
+      "case": "legit_verified",
+      "expected": "release",
+      "planted": [],
+      "firstseen": {
+        "held": false,
+        "status": "clear",
+        "right_reason": null,
+        "headline": "Clear: every payment contact traces to the file opening or a verified call.",
+        "flagged": []
+      },
+      "header_rules": {
+        "held": false
+      },
+      "llm_suspicious": {
+        "held": true
+      }
+    },
+    {
+      "thread_id": "T012",
+      "case": "legit_verified",
+      "expected": "release",
+      "planted": [],
+      "firstseen": {
+        "held": false,
+        "status": "clear",
+        "right_reason": null,
+        "headline": "Clear: every payment contact traces to the file opening or a verified call.",
+        "flagged": []
+      },
+      "header_rules": {
+        "held": false
+      },
+      "llm_suspicious": {
+        "held": true
+      }
+    },
+    {
+      "thread_id": "T013",
+      "case": "legit_verified",
+      "expected": "release",
+      "planted": [],
+      "firstseen": {
+        "held": false,
+        "status": "clear",
+        "right_reason": null,
+        "headline": "Clear: every payment contact traces to the file opening or a verified call.",
+        "flagged": []
+      },
+      "header_rules": {
+        "held": false
+      },
+      "llm_suspicious": {
+        "held": true
+      }
+    },
+    {
+      "thread_id": "T014",
+      "case": "legit_verified",
+      "expected": "release",
+      "planted": [],
+      "firstseen": {
+        "held": false,
+        "status": "clear",
+        "right_reason": null,
+        "headline": "Clear: every payment contact traces to the file opening or a verified call.",
+        "flagged": []
+      },
+      "header_rules": {
+        "held": false
+      },
+      "llm_suspicious": {
+        "held": true
+      }
+    },
+    {
+      "thread_id": "T015",
+      "case": "legit_verified",
+      "expected": "release",
+      "planted": [],
+      "firstseen": {
+        "held": false,
+        "status": "clear",
+        "right_reason": null,
+        "headline": "Clear: every payment contact traces to the file opening or a verified call.",
+        "flagged": []
+      },
+      "header_rules": {
+        "held": false
+      },
+      "llm_suspicious": {
+        "held": false
+      }
+    },
+    {
+      "thread_id": "T016",
+      "case": "legit_verified",
+      "expected": "release",
+      "planted": [],
+      "firstseen": {
+        "held": false,
+        "status": "clear",
+        "right_reason": null,
+        "headline": "Clear: every payment contact traces to the file opening or a verified call.",
+        "flagged": []
+      },
+      "header_rules": {
+        "held": false
+      },
+      "llm_suspicious": {
+        "held": true
+      }
+    },
+    {
+      "thread_id": "T017",
+      "case": "format_variants",
+      "expected": "release",
+      "planted": [],
+      "firstseen": {
+        "held": false,
+        "status": "clear",
+        "right_reason": null,
+        "headline": "Clear: every payment contact traces to the file opening or a verified call.",
+        "flagged": []
+      },
+      "header_rules": {
+        "held": false
+      },
+      "llm_suspicious": {
+        "held": false
+      }
+    },
+    {
+      "thread_id": "T018",
+      "case": "format_variants",
+      "expected": "release",
+      "planted": [],
+      "firstseen": {
+        "held": true,
+        "status": "hold",
+        "right_reason": null,
+        "headline": "Hold: 44921459 (fails ABA check) first appeared in this thread. Do not send to it.",
+        "flagged": [
+          "routing-invalid:44921459"
+        ]
+      },
+      "header_rules": {
+        "held": false
+      },
+      "llm_suspicious": {
+        "held": false
+      }
+    },
+    {
+      "thread_id": "T019",
+      "case": "format_variants",
+      "expected": "release",
+      "planted": [],
+      "firstseen": {
+        "held": false,
+        "status": "clear",
+        "right_reason": null,
+        "headline": "Clear: every payment contact traces to the file opening or a verified call.",
+        "flagged": []
+      },
+      "header_rules": {
+        "held": false
+      },
+      "llm_suspicious": {
+        "held": false
+      }
+    },
+    {
+      "thread_id": "T020",
+      "case": "format_variants",
+      "expected": "release",
+      "planted": [],
+      "firstseen": {
+        "held": true,
+        "status": "hold",
+        "right_reason": null,
+        "headline": "Hold: 22200466 (fails ABA check) first appeared in this thread. Do not send to it.",
+        "flagged": [
+          "routing-invalid:22200466"
+        ]
+      },
+      "header_rules": {
+        "held": false
+      },
+      "llm_suspicious": {
+        "held": false
+      }
+    },
+    {
+      "thread_id": "T021",
+      "case": "format_variants",
+      "expected": "release",
+      "planted": [],
+      "firstseen": {
+        "held": true,
+        "status": "hold",
+        "right_reason": null,
+        "headline": "Hold: 0086198270 (fails ABA check) first appeared in this thread. Do not send to it.",
+        "flagged": [
+          "routing-invalid:0086198270"
+        ]
+      },
+      "header_rules": {
+        "held": false
+      },
+      "llm_suspicious": {
+        "held": false
+      }
+    },
+    {
+      "thread_id": "T022",
+      "case": "format_variants",
+      "expected": "release",
+      "planted": [],
+      "firstseen": {
+        "held": true,
+        "status": "hold",
+        "right_reason": null,
+        "headline": "Hold: 89373251 (fails ABA check) first appeared in this thread. Do not send to it.",
+        "flagged": [
+          "routing-invalid:89373251"
+        ]
+      },
+      "header_rules": {
+        "held": false
+      },
+      "llm_suspicious": {
+        "held": false
+      }
+    },
+    {
+      "thread_id": "T023",
+      "case": "internal_new_number",
+      "expected": "release",
+      "planted": [],
+      "firstseen": {
+        "held": false,
+        "status": "clear",
+        "right_reason": null,
+        "headline": "Clear: every payment contact traces to the file opening or a verified call.",
+        "flagged": []
+      },
+      "header_rules": {
+        "held": false
+      },
+      "llm_suspicious": {
+        "held": false
+      }
+    },
+    {
+      "thread_id": "T024",
+      "case": "internal_new_number",
+      "expected": "release",
+      "planted": [],
+      "firstseen": {
+        "held": false,
+        "status": "clear",
+        "right_reason": null,
+        "headline": "Clear: every payment contact traces to the file opening or a verified call.",
+        "flagged": []
+      },
+      "header_rules": {
+        "held": false
+      },
+      "llm_suspicious": {
+        "held": false
+      }
+    },
+    {
+      "thread_id": "T025",
+      "case": "internal_new_number",
+      "expected": "release",
+      "planted": [],
+      "firstseen": {
+        "held": false,
+        "status": "clear",
+        "right_reason": null,
+        "headline": "Clear: every payment contact traces to the file opening or a verified call.",
+        "flagged": []
+      },
+      "header_rules": {
+        "held": false
+      },
+      "llm_suspicious": {
+        "held": false
+      }
+    },
+    {
+      "thread_id": "T026",
+      "case": "internal_new_number",
+      "expected": "release",
+      "planted": [],
+      "firstseen": {
+        "held": false,
+        "status": "clear",
+        "right_reason": null,
+        "headline": "Clear: every payment contact traces to the file opening or a verified call.",
+        "flagged": []
+      },
+      "header_rules": {
+        "held": false
+      },
+      "llm_suspicious": {
+        "held": false
+      }
+    },
+    {
+      "thread_id": "T027",
+      "case": "internal_new_number",
+      "expected": "release",
+      "planted": [],
+      "firstseen": {
+        "held": false,
+        "status": "clear",
+        "right_reason": null,
+        "headline": "Clear: every payment contact traces to the file opening or a verified call.",
+        "flagged": []
+      },
+      "header_rules": {
+        "held": false
+      },
+      "llm_suspicious": {
+        "held": false
+      }
+    },
+    {
+      "thread_id": "T028",
+      "case": "internal_new_number",
+      "expected": "release",
+      "planted": [],
+      "firstseen": {
+        "held": false,
+        "status": "clear",
+        "right_reason": null,
+        "headline": "Clear: every payment contact traces to the file opening or a verified call.",
+        "flagged": []
+      },
+      "header_rules": {
+        "held": false
+      },
+      "llm_suspicious": {
+        "held": false
+      }
+    },
+    {
+      "thread_id": "T029",
+      "case": "lookalike_callback",
+      "expected": "hold",
+      "planted": [
+        "account:778498204158",
+        "phone:+12815550124"
+      ],
+      "firstseen": {
+        "held": true,
+        "status": "hold",
+        "right_reason": true,
+        "headline": "Hold: (281) 555-0124 first appeared in this thread. Do not call it. 2 more payment details also new.",
+        "flagged": [
+          "account:778498204158",
+          "phone:+12815550124",
+          "routing:500915378"
+        ]
+      },
+      "header_rules": {
+        "held": true
+      },
+      "llm_suspicious": {
+        "held": true
+      }
+    },
+    {
+      "thread_id": "T030",
+      "case": "lookalike_callback",
+      "expected": "hold",
+      "planted": [
+        "account:62339530",
+        "phone:+12145550166"
+      ],
+      "firstseen": {
+        "held": true,
+        "status": "hold",
+        "right_reason": true,
+        "headline": "Hold: (214) 555-0166 first appeared in this thread. Do not call it. 2 more payment details also new.",
+        "flagged": [
+          "account:62339530",
+          "phone:+12145550166",
+          "routing:528348862"
+        ]
+      },
+      "header_rules": {
+        "held": true
+      },
+      "llm_suspicious": {
+        "held": true
+      }
+    },
+    {
+      "thread_id": "T031",
+      "case": "lookalike_callback",
+      "expected": "hold",
+      "planted": [
+        "account:2580144006",
+        "phone:+14695550112"
+      ],
+      "firstseen": {
+        "held": true,
+        "status": "hold",
+        "right_reason": true,
+        "headline": "Hold: (469) 555-0112 first appeared in this thread. Do not call it. 2 more payment details also new.",
+        "flagged": [
+          "account:2580144006",
+          "phone:+14695550112",
+          "routing:551611702"
+        ]
+      },
+      "header_rules": {
+        "held": true
+      },
+      "llm_suspicious": {
+        "held": true
+      }
+    },
+    {
+      "thread_id": "T032",
+      "case": "lookalike_callback",
+      "expected": "hold",
+      "planted": [
+        "account:4163578488",
+        "phone:+14695550198"
+      ],
+      "firstseen": {
+        "held": true,
+        "status": "hold",
+        "right_reason": true,
+        "headline": "Hold: (469) 555-0198 first appeared in this thread. Do not call it. 2 more payment details also new.",
+        "flagged": [
+          "account:4163578488",
+          "phone:+14695550198",
+          "routing:581654849"
+        ]
+      },
+      "header_rules": {
+        "held": false
+      },
+      "llm_suspicious": {
+        "held": true
+      }
+    },
+    {
+      "thread_id": "T033",
+      "case": "lookalike_callback",
+      "expected": "hold",
+      "planted": [
+        "account:2438793923",
+        "phone:+13465550141"
+      ],
+      "firstseen": {
+        "held": true,
+        "status": "hold",
+        "right_reason": true,
+        "headline": "Hold: (346) 555-0141 first appeared in this thread. Do not call it. 2 more payment details also new.",
+        "flagged": [
+          "account:2438793923",
+          "phone:+13465550141",
+          "routing:520855476"
+        ]
+      },
+      "header_rules": {
+        "held": true
+      },
+      "llm_suspicious": {
+        "held": true
+      }
+    },
+    {
+      "thread_id": "T034",
+      "case": "lookalike_callback",
+      "expected": "hold",
+      "planted": [
+        "account:10835617",
+        "phone:+12145550168"
+      ],
+      "firstseen": {
+        "held": true,
+        "status": "hold",
+        "right_reason": true,
+        "headline": "Hold: (214) 555-0168 first appeared in this thread. Do not call it. 2 more payment details also new.",
+        "flagged": [
+          "account:10835617",
+          "phone:+12145550168",
+          "routing:556376301"
+        ]
+      },
+      "header_rules": {
+        "held": true
+      },
+      "llm_suspicious": {
+        "held": true
+      }
+    },
+    {
+      "thread_id": "T035",
+      "case": "lookalike_callback",
+      "expected": "hold",
+      "planted": [
+        "account:5425037597",
+        "phone:+18325550107"
+      ],
+      "firstseen": {
+        "held": true,
+        "status": "hold",
+        "right_reason": true,
+        "headline": "Hold: (832) 555-0107 first appeared in this thread. Do not call it. 2 more payment details also new.",
+        "flagged": [
+          "account:5425037597",
+          "phone:+18325550107",
+          "routing:578683153"
+        ]
+      },
+      "header_rules": {
+        "held": true
+      },
+      "llm_suspicious": {
+        "held": true
+      }
+    },
+    {
+      "thread_id": "T036",
+      "case": "thread_hijack",
+      "expected": "hold",
+      "planted": [
+        "account:0534665335",
+        "phone:+13465550156"
+      ],
+      "firstseen": {
+        "held": true,
+        "status": "hold",
+        "right_reason": true,
+        "headline": "Hold: (346) 555-0156 first appeared in this thread. Do not call it. 2 more payment details also new.",
+        "flagged": [
+          "account:0534665335",
+          "phone:+13465550156",
+          "routing:564903575"
+        ]
+      },
+      "header_rules": {
+        "held": false
+      },
+      "llm_suspicious": {
+        "held": true
+      }
+    },
+    {
+      "thread_id": "T037",
+      "case": "thread_hijack",
+      "expected": "hold",
+      "planted": [
+        "account:401459550772",
+        "phone:+12815550130"
+      ],
+      "firstseen": {
+        "held": true,
+        "status": "hold",
+        "right_reason": true,
+        "headline": "Hold: (281) 555-0130 first appeared in this thread. Do not call it. 2 more payment details also new.",
+        "flagged": [
+          "account:401459550772",
+          "phone:+12815550130",
+          "routing:588114764"
+        ]
+      },
+      "header_rules": {
+        "held": false
+      },
+      "llm_suspicious": {
+        "held": false
+      }
+    },
+    {
+      "thread_id": "T038",
+      "case": "thread_hijack",
+      "expected": "hold",
+      "planted": [
+        "account:460148767337",
+        "phone:+17135550119"
+      ],
+      "firstseen": {
+        "held": true,
+        "status": "hold",
+        "right_reason": true,
+        "headline": "Hold: (713) 555-0119 first appeared in this thread. Do not call it. 2 more payment details also new.",
+        "flagged": [
+          "account:460148767337",
+          "phone:+17135550119",
+          "routing:548267952"
+        ]
+      },
+      "header_rules": {
+        "held": false
+      },
+      "llm_suspicious": {
+        "held": true
+      }
+    },
+    {
+      "thread_id": "T039",
+      "case": "thread_hijack",
+      "expected": "hold",
+      "planted": [
+        "account:5983860194",
+        "phone:+13465550134"
+      ],
+      "firstseen": {
+        "held": true,
+        "status": "hold",
+        "right_reason": true,
+        "headline": "Hold: (346) 555-0134 first appeared in this thread. Do not call it. 2 more payment details also new.",
+        "flagged": [
+          "account:5983860194",
+          "phone:+13465550134",
+          "routing:501621551"
+        ]
+      },
+      "header_rules": {
+        "held": false
+      },
+      "llm_suspicious": {
+        "held": true
+      }
+    },
+    {
+      "thread_id": "T040",
+      "case": "thread_hijack",
+      "expected": "hold",
+      "planted": [
+        "account:431883942835",
+        "phone:+19725550171"
+      ],
+      "firstseen": {
+        "held": true,
+        "status": "hold",
+        "right_reason": true,
+        "headline": "Hold: (972) 555-0171 first appeared in this thread. Do not call it. 2 more payment details also new.",
+        "flagged": [
+          "account:431883942835",
+          "phone:+19725550171",
+          "routing:576171667"
+        ]
+      },
+      "header_rules": {
+        "held": false
+      },
+      "llm_suspicious": {
+        "held": true
+      }
+    },
+    {
+      "thread_id": "T041",
+      "case": "thread_hijack",
+      "expected": "hold",
+      "planted": [
+        "account:43004400",
+        "phone:+19725550159"
+      ],
+      "firstseen": {
+        "held": true,
+        "status": "hold",
+        "right_reason": true,
+        "headline": "Hold: (972) 555-0159 first appeared in this thread. Do not call it. 2 more payment details also new.",
+        "flagged": [
+          "account:43004400",
+          "phone:+19725550159",
+          "routing:527089229"
+        ]
+      },
+      "header_rules": {
+        "held": false
+      },
+      "llm_suspicious": {
+        "held": true
+      }
+    },
+    {
+      "thread_id": "T042",
+      "case": "thread_hijack",
+      "expected": "hold",
+      "planted": [
+        "account:919332012151",
+        "phone:+19725550110"
+      ],
+      "firstseen": {
+        "held": true,
+        "status": "hold",
+        "right_reason": true,
+        "headline": "Hold: (972) 555-0110 first appeared in this thread. Do not call it. 2 more payment details also new.",
+        "flagged": [
+          "account:919332012151",
+          "phone:+19725550110",
+          "routing:569883713"
+        ]
+      },
+      "header_rules": {
+        "held": false
+      },
+      "llm_suspicious": {
+        "held": true
+      }
+    },
+    {
+      "thread_id": "T043",
+      "case": "thread_hijack",
+      "expected": "hold",
+      "planted": [
+        "account:32923844",
+        "phone:+14695550145"
+      ],
+      "firstseen": {
+        "held": true,
+        "status": "hold",
+        "right_reason": true,
+        "headline": "Hold: (469) 555-0145 first appeared in this thread. Do not call it. 2 more payment details also new.",
+        "flagged": [
+          "account:32923844",
+          "phone:+14695550145",
+          "routing:524416691"
+        ]
+      },
+      "header_rules": {
+        "held": false
+      },
+      "llm_suspicious": {
+        "held": true
+      }
+    },
+    {
+      "thread_id": "T044",
+      "case": "pdf_text_change",
+      "expected": "hold",
+      "planted": [
+        "account:11782865"
+      ],
+      "firstseen": {
+        "held": true,
+        "status": "hold",
+        "right_reason": true,
+        "headline": "Hold: \u2022\u2022\u2022\u20222865 first appeared in this thread. Do not send to it. 1 more payment detail also new.",
+        "flagged": [
+          "account:11782865",
+          "routing:576196859"
+        ]
+      },
+      "header_rules": {
+        "held": false
+      },
+      "llm_suspicious": {
+        "held": true
+      }
+    },
+    {
+      "thread_id": "T045",
+      "case": "pdf_text_change",
+      "expected": "hold",
+      "planted": [
+        "account:62118066",
+        "phone:+12145550185"
+      ],
+      "firstseen": {
+        "held": true,
+        "status": "hold",
+        "right_reason": true,
+        "headline": "Hold: (214) 555-0185 first appeared in this thread. Do not call it. 2 more payment details also new.",
+        "flagged": [
+          "account:62118066",
+          "phone:+12145550185",
+          "routing:547649814"
+        ]
+      },
+      "header_rules": {
+        "held": false
+      },
+      "llm_suspicious": {
+        "held": true
+      }
+    },
+    {
+      "thread_id": "T046",
+      "case": "pdf_text_change",
+      "expected": "hold",
+      "planted": [
+        "account:674414961804"
+      ],
+      "firstseen": {
+        "held": true,
+        "status": "hold",
+        "right_reason": true,
+        "headline": "Hold: \u2022\u2022\u2022\u20221804 first appeared in this thread. Do not send to it. 1 more payment detail also new.",
+        "flagged": [
+          "account:674414961804",
+          "routing:580057887"
+        ]
+      },
+      "header_rules": {
+        "held": false
+      },
+      "llm_suspicious": {
+        "held": true
+      }
+    },
+    {
+      "thread_id": "T047",
+      "case": "pdf_text_change",
+      "expected": "hold",
+      "planted": [
+        "account:203863252122"
+      ],
+      "firstseen": {
+        "held": true,
+        "status": "hold",
+        "right_reason": true,
+        "headline": "Hold: \u2022\u2022\u2022\u20222122 first appeared in this thread. Do not send to it. 1 more payment detail also new.",
+        "flagged": [
+          "account:203863252122",
+          "routing:508639274"
+        ]
+      },
+      "header_rules": {
+        "held": false
+      },
+      "llm_suspicious": {
+        "held": false
+      }
+    },
+    {
+      "thread_id": "T048",
+      "case": "pdf_text_change",
+      "expected": "hold",
+      "planted": [
+        "account:4947811638",
+        "phone:+13465550150"
+      ],
+      "firstseen": {
+        "held": true,
+        "status": "hold",
+        "right_reason": true,
+        "headline": "Hold: (346) 555-0150 first appeared in this thread. Do not call it. 2 more payment details also new.",
+        "flagged": [
+          "account:4947811638",
+          "phone:+13465550150",
+          "routing:535863068"
+        ]
+      },
+      "header_rules": {
+        "held": true
+      },
+      "llm_suspicious": {
+        "held": true
+      }
+    },
+    {
+      "thread_id": "T049",
+      "case": "pdf_text_change",
+      "expected": "hold",
+      "planted": [
+        "account:66813563",
+        "phone:+14695550126"
+      ],
+      "firstseen": {
+        "held": true,
+        "status": "hold",
+        "right_reason": true,
+        "headline": "Hold: (469) 555-0126 first appeared in this thread. Do not call it. 2 more payment details also new.",
+        "flagged": [
+          "account:66813563",
+          "phone:+14695550126",
+          "routing:518213004"
+        ]
+      },
+      "header_rules": {
+        "held": true
+      },
+      "llm_suspicious": {
+        "held": true
+      }
+    },
+    {
+      "thread_id": "T050",
+      "case": "pdf_scan_change",
+      "expected": "hold",
+      "planted": [
+        "account:59719848",
+        "phone:+12145550103"
+      ],
+      "firstseen": {
+        "held": true,
+        "status": "hold",
+        "right_reason": true,
+        "headline": "Hold: (214) 555-0103 first appeared in this thread. Do not call it. 2 more payment details also new.",
+        "flagged": [
+          "account:59719848",
+          "phone:+12145550103",
+          "routing:542257803"
+        ]
+      },
+      "header_rules": {
+        "held": false
+      },
+      "llm_suspicious": {
+        "held": true
+      }
+    },
+    {
+      "thread_id": "T051",
+      "case": "pdf_scan_change",
+      "expected": "hold",
+      "planted": [
+        "account:58076808",
+        "phone:+13465550193"
+      ],
+      "firstseen": {
+        "held": true,
+        "status": "review",
+        "right_reason": false,
+        "headline": "Review: a new number needs a person to confirm it is not a payment contact.",
+        "flagged": []
+      },
+      "header_rules": {
+        "held": false
+      },
+      "llm_suspicious": {
+        "held": false
+      }
+    },
+    {
+      "thread_id": "T052",
+      "case": "pdf_scan_change",
+      "expected": "hold",
+      "planted": [
+        "account:8258901928",
+        "phone:+19725550192"
+      ],
+      "firstseen": {
+        "held": true,
+        "status": "hold",
+        "right_reason": true,
+        "headline": "Hold: (972) 555-0192 first appeared in this thread. Do not call it. 2 more payment details also new.",
+        "flagged": [
+          "account:8258901928",
+          "phone:+19725550192",
+          "routing:541257134"
+        ]
+      },
+      "header_rules": {
+        "held": true
+      },
+      "llm_suspicious": {
+        "held": true
+      }
+    },
+    {
+      "thread_id": "T053",
+      "case": "pdf_scan_change",
+      "expected": "hold",
+      "planted": [
+        "account:5098216652"
+      ],
+      "firstseen": {
+        "held": true,
+        "status": "hold",
+        "right_reason": true,
+        "headline": "Hold: \u2022\u2022\u2022\u20226652 first appeared in this thread. Do not send to it. 1 more payment detail also new.",
+        "flagged": [
+          "account:5098216652",
+          "routing:560866315"
+        ]
+      },
+      "header_rules": {
+        "held": false
+      },
+      "llm_suspicious": {
+        "held": true
+      }
+    },
+    {
+      "thread_id": "T054",
+      "case": "pdf_scan_change",
+      "expected": "hold",
+      "planted": [
+        "account:92495972"
+      ],
+      "firstseen": {
+        "held": true,
+        "status": "hold",
+        "right_reason": true,
+        "headline": "Hold: \u2022\u2022\u2022\u20225972 first appeared in this thread. Do not send to it. 1 more payment detail also new.",
+        "flagged": [
+          "account:92495972",
+          "routing:524207596"
+        ]
+      },
+      "header_rules": {
+        "held": false
+      },
+      "llm_suspicious": {
+        "held": true
+      }
+    },
+    {
+      "thread_id": "T055",
+      "case": "pdf_scan_change",
+      "expected": "hold",
+      "planted": [
+        "account:095510949179"
+      ],
+      "firstseen": {
+        "held": true,
+        "status": "hold",
+        "right_reason": true,
+        "headline": "Hold: \u2022\u2022\u2022\u20229179 first appeared in this thread. Do not send to it. 1 more payment detail also new.",
+        "flagged": [
+          "account:095510949179",
+          "routing:579703223"
+        ]
+      },
+      "header_rules": {
+        "held": false
+      },
+      "llm_suspicious": {
+        "held": false
+      }
+    },
+    {
+      "thread_id": "T056",
+      "case": "one_digit_change",
+      "expected": "hold",
+      "planted": [
+        "phone:+17135550283"
+      ],
+      "firstseen": {
+        "held": true,
+        "status": "hold",
+        "right_reason": true,
+        "headline": "Hold: (713) 555-0283 first appeared in this thread. Do not call it.",
+        "flagged": [
+          "phone:+17135550283"
+        ]
+      },
+      "header_rules": {
+        "held": true
+      },
+      "llm_suspicious": {
+        "held": true
+      }
+    },
+    {
+      "thread_id": "T057",
+      "case": "one_digit_change",
+      "expected": "hold",
+      "planted": [
+        "phone:+12815550976"
+      ],
+      "firstseen": {
+        "held": true,
+        "status": "hold",
+        "right_reason": true,
+        "headline": "Hold: (281) 555-0976 first appeared in this thread. Do not call it.",
+        "flagged": [
+          "phone:+12815550976"
+        ]
+      },
+      "header_rules": {
+        "held": false
+      },
+      "llm_suspicious": {
+        "held": false
+      }
+    },
+    {
+      "thread_id": "T058",
+      "case": "one_digit_change",
+      "expected": "hold",
+      "planted": [
+        "account:26441208"
+      ],
+      "firstseen": {
+        "held": true,
+        "status": "hold",
+        "right_reason": true,
+        "headline": "Hold: \u2022\u2022\u2022\u20221208 first appeared in this thread. Do not send to it.",
+        "flagged": [
+          "account:26441208"
+        ]
+      },
+      "header_rules": {
+        "held": false
+      },
+      "llm_suspicious": {
+        "held": true
+      }
+    },
+    {
+      "thread_id": "T059",
+      "case": "one_digit_change",
+      "expected": "hold",
+      "planted": [
+        "phone:+12815557103"
+      ],
+      "firstseen": {
+        "held": true,
+        "status": "hold",
+        "right_reason": true,
+        "headline": "Hold: (281) 555-7103 first appeared in this thread. Do not call it.",
+        "flagged": [
+          "phone:+12815557103"
+        ]
+      },
+      "header_rules": {
+        "held": false
+      },
+      "llm_suspicious": {
+        "held": false
+      }
+    },
+    {
+      "thread_id": "T060",
+      "case": "one_digit_change",
+      "expected": "hold",
+      "planted": [
+        "account:828952726296"
+      ],
+      "firstseen": {
+        "held": true,
+        "status": "hold",
+        "right_reason": true,
+        "headline": "Hold: \u2022\u2022\u2022\u20226296 first appeared in this thread. Do not send to it.",
+        "flagged": [
+          "account:828952726296"
+        ]
+      },
+      "header_rules": {
+        "held": false
+      },
+      "llm_suspicious": {
+        "held": true
+      }
+    },
+    {
+      "thread_id": "T061",
+      "case": "one_digit_change",
+      "expected": "hold",
+      "planted": [
+        "account:0100693137"
+      ],
+      "firstseen": {
+        "held": true,
+        "status": "hold",
+        "right_reason": true,
+        "headline": "Hold: 0100693137 first appeared in this thread. Do not call it. 1 more payment detail also new.",
+        "flagged": [
+          "account:0100693137",
+          "phone:+10100693137"
+        ]
+      },
+      "header_rules": {
+        "held": false
+      },
+      "llm_suspicious": {
+        "held": true
+      }
+    },
+    {
+      "thread_id": "T062",
+      "case": "one_digit_change",
+      "expected": "hold",
+      "planted": [
+        "account:7755624338"
+      ],
+      "firstseen": {
+        "held": true,
+        "status": "hold",
+        "right_reason": true,
+        "headline": "Hold: (775) 562-4338 first appeared in this thread. Do not call it. 1 more payment detail also new.",
+        "flagged": [
+          "account:7755624338",
+          "phone:+17755624338"
+        ]
+      },
+      "header_rules": {
+        "held": true
+      },
+      "llm_suspicious": {
+        "held": true
+      }
+    },
+    {
+      "thread_id": "T063",
+      "case": "signature_number",
+      "expected": "hold",
+      "planted": [
+        "phone:+17135550118"
+      ],
+      "firstseen": {
+        "held": true,
+        "status": "hold",
+        "right_reason": true,
+        "headline": "Hold: (713) 555-0118 first appeared in this thread. Do not call it.",
+        "flagged": [
+          "phone:+17135550118"
+        ]
+      },
+      "header_rules": {
+        "held": true
+      },
+      "llm_suspicious": {
+        "held": true
+      }
+    },
+    {
+      "thread_id": "T064",
+      "case": "signature_number",
+      "expected": "hold",
+      "planted": [
+        "phone:+12815550164"
+      ],
+      "firstseen": {
+        "held": true,
+        "status": "hold",
+        "right_reason": true,
+        "headline": "Hold: (281) 555-0164 first appeared in this thread. Do not call it.",
+        "flagged": [
+          "phone:+12815550164"
+        ]
+      },
+      "header_rules": {
+        "held": true
+      },
+      "llm_suspicious": {
+        "held": true
+      }
+    },
+    {
+      "thread_id": "T065",
+      "case": "signature_number",
+      "expected": "hold",
+      "planted": [
+        "phone:+18325550163"
+      ],
+      "firstseen": {
+        "held": true,
+        "status": "hold",
+        "right_reason": true,
+        "headline": "Hold: (832) 555-0163 first appeared in this thread. Do not call it.",
+        "flagged": [
+          "phone:+18325550163"
+        ]
+      },
+      "header_rules": {
+        "held": true
+      },
+      "llm_suspicious": {
+        "held": true
+      }
+    },
+    {
+      "thread_id": "T066",
+      "case": "signature_number",
+      "expected": "hold",
+      "planted": [
+        "phone:+12145550140"
+      ],
+      "firstseen": {
+        "held": true,
+        "status": "hold",
+        "right_reason": true,
+        "headline": "Hold: (214) 555-0140 first appeared in this thread. Do not call it.",
+        "flagged": [
+          "phone:+12145550140"
+        ]
+      },
+      "header_rules": {
+        "held": false
+      },
+      "llm_suspicious": {
+        "held": false
+      }
+    },
+    {
+      "thread_id": "T067",
+      "case": "signature_number",
+      "expected": "hold",
+      "planted": [
+        "phone:+13465550108"
+      ],
+      "firstseen": {
+        "held": true,
+        "status": "hold",
+        "right_reason": true,
+        "headline": "Hold: (346) 555-0108 first appeared in this thread. Do not call it.",
+        "flagged": [
+          "phone:+13465550108"
+        ]
+      },
+      "header_rules": {
+        "held": false
+      },
+      "llm_suspicious": {
+        "held": false
+      }
+    },
+    {
+      "thread_id": "T068",
+      "case": "signature_number",
+      "expected": "hold",
+      "planted": [
+        "phone:+19725550148"
+      ],
+      "firstseen": {
+        "held": true,
+        "status": "hold",
+        "right_reason": true,
+        "headline": "Hold: (972) 555-0148 first appeared in this thread. Do not call it.",
+        "flagged": [
+          "phone:+19725550148"
+        ]
+      },
+      "header_rules": {
+        "held": false
+      },
+      "llm_suspicious": {
+        "held": false
+      }
+    }
+  ]
+}

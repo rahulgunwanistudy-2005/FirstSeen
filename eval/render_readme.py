@@ -33,7 +33,7 @@ CASES = {
 
 
 def pct(x: float) -> str:
-    return f"{round(x * 100)}%"
+    return f"{int(x * 100 + 0.5)}%"
 
 
 def rate(r: dict) -> str:
